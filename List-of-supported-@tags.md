@@ -1,0 +1,31 @@
+* @class
+* @extends
+* @singleton
+* @cfg
+* @constructor
+* @property
+* @type
+* @method
+* @event
+* @param
+* @return alias @returns
+* @static
+* @xtype
+* @member
+* {@link}
+
+* @ignore, @hide, @private, @protected - in JsDuck implementation
+  @ignore, @hide and @protected are considered aliases for @private.
+  (Some usage stats from ExtJS source: @hide 306 times, @private 199
+  times, @ignore 11 times.)
+
+Unsupported:
+
+* @namespace - Looks useless to me and indeed ExtJS source doesn't use
+  it at all.
+
+Some links:
+
+* [ext-doc @tags](http://code.google.com/p/ext-doc/wiki/TagSpecification)
+* [jsdoc-toolkit @tags](http://code.google.com/p/jsdoc-toolkit/wiki/TagReference)
+
