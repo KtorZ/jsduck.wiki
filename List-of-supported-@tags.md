@@ -5,11 +5,11 @@
 * [[@constructor|Constructor]]
 * [[@property|Property]]
 * [[@type|Property]]
-* @method
-* @event
-* @param
-* @return alias @returns
-* @static
+* [[@method|Method]]
+* [[@event|Event]]
+* [[@param|Method]]
+* [[@return|Method]] alias @returns
+* [[@static|Method]]
 * [[@xtype|Class]]
 * @member
 * {@link}
