@@ -79,8 +79,8 @@ Classes can contain several types of members:
 * [[Constructor]]
 * [[Config options|Cfg]]
 * [[Properties|Property]]
-* [[Method|Methods]]
-* [[Event|Events]]
+* [[Methods|Method]]
+* [[Events|Event]]
 
 The class doc-comment itself can also contain
 `[[@constructor|Constructor]]` and `[[@cfg|Cfg]]` to document the
