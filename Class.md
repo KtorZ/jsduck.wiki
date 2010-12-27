@@ -61,4 +61,4 @@ comment.
 Constructor and config options
 ------------------------------
 
-Class doc-comment can also contain `@constructor` and `@cfg`-s.
+Class doc-comment can also contain `[[@constructor|Constructor]]` and `[[@cfg|Cfg]]`-s.
