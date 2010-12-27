@@ -71,7 +71,40 @@ When class has ExtJS xtype defined, it can be documented using `@xtype`:
 At the moment xtype information is not shown in generated documentation.
 
 
-Constructor and config options
-------------------------------
+Class members
+-------------
 
-Class doc-comment can also contain `[[@constructor|Constructor]]` and `[[@cfg|Cfg]]`-s.
+Classes can contain several types of members:
+
+* [[Constructor]]
+* [[Config options|Cfg]]
+* [[Properties|Property]]
+* [[Method]]s
+* [[Event]]s
+
+The class doc-comment itself can also contain
+`[[@constructor|Constructor]]` and `[[@cfg|Cfg]]` to document the
+first two.
+
+Every non-class doc-comment following a class doc-comment will be
+considered a member of that class unless they explicitly state that
+they belong to some other class using the `@member` tag:
+
+    /**
+     * The great duck class
+     */
+    function Duck() {
+    }
+
+    /**
+     * A gallop() method for Horse class.
+     * @member Horse
+     */
+    Horse.prototype.gallop = function() {
+    }
+
+    /**
+     * A fly() method for Duck class.
+     */
+    Duck.prototype.fly = function() {
+    }
