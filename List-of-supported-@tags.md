@@ -1,8 +1,8 @@
 * [[@class|Class]]
 * [[@extends|Class]]
 * [[@singleton|Class]]
-* @cfg
-* @constructor
+* [[@cfg|Cfg]]
+* [[@constructor|Constructor]]
 * @property
 * @type
 * @method
@@ -10,7 +10,7 @@
 * @param
 * @return alias @returns
 * @static
-* @xtype
+* [[@xtype|Class]]
 * @member
 * {@link}
 
