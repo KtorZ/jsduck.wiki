@@ -1,6 +1,6 @@
-* @class
-* @extends
-* @singleton
+* [[@class|Class documentation]]
+* [[@extends|Class documentation]]
+* [[@singleton|Class documentation]]
 * @cfg
 * @constructor
 * @property
