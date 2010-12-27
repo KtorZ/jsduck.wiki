@@ -3,8 +3,8 @@
 * [[@singleton|Class]]
 * [[@cfg|Cfg]]
 * [[@constructor|Constructor]]
-* @property
-* @type
+* [[@property|Property]]
+* [[@type|Property]]
 * @method
 * @event
 * @param
