@@ -12,7 +12,7 @@
 * [[@static|Method]]
 * [[@xtype|Class]]
 * [[@member|Class]]
-* {@link}
+* [[{@link}|Links]]
 
 * @ignore, @hide, @private, @protected - in JsDuck implementation
   @ignore, @hide and @protected are considered aliases for @private.
