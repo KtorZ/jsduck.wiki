@@ -1,4 +1,4 @@
-Events are a documented a bit like [[method]]s, but the `@event` tag is
+Events are a documented a bit like [[methods|Method]], but the `@event` tag is
 mandatory:
 
     /**
