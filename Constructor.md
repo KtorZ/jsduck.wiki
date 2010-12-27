@@ -1,5 +1,5 @@
 For JsDuck a constructor is just a [[method]] named "constructor".  So
-you can document a constructor just like a method:
+you can document it just like a method:
 
     Duck = Ext.extend(Bird, {
       /**
@@ -21,3 +21,7 @@ Or you can use `@constructor` to document it within a class comment:
      */
     function Duck(egg) {
     }
+
+Like with other methods, constructor documentations are also inherited.
+So you don't have to repeat that constructor takes a config object for every
+child class.
