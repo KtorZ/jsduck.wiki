@@ -5,7 +5,7 @@ The syntax is as follows:
      * @cfg {Type} name  comment
      */
 
-Like with `@property` the name and type of a config option can be
+Like with `[[@property|Property]]` the name and type of a config option can be
 infered from code:
 
     /**
