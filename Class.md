@@ -57,6 +57,19 @@ Use `@singleton` to mark class as singleton.
 Unlike with ext-doc, `@singleton` tag doesn't have to come after class
 comment.
 
+xtype
+-----
+
+When class has ExtJS xtype defined, it can be documented using `@xtype`:
+
+    /**
+     * List of all available colors
+     * @xtype colorpanel
+     */
+    ColorPanel = Ext.extend(Ext.Panel, {
+
+At the moment xtype information is not shown in generated documentation.
+
 
 Constructor and config options
 ------------------------------
