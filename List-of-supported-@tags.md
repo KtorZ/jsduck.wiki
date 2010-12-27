@@ -11,7 +11,7 @@
 * [[@return|Method]] alias @returns
 * [[@static|Method]]
 * [[@xtype|Class]]
-* @member
+* [[@member|Class]]
 * {@link}
 
 * @ignore, @hide, @private, @protected - in JsDuck implementation
