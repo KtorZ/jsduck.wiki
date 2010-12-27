@@ -20,3 +20,6 @@ needed at all.  The other example is `@member Ext.Element
 getTextWidth`, again followed by code that says the same thing.  Given
 this silliness, JsDuck currently only supports the form `@member
 ClassName`.
+
+In `src/util/Date.js` method `a` is documented as a public method, but it
+shouldn't be - it is the internal implementation of one of the parseCodes.
