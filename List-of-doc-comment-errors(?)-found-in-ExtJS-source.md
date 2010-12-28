@@ -23,3 +23,6 @@ ClassName`.
 
 In `src/util/Date.js` method `a` is documented as a public method, but it
 shouldn't be - it is the internal implementation of one of the parseCodes.
+
+In `ContainerLayout.js` there is a doc-comment inside private method
+`setContainer` documenting an if-statement.
