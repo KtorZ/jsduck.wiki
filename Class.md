@@ -17,7 +17,7 @@ doc-comment is equivalent to:
      */
     Duck = Ext.extend(Bird, {
 
-Infering `@extends` only works when `Ext.extend` is used as in above.
+Inferring `@extends` only works when `Ext.extend` is used as in above.
 For example the following doesn't work:
 
     /**
