@@ -6,7 +6,7 @@ The syntax is as follows:
      */
 
 Like with `[[@property|Property]]` the name and type of a config option can be
-infered from code:
+inferred from code:
 
     /**
      * @cfg
