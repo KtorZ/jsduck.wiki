@@ -10,7 +10,7 @@ Documenting a method is straight-forward:
     },
 
 Like with `[[@property|Property]]` the `@method` tag is generally not
-needed, except when the name of the method can't be infered from
+needed, except when the name of the method can't be inferred from
 source code, or when it starts with uppercase letter.  In suck case
 one can explicitly state that it's a method:
 
@@ -25,7 +25,7 @@ one can explicitly state that it's a method:
 Parameters
 ----------
 
-Paremeter names can be infered from source code, but that's generally
+Paremeter names can be inferred from source code, but that's generally
 not a big help - you still have to add type and comment manually.
 
 Parameters can be marked optional by including "(optional)" into
