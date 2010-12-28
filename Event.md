@@ -8,7 +8,7 @@ mandatory:
      */
     "liftoff",
 
-In the above case the name of the event is infered from code, but it
+In the above case the name of the event is inferred from code, but it
 can be stated explicitly too, like `@event liftoff`.
 
 
