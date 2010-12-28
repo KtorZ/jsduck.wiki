@@ -6,7 +6,7 @@ object properties that aren't functions).  The syntax is as follows:
      */
 
 Like with `[[@cfg|Cfg]]` the name and type of a property can be
-infered from code:
+inferred from code:
 
     /**
      * Wing-speed of a duck in km/h.
