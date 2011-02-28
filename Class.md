@@ -68,8 +68,16 @@ When class has ExtJS xtype defined, it can be documented using `@xtype`:
      */
     Duck = Ext.extend(Bird, {
 
-At the moment xtype information is not shown in generated documentation.
+Author
+------
 
+`@author` tag is recognized and author name is shown in class-documentation header.
+
+    /**
+     * This duck is typed.
+     * @author Rene Saarsoo
+     */
+    Duck = Ext.extend(Bird, {
 
 Class members
 -------------
