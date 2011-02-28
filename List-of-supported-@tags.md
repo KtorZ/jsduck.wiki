@@ -1,3 +1,4 @@
+* [[@author|Class]]
 * [[@class|Class]]
 * [[@extends|Class]]
 * [[@singleton|Class]]
