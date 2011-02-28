@@ -1,4 +1,3 @@
-* [[@author|Class]]
 * [[@class|Class]]
 * [[@extends|Class]]
 * [[@singleton|Class]]
@@ -11,9 +10,12 @@
 * [[@param|Method]]
 * [[@return|Method]] alias @returns
 * [[@static|Method]]
+* [[@author|Class]]
 * [[@xtype|Class]]
 * [[@member|Class]]
 * [[{@link}|Links]]
+
+* @markdown is ignored - JsDuck defaults to Markdown anyway.
 
 * @ignore, @hide, @private, @protected - in JsDuck implementation
   @ignore, @hide and @protected are considered aliases for @private.
