@@ -116,3 +116,22 @@ they belong to some other class using the `@member` tag:
      */
     Duck.prototype.fly = function() {
     }
+
+ExtJS 4 syntax support
+----------------------
+
+Initial support is available for the new Ext.define() syntax from ExtJS 4:
+
+    /**
+     * My Ext4 window
+     */
+    Ext.define("MyWindow", {
+        extend: "Ext.window.Window",
+        mixins: {
+            observable: 'Ext.util.Observable',
+            floating: 'Ext.util.Floating'
+        },
+        ...
+    });
+
+Currently only `extend` and `mixins` are supported, other special config options are ignored.
