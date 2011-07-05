@@ -6,7 +6,7 @@ Inside comments you can link to classes and class members using the
 For example:
 
     Look at the {@link Duck} class.  There are methods like
-    {@link Duck#fly} and {@link Duck#swim} end even this
+    {@link Duck#fly} and {@link Duck#swim} and even this
     {@link Duck#walk particularly slow method}.
 
     Now compare it to {@link #move} method of this class, that does
