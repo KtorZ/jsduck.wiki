@@ -20,3 +20,10 @@ This will produce something like this:
 >
 > Now compare it to **move** method of this class, that does
 > all of the above.
+
+Sometimes the name is not enough to uniquely identify a class member.
+For example `Ext.data.Store` has a `load` method and `load` event.
+In such case, prepend `cfg-`, `property-`, `method-` or `event-` to
+the member name:
+
+    Listen to the {@link Ext.data.Store#event-load load event}
