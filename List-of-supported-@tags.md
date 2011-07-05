@@ -10,6 +10,7 @@
 * [[@param|Method]]
 * [[@return|Method]]
 * [[@static|Method]]
+* [[@inheritable|Method]]
 * [[@author|Class]]
 * [[@docauthor|Class]]
 * [[@xtype|Class]]
