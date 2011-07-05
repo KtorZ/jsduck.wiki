@@ -41,14 +41,31 @@ Return value
 Static methods
 --------------
 
-Methods can be marked static using the `@static` tag.  Currently
-static methods look exactly the same as ordinary methods in the
-generated documentation.
+Methods can be marked static using the `@static` tag.  Static methods
+are listed in generated docs in a separate subsection of methods.
 
+By default static methods aren't inherited.  Use the `@inheritable`
+tag to allow it:
+
+    inheritableStatics: {
+        /**
+         * My static method that is inherited.
+         * @static
+         * @inheritable
+         */
+        foo: function() { ... }
+    },
 
 Private methods
 ---------------
 
 When method is marked with `@private` tag it won't be included in the
-generated documentation.  `@hide`, `@ignore` and `@protected` have the
-same effect - mainly supported for compatibility with ext-doc.
+generated documentation.  `@hide` and `@ignore` have the same effect.
+
+
+Protected methods
+-----------------
+
+Method can be marked with `@protected` to have it listed in the API docs,
+but to signify that it should only be called by child classes.
+
