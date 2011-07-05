@@ -8,24 +8,25 @@
 * [[@method|Method]]
 * [[@event|Event]]
 * [[@param|Method]]
-* [[@return|Method]] alias @returns
+* [[@return|Method]]
 * [[@static|Method]]
 * [[@author|Class]]
+* [[@docauthor|Class]]
 * [[@xtype|Class]]
 * [[@member|Class]]
+* [[@mixin|Class]]
+* [[@alternateClassName|Class]]
 * [[{@link}|Links]]
 
 * @markdown is ignored - JsDuck defaults to Markdown anyway.
 
-* @ignore, @hide, @private, @protected - in JsDuck implementation
-  @ignore, @hide and @protected are considered aliases for @private.
-  (Some usage stats from ExtJS source: @hide 306 times, @private 199
-  times, @ignore 11 times.)
+* @ignore, @hide, @private - in JsDuck implementation
+  @ignore and @hide are considered aliases for @private.
+  Docs for members marked as private, won't be generated at all.
+  Private classes are hidden by default, but can be made
+  visible with the `--private-classes` command line option.
 
-Unsupported:
-
-* @namespace - Looks useless to me and indeed ExtJS source doesn't use
-  it at all.
+* @protected - marks class member as protected.
 
 Some links:
 
