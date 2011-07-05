@@ -84,3 +84,18 @@ Protected methods
 Method can be marked with `@protected` to have it listed in the API docs,
 but to signify that it should only be called by child classes.
 
+
+Deprecated methods
+------------------
+
+Deprecated methods should be marked with `@deprecated`:
+
+    /**
+     * Moves the duck.
+     * @deprecated 2.0 Use {@link #move} instead
+     */
+    walk: function() {
+
+The tag is optionally followed by a version number, since
+when the method is deprecated, and a text to display
+as the deprecation message.
