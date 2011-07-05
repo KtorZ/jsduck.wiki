@@ -14,8 +14,7 @@ inferred from code:
     wingSpeed: 15,
 
 In the above case JsDuck detects that the property is named
-`wingSpeed` and its type is `Number`.  Note that the comment starts
-after a newline - otherwise `Wing` is listed as config option name.
+`wingSpeed` and its type is `Number`.
 
 JsDuck will auto-detect `Number`, `String`, `Boolean`, `RegExp` and
 `Function` types. Everything else will be labeled as `Object`.
