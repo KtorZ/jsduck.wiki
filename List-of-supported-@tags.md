@@ -21,13 +21,15 @@
 
 * @markdown is ignored - JsDuck defaults to Markdown anyway.
 
-* @ignore, @hide, @private - in JsDuck implementation
+* @private, @ignore, @hide - in JsDuck implementation
   @ignore and @hide are considered aliases for @private.
   Docs for members marked as private, won't be generated at all.
   Private classes are hidden by default, but can be made
   visible with the `--private-classes` command line option.
 
-* @protected - marks class member as protected.
+* [[@protected|Method]] - marks class member as protected.
+
+* [[@deprecated|Method]] - to label deprecated members.
 
 Some links:
 
