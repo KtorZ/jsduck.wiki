@@ -25,12 +25,27 @@ one can explicitly state that it's a method:
 Parameters
 ----------
 
-Paremeter names can be inferred from source code, but that's generally
-not a big help - you still have to add type and comment manually.
+When no `@param` tag used in doc-comment, parameter names are inferred
+from source code.  The following method will have names of its two
+parameters listed in the docs:
+
+    /**
+     * Flaps wings and flies away.
+     */
+    fly: function(speed, silently) {
+
+When `@param` is used, parameter names found from code are ignored.
+The following code will document just one parameter, the other one will
+remain hidden:
+
+    /**
+     * Flaps wings and flies away.
+     * @param {Number} speed Wingspeed in km/h.
+     */
+    fly: function(speed, silently) {
 
 Parameters can be marked optional by including "(optional)" into
 comment.
-
 
 Return value
 ------------
