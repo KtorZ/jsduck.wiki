@@ -1,45 +1,83 @@
-In the most simple and common case you would document a class with a
-plain doc-comment without any @tags at all:
+JSDuck is best tuned for documenting classes defined in ExtJS 4 style:
 
     /**
      * A duck, not just a stupid bird.
      */
-    Duck = Ext.extend(Bird, {
+    Ext.define("Duck", {
+        extend: "Bird",
+        mixins: {
+            observe: 'Ext.util.Observable',
+            fly: 'Flyable'
+        },
+        alternateClassName: ['JustDuck', 'MyDuck'],
+        alias: 'widget.duck',
 
-JsDuck infers `@class` and `@extends` from the code, so the above
-doc-comment is equivalent to:
+The class name and all its other properties are inferred from source
+code, but if you want to, you can use @tags to document them
+explicitly:
 
     /**
      * @class Duck
      * @extends Bird
+     * @mixin Ext.util.Observable
+     * @mixin Flyable
+     * @alternateClassName JustDuck
+     * @alternateClassName MyDuck
+     * @xtype duck
+     *
+     * A duck, not just a stupid bird.
+     */
+
+That's of course a lot more work, so you better let JSDuck detect it
+all from code.  These @tags are useful when you're not using
+Ext.define to define your class.  For example in ExtJS 3 code you
+need to document some things more explicitly:
+
+    /**
+     * @alternateClassName JustDuck
+     * @xtype duck
      *
      * A duck, not just a stupid bird.
      */
     Duck = Ext.extend(Bird, {
+        ...
+    });
+    JustDuck = Duck; // create alternate classname
+    Ext.reg('duck', Duck); // register xtype
 
-Inferring `@extends` only works when `Ext.extend` is used as in above.
-For example the following doesn't work:
-
-    /**
-     * That's a ducking class.
-     */
-    function Duck() {
-    }
-    Ext.extend(Duck, Bird, {
-
-In this case JsDuck is still able to identify class name, but not the
-name of the class it extends.  In such case you should use the
-`@extends` explicitly:
+As you can see, the `Ext.extend` syntax is also understood by JSDuck,
+so the class name and parent class are detected, but xtypes and
+alternate class names need to be documented explicitly.  You can also
+define classes in plain JavaScript way:
 
     /**
      * @extends Bird
-     * My father was a bird.
+     *
+     * A duck, not just a stupid bird.
      */
     function Duck() {
     }
+    Duck.prototype = new Bird();
 
-NB! JsDuck assumes that all class names start with uppercase letter.
-When yours don't, then use `@class` to document the name explicitly.
+This time JSDuck can only infer the name of the class.  You can also
+use an assignment of an anonymous function:
+
+    /**
+     * A duck, not just a stupid bird.
+     */
+    var Duck = function() { }
+
+But the following won't work:
+
+    /**
+     * A duck, not just a stupid bird.
+     */
+    duck = function() { }
+
+That's because JSDuck assumes class names start with an uppercase
+letter.  If you really want to have a classname that doesn't
+correspond to the common convention, use the `@class` tag.  Otherwise
+the above will be treated as a documentation of a function.
 
 
 Singletons
@@ -48,36 +86,27 @@ Singletons
 Use `@singleton` to mark class as singleton.
 
     /**
-     * There is only one superduck. Behold, mortal!
      * @singleton
+     * There is only one superduck. Behold, mortal!
      */
     SuperDuck = {
     };
 
-Unlike with ext-doc, `@singleton` tag doesn't have to come after class
-comment.
+Authors
+-------
 
-xtype
------
-
-When class has ExtJS xtype defined, it can be documented using `@xtype`:
+`@author` documents the author of the class, `@docauthor` names the
+person who wrote the documentation for the class:
 
     /**
+     * @author Rene Saarsoo <rene@example.com>
+     * @docauthor Nick Poulden
      * This duck is typed.
-     * @xtype duck
      */
-    Duck = Ext.extend(Bird, {
+    Ext.define('Duck', {
 
-Author
-------
-
-`@author` tag is recognized and author name is shown in class-documentation header.
-
-    /**
-     * This duck is typed.
-     * @author Rene Saarsoo
-     */
-    Duck = Ext.extend(Bird, {
+Currently author names aren't shown inside the generated docs, they
+are only included to the JSON export.
 
 Class members
 -------------
@@ -116,22 +145,3 @@ they belong to some other class using the `@member` tag:
      */
     Duck.prototype.fly = function() {
     }
-
-ExtJS 4 syntax support
-----------------------
-
-Initial support is available for the new Ext.define() syntax from ExtJS 4:
-
-    /**
-     * My Ext4 window
-     */
-    Ext.define("MyWindow", {
-        extend: "Ext.window.Window",
-        mixins: {
-            observable: 'Ext.util.Observable',
-            floating: 'Ext.util.Floating'
-        },
-        ...
-    });
-
-Currently only `extend` and `mixins` are supported, other special config options are ignored.
