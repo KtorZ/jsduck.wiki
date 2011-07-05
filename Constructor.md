@@ -1,7 +1,7 @@
 For JsDuck a constructor is just a [[method]] named "constructor".  So
 you can document it just like a method:
 
-    Duck = Ext.extend(Bird, {
+    Ext.define('Duck', {
       /**
        * Creates new Duck from proper duck egg.
        * @param {DuckEgg} egg  Egg with DNA configuration for new duck.
