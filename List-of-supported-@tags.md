@@ -18,6 +18,7 @@
 * [[@mixin|Class]]
 * [[@alternateClassName|Class]]
 * [[{@link}|Links]]
+* [[{@img}|Images]]
 
 * @markdown is ignored - JsDuck defaults to Markdown anyway.
 
