@@ -11,7 +11,7 @@ Documenting a method is straight-forward:
 
 Like with `[[@property|Property]]` the `@method` tag is generally not
 needed, except when the name of the method can't be inferred from
-source code, or when it starts with uppercase letter.  In suck case
+source code, or when it starts with uppercase letter.  In such a case
 one can explicitly state that it's a method:
 
     /**
