@@ -313,3 +313,27 @@ For ExtJS 4 you can simply copy it over from the downloaded release:
 
 For full control you can use the `--img` command line option to specify
 the exact markup `{@img}` tags will be replaced with.
+
+
+## Code examples
+
+Code examples should be indented with four spaces like the Markdown syntax
+prescribes.  These examples will be automatically syntax-highlighted.
+
+For Ext JS 4 you can turn the examples into **live examples** by adding
+an @example tag at the beginning (must also be indented):
+
+    /**
+     * See the example:
+     *
+     *     @example
+     *     Ext.create('Ext.Button', {
+     *         text: 'Click me',
+     *         renderTo: Ext.getBody()
+     *     });
+     */
+
+These are useful for demoing visible components.  The code should be stand-alone
+and render the component into document body.
+
+For now the live examples are limited to Ext JS 4.  Expect more in the future...
