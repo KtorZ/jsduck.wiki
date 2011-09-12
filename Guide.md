@@ -142,6 +142,8 @@ Here you can also see the syntax for optional parameters (these are enclosed in 
      * @param {Number} fn.index Index of the item.
      * @param {Number} fn.return Should return a numeric score between 0 and 1.
      *
+     * @param {Object} scope Value for `this`.
+     *
      * @return {Object[]} Array of objects with fields:
      * @return {Object} return.item The original item
      * @return {Number} return.score The score
