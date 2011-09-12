@@ -107,3 +107,46 @@ Lastly there are few properties of classes that can't be auto-detected:
 - `@hide` or `@private` marks the class as being for internal use only.
 - `@author` and `@docauthor` allow documenting the names of code and documentation authors. You might want to check out the `--meta-tags` command line option for specifying additional tags like these.
 
+## Members
+
+All doc-comments following a class doc-comment will be assumed to be members of that class.
+There are four types of members: configs, properties, methods, events.
+
+### Methods
+
+When doc-comment is followed by a function it's auto-detected as method. When auto-detection
+fails you can use `@method` optionally followed by a function name.  A common example where
+auto-detection fails is closures:
+
+    /**
+     * Returns a unique ID for use in HTML id attribute.
+     * @param {String} [prefix="id-"] The prefix for the ID.
+     * @return {String} the new ID
+     * @method
+     */
+    getId: (function(){
+        var map = {};
+        return function(prefix){ return ++map[prefix || "id-"]; };
+    })(),
+
+Here you can also see the syntax for optional parameters (these are enclosed in square brackets) and their default values. I won't bother explaining the normal `@param` and `@return` syntax and will instead diverge into a more complex example:
+
+    /**
+     * Calculates the score for each item in the array.
+     *
+     * @param {Array} array The input array.
+     *
+     * @param {Function} fn The callback function.
+     * For every item in array the function will be called with:
+     * @param {Object} fn.item The item itself.
+     * @param {Number} fn.index Index of the item.
+     * @param {Number} fn.return Should return a numeric score between 0 and 1.
+     *
+     * @return {Object[]} Array of objects with fields:
+     * @return {Object} return.item The original item
+     * @return {Number} return.score The score
+     */
+    score: function(array, fn, scope){
+
+Here you see a syntax for describing parameters and return values of Function or Object type. For objects you can describe each property. For callback functions you can describe the parameters and return value. And of course you can do this all recursively however complex parameters or return values you need.
+
