@@ -197,3 +197,28 @@ Unlike with parameters, all configs are optional by default. But there is a spec
      * @cfg {Ext.data.Store} store (required)
      * The store to use for this view.
      */
+
+### Properties
+
+The syntax for `@property` is the same as for `@cfg`, with the only except there can be no required properties:
+
+    /**
+     * @property {Boolean} [readOnly=false]
+     * True when component is in read-only state.
+     */
+
+Like with configs, you can take advantage of auto-detection. And with properties you can leave off the `@property` tag entirely:
+
+    /**
+     * True when component is in read-only state.
+     */
+    readOnly: false,
+
+For properties there is one extra legacy tag - `@type` - which just defines the type of the property:
+
+    /**
+     * True when component is in read-only state.
+     * @type Boolean
+     */
+    readOnly: getReadOnly(),
+
