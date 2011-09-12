@@ -157,6 +157,16 @@ I won't bother explaining the normal `@param` and `@return` syntax and will inst
 
 Here you see a syntax for describing parameters and return values of Function or Object type. For objects you can describe each property. For callback functions you can describe the parameters and return value. And of course you can do this all recursively however complex parameters or return values you need.
 
+Constructors are documented just like normal methods:
+
+    /**
+     * Creates new Duck from proper duck egg.
+     * @param {DuckEgg} egg  Egg with DNA configuration for new duck.
+     */
+    constructor: function(egg) {
+
+You can also use the `@constructor` tag which for JSDuck means `@method constructor`. The `@constructor` tag can for legacy reasons be used inside class doc-comment. Don't use it like this in new code.
+
 ### Events
 
 Events are a lot like methods, except that they don't have return values. Also it probably doesn't make sense to have optional parameters.
