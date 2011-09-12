@@ -250,4 +250,8 @@ All types of members share the following tags:
 
 - `@deprecated` marks member as deprecated. It's optionally followed by version number and description. For example `@deprecated 4.0.6 Use {@link #foo} instead`.
 
+- `@member ClassName` defines that the member belongs to the specified class, not to the one who's doc-comment precedes it.
+
+- `@alias ClassName#member` defines that this member is alias of the specified member. All the documentation from the referenced member will be pulled into the docs of this member. Useful to avoid repeating the documentation when two members to the same thing.
+
 Not all of these will make sense for all types of members.
