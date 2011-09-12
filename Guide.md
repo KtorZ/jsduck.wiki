@@ -200,7 +200,7 @@ Unlike with parameters, all configs are optional by default. But there is a spec
 
 ### Properties
 
-The syntax for `@property` is the same as for `@cfg`, with the only except there can be no required properties:
+The syntax for `@property` is the same as for `@cfg`, with the only exception there can be no required properties:
 
     /**
      * @property {Boolean} [readOnly=false]
