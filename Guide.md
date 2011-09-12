@@ -200,6 +200,8 @@ Unlike with parameters, all configs are optional by default. But there is a spec
      * The store to use for this view.
      */
 
+Configs can also be part of class doc-comment. This is to support legacy code. Don't use this.
+
 ### Properties
 
 The syntax for `@property` is the same as for `@cfg`, with the only exception there can be no required properties:
