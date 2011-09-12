@@ -104,7 +104,7 @@ It can also be a named function:
 
 Lastly there are few properties of classes that can't be auto-detected:
 
-- `@hide` or `@private` marks the class as being for internal use only.
+- `@hide`, `@ignore` or `@private` marks the class as being for internal use only.
 - `@author` and `@docauthor` allow documenting the names of code and documentation authors. You might want to check out the `--meta-tags` command line option for specifying additional tags like these.
 
 ## Members
@@ -236,3 +236,18 @@ For properties there is one extra legacy tag - `@type` - which just defines the 
      */
     readOnly: getReadOnly(),
 
+### Common tags for all members
+
+All types of members share the following tags:
+
+- `@private`, `@ignore` and `@hide` remove the member completely from documentation. As if the doc-comment never was there.
+
+- `@protected` marks member as protected. (Protected methods should be only called by child classes).
+
+- `@static` marks member as static. Note that static members aren't inherited by default.
+
+- `@inheritable` makes a static member inheritable.
+
+- `@deprecated` marks member as deprecated. It's optionally followed by version number and description. For example `@deprecated 4.0.6 Use {@link #foo} instead`.
+
+Not all of these will make sense for all types of members.
