@@ -191,6 +191,8 @@ For configs with simple literal values one can take advantage of auto-detection 
 
 The above will be auto detected as config option `cls` of type `String[]` with default value `["x-component", "x-item"]`.
 
+JsDuck will auto-detect `Number`, `String`, `Boolean`, `RegExp` and `Function` types. Everything else will be labeled as `Object`.
+
 Unlike with parameters, all configs are optional by default. But there is a special syntax for marking up required configs:
 
     /**
