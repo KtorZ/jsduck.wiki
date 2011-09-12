@@ -252,6 +252,6 @@ All types of members share the following tags:
 
 - `@member ClassName` defines that the member belongs to the specified class, not to the one who's doc-comment precedes it.
 
-- `@alias ClassName#member` defines that this member is alias of the specified member. All the documentation from the referenced member will be pulled into the docs of this member. Useful to avoid repeating the documentation when two members to the same thing.
+- `@alias ClassName#member` defines that this member is alias of the specified member. All the documentation from the referenced member will be pulled into the docs of this member. Useful to avoid repeating the documentation when two members do the same thing.
 
 Not all of these will make sense for all types of members.
