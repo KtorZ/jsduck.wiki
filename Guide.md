@@ -112,6 +112,9 @@ Lastly there are few properties of classes that can't be auto-detected:
 All doc-comments following a class doc-comment will be assumed to be members of that class.
 There are four types of members: configs, properties, methods, events.
 
+Only methods are auto-detected.  Everything not looking like a method will be assumed to be a property.
+So be sure to always use @event and @cfg for documenting events and configs.
+
 ### Methods
 
 When doc-comment is followed by a function it's auto-detected as method. When auto-detection
