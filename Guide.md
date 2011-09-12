@@ -170,3 +170,30 @@ Events are a lot like methods, except that they don't have return values. Also i
 
 `@event` can be followed by event name, but in the above case it is auto-detected.
 
+### Configs
+
+Configs are a lot like method parameters. They can have default values and sub-properties.
+
+    /**
+     * @cfg {Object} size Size of the item.
+     * @cfg {Number} [size.width=0]
+     * @cfg {Number} [size.height=0]
+     */
+    size: {width: 0, height: 0},
+
+For configs with simple literal values one can take advantage of auto-detection of the type, the name and even of the default value:
+
+    /**
+     * @cfg
+     * CSS class names to apply for root element.
+     */
+    cls: ["x-component", "x-item"],
+
+The above will be auto detected as config option `cls` of type `String[]` with default value `["x-component", "x-item"]`.
+
+Unlike with parameters, all configs are optional by default. But there is a special syntax for marking up required configs:
+
+    /**
+     * @cfg {Ext.data.Store} store (required)
+     * The store to use for this view.
+     */
