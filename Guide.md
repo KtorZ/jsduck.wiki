@@ -132,7 +132,9 @@ auto-detection fails is closures:
         return function(prefix){ return ++map[prefix || "id-"]; };
     })(),
 
-Here you can also see the syntax for optional parameters (these are enclosed in square brackets) and their default values. I won't bother explaining the normal `@param` and `@return` syntax and will instead diverge into a more complex example:
+Here you can also see the syntax for optional parameters (these are enclosed in square brackets) and their default values. There's also an old syntax for optional parameters where you write "(optional)" right after parameter name.
+
+I won't bother explaining the normal `@param` and `@return` syntax and will instead diverge into a more complex example:
 
     /**
      * Calculates the score for each item in the array.
@@ -154,4 +156,17 @@ Here you can also see the syntax for optional parameters (these are enclosed in 
     score: function(array, fn, scope){
 
 Here you see a syntax for describing parameters and return values of Function or Object type. For objects you can describe each property. For callback functions you can describe the parameters and return value. And of course you can do this all recursively however complex parameters or return values you need.
+
+### Events
+
+Events are a lot like methods, except that they don't have return values. Also it probably doesn't make sense to have optional parameters.
+
+    /**
+     * @event
+     * Triggered after component gets hidden.
+     * @param {Ext.Component}
+     */
+    "hide",
+
+`@event` can be followed by event name, but in the above case it is auto-detected.
 
