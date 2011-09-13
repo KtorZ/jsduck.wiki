@@ -1,4 +1,4 @@
-* 3.0.pre - Completely new theme with tabs
+* 3.0.pre - Completely new theme with tabs (September 8th, 2011)
   * Tabs are back
   * Separate front page
   * Guides in separate section
@@ -13,7 +13,7 @@
   * No more --show-private-classes option, private classes now always shown.
   * Lots and lots of other fixes...
 
-* 2.0.pre4 - Fixes for the previous pre-release.
+* 2.0.pre4 - Fixes for the previous pre-release (July 15th, 2011)
   * Paging of search results.
   * Support opening classes in tree in new tabs in IE and Firefox.
   * Include upgraded version of prettifier, fixing formatting in IE.
@@ -25,22 +25,22 @@
   * Don't exclude static members from singleton classes, simply print
     warning about using @static in singleton class.
 
-* 2.0.pre3 - Bogus release, skipped.
+* 2.0.pre3 - Bogus release, skipped (July 15th, 2011)
 
-* 2.0.pre2 - Fixes for the previous pre-release.
+* 2.0.pre2 - Fixes for the previous pre-release (July 6th, 2011)
   * New --stdout command line option.
   * Fix opening links in new tabs.
   * Few other small bugfixes and enhancements.
 
-* 2.0.pre - Completely overhauled Ext4-themed version.
+* 2.0.pre - Completely overhauled Ext4-themed version (June 30th, 2011)
   * A lot of changes since 0.6 releases.
 
-* 0.6.1 - Bug fixes.
+* 0.6.1 - Bug fixes (July 7th, 2011)
   * Fix scrolling to class members in Chrome 12.
   * Make JSDuck work with Ruby 1.8.6.
   * Upgrade the embedded ExtJS to 3.4.0.
 
-* 0.6 - JsDuck is now used for creating the official ExtJS4 documentation.
+* 0.6 - JsDuck is now used for creating the official ExtJS4 documentation (April 27th, 2011)
   * Automatic linking of class names found in comments.  Instead of writing
     `{@link Ext.Panel}` one can simply write `Ext.Panel` and link will be
     automatically created.
@@ -67,7 +67,7 @@
     For now, it's possible to document SASS variables and mixins.
   * Several bug fixes.
 
-* 0.5 - Search and export
+* 0.5 - Search and export (March 29th, 2011)
   * Search from the actually generated docs (not through sencha.com)
   * JSON export with --json switch.
   * Listing of mixed into classes.
@@ -75,13 +75,13 @@
   * Accepting directories as input (those are scanned for .js files)
   * Many bug fixes.
 
-* 0.4 - Ext4 support
+* 0.4 - Ext4 support (February 28th, 2011)
   * Support for Ext.define() syntax from ExtJS 4.
   * Showing @xtype and @author information on generated pages.
   * Showing filename and line number in warnings.
   * Fix for event showing the same doc as method with same name.
 
-* 0.3 - Performance improvements
+* 0.3 - Performance improvements (February 11th, 2011)
   * Significant peed improvements - most importantly utilizing
     multiple CPU-s (if available) to speed things up.  On my 4-core
     box JsDuck is now even faster than ext-doc.
@@ -89,10 +89,10 @@
   * Support for comma-first coding style
   * Few other fixes to JavaScript parsing
 
-* 0.2 - most features of ext-doc supported.
+* 0.2 - most features of ext-doc supported (January 10th, 2011)
   * Links from documentation to source code
   * Syntax highlighting of code examples
   * Tree of parent classes
   * List of subclasses
 
-* 0.1 - initial version.
+* 0.1 - initial version (December 27th, 2010)
