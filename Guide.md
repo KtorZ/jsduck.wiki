@@ -33,6 +33,8 @@ Second, JSDuck tries to infer as much information from code as possible.
 For this it looks at the code that immediately follows the doc-comment.
 To see this in action, we have to get into the details...
 
+[ext-doc]: http://ext-doc.org/
+
 ## Classes
 
 Documenting an Ext JS 4 class will be a breeze if you are using the standard
