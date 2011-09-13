@@ -257,6 +257,19 @@ All types of members share the following tags:
 Not all of these will make sense for all types of members.
 
 
+## Type definitions
+
+Throughout this guide you've seen type definitions like `{Number}`. These aren't just arbitrary strings enclosed in curly braces - there's a specific syntax for specifying types and JSDuck will check that you follow it. Here's a short overview of supported syntax:
+
+- `{Ext.Element}` - a single Ext.Element.
+- `{String[]}` - array of strings.
+- `{String[][]}` - 2D array of strings.
+- `{Number/String/Boolean}` - either number, string, or boolean.
+- `{Boolean...}` - variable number of boolean arguments.
+
+JSDuck will also check that you don't reference any unknown types.  For example if you specify `{Foo}` and you don't have class Foo included to you documentation, JSDuck will produce a warning. Warnings aren't thrown for JavaScript builtin types (Object, String, Number, Boolean, RegExp, Function, Array, Arguments, Date, Error) and few DOM types (HTMLElement, XMLElement, NodeList, TextNode, CSSStyleSheet, CSSStyleRule, Event).  To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
+
+
 ## Cross-references
 
 Inside comments you can link to classes and class members using the
