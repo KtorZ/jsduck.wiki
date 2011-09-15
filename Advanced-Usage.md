@@ -1,5 +1,7 @@
 This page covers some advanced command line options that allow you to create guides, videos and other sections that the [official Ext JS 4 documentation][official] has.
 
+But bear in mind that most of the stuff here is subject to change. The further you read the nastier and hackier it gets. You have been warned.
+
 [official]: http://docs.sencha.com/ext-js/4-0/
 
 
