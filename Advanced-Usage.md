@@ -54,12 +54,12 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
                 {
                     "name": "getting_started",
                     "title": "Getting Started with Ext JS 4",
-                    "description": "This introduction to Ext JS 4 explains how you can get started with creating your first application."
+                    "description": "This introduction to Ext JS 4 explains how you can get started."
                 },
                 {
                     "name": "class_system",
                     "title": "The Class System",
-                    "description": "This manual is intended for any developer who wants to create new or extend existing classes with the new class system in Ext JS 4.x."
+                    "description": "Creating classes with the new class system in Ext JS 4.x."
                 },
                 ...
             ]
