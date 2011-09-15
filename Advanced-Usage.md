@@ -1,10 +1,14 @@
 This page covers some advanced command line options that allow you to create guides, videos and other sections that the [official Ext JS 4 documentation][official] has.
 
+[official]: http://docs.sencha.com/ext-js/4-0/
+
+
 ## The welcome page
 
 This is the simplest. Just use `--welcome=path/to/your-page.html`. The file should contain only the `<body>` part of an HTML file. You might also want to include your own stylesheet, which you can place to the `<head>` section using something like that:
 
     --head-html='<link rel="stylesheet" href="style.css" type="text/css">'
+
 
 ## Class categories
 
@@ -38,5 +42,45 @@ To create the listing of classes by categories as seen on the opening page of AP
 
 You can list the classes one-by-one or use the wildcard `*` to let JSDuck include all the classes matching the specified pattern.
 
-[official]: http://docs.sencha.com/ext-js/4-0/
+
+## Guides
+
+To include guides use the `--guides` option to specify a path to a JSON file with the following structure:
+
+    [
+        {
+            "title": "Ext JS 4 Guides",
+            "items": [
+                {
+                    "name": "getting_started",
+                    "title": "Getting Started with Ext JS 4",
+                    "description": "This introduction to Ext JS 4 explains how you can get started with creating your first application."
+                },
+                {
+                    "name": "class_system",
+                    "title": "The Class System",
+                    "description": "This manual is intended for any developer who wants to create new or extend existing classes with the new class system in Ext JS 4.x."
+                },
+                ...
+            ]
+        },
+        ...
+    ]
+
+Each `name` must refer to a directory residing in the subdirectory `guides/` relative to the location of guides JSON file. Each guide directory must contain a `README.md` file that contains the guide in Markdown format. Also there should be an `icon-lg.png` file that will be used as an icon for the guide in guides index page. Finally the directory can contain image files referenced from the markdown file using the syntax:
+
+    ![Alt text](some-image.png)
+
+In short, you need the following directory structure for guides:
+
+    somedir/
+        guides.json
+        guides/
+            getting_started/
+                README.md
+                icon-lg.png
+                some-image.png
+            class_system/
+                README.md
+                icon-lg.png
 
