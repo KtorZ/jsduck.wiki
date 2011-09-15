@@ -113,3 +113,34 @@ Like with guides you specify a link to JSON file using the `--videos` option. JS
 
 Note that the whole videos thing is currently highly tied with Vimeo. The `id` must be a valid Vimeo video clip ID. `thumb` is a reference to thumbnail image of video.
 
+## Examples
+
+Again the `--examples` options allows you to specify a JSON file which should have the following structure:
+
+    [
+        {
+            "title": "Combination Examples",
+            "items": [
+                {
+                    "text": "Feed Viewer",
+                    "url": "feed-viewer/feed-viewer.html",
+                    "icon": "feeds.gif",
+                    "desc": "RSS feed reader example application.",
+                    "status": "updated"
+                },
+                {
+                    "text": "Web Desktop",
+                    "url": "desktop/desktop.html",
+                    "icon": "desktop.gif",
+                    "desc": "A desktop in the browser using Ext components.",
+                    "status": "updated"
+                },
+                ...
+            ]
+        },
+        ...
+    ]
+
+The `url` specifies the example file relative to the directory where the JSON file is. `icon` refers to a file in directory `shared/screens/`. You need to copy all the examples by yourself to `jsduck-output/extjs/examples/` directory.
+
+Examples are just one big hack currently...
