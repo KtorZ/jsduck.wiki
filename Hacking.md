@@ -70,3 +70,36 @@ Happy hacking.
 [RSpec]: http://rspec.info/
 [compass]: http://compass-style.org/
 [sdk-tools]: http://www.sencha.com/products/sdk-tools/
+
+## Building the gem file
+
+Update JSDuck version number in `jsduck.gemfile` and `jsduck/lib/options.rb`.
+Then simply run the gem task:
+
+    $ rake gem
+
+Upload the gem to RubyGems.org or whatever you please.
+
+## Building Windows executable
+
+You need a working Ruby installation on your Windows machine and the [ocra][] gem which is used for creating the actual .exe.
+
+Install latest JSDuck:
+
+    gem install --pre jsduck
+    # or from a local .gem file
+    gem install jsduck-3.0.pre.gem
+
+Try it out with builtin classes:
+
+    jsduck -o docs --processes=0 --verbose --builtin-classes
+
+Locate the jsduck executable in gems directory and build it with ocra. Something like this:
+
+    ocra C:\Ruby187\lib\ruby\gems\1.8\gems\jsduck-3.0.pre\bin\jsduck -- -p 0
+
+Test the executable.
+
+    jsduck.exe -o docs --verbose --builtin-classes
+
+Rename to the correct version and upload to Github.
