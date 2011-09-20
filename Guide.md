@@ -159,6 +159,8 @@ I won't bother explaining the normal `@param` and `@return` syntax and will inst
 
 Here you see a syntax for describing parameters and return values of Function or Object type. For objects you can describe each property. For callback functions you can describe the parameters and return value. And of course you can do this all recursively however complex parameters or return values you need.
 
+For template methods, meant to be overridden for extending the class, use the `@template` tag to differentiate them in docs.
+
 Constructors are documented just like normal methods:
 
     /**
