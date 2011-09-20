@@ -212,11 +212,46 @@ Unlike with parameters, all configs are optional by default. But there is a spec
      * The store to use for this view.
      */
 
+For Ext JS 4 configs that get auto-generated get/set methods the `@accessor` tag can be used to let JSDuck also generate automatic getter/setter documentation:
+
+    Ext.define("MyClass", {
+        config: {
+            /**
+             * @cfg {Ext.data.Store} store (required)
+             * The store to use for this view.
+             * @accessor
+             */
+            store: undefined
+        }
+    });
+
+This will be interpreted by JSDuck as if you had written:
+
+    Ext.define("MyClass", {
+        config: {
+            /**
+             * @cfg {Ext.data.Store} store (required)
+             * The store to use for this view.
+             */
+            store: undefined
+            /**
+             * @method setStore
+             * Sets the value of {@link #store}.
+             * @param {Ext.data.Store} store
+             */
+            /**
+             * @method getStore
+             * Returns the value of {@link #store}.
+             * @return {Ext.data.Store}
+             */
+        }
+    });
+
 Configs can also be part of class doc-comment. This is to support legacy code. Don't use this.
 
 ### Properties
 
-The syntax for `@property` is the same as for `@cfg`, with the only exception there can be no required properties:
+The syntax for `@property` is almost the same as for `@cfg` (there can be no required properties and @accessor's):
 
     /**
      * @property {Boolean} [readOnly=false]
