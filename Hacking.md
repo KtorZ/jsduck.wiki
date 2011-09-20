@@ -73,8 +73,7 @@ Happy hacking.
 
 ## Building the gem file
 
-Update JSDuck version number in `jsduck.gemfile` and `jsduck/lib/options.rb`.
-Then simply run the gem task:
+Update JSDuck version number and release date in `jsduck.gemspec` and version number in `jsduck/lib/options.rb`. Then simply run the gem task:
 
     $ rake gem
 
