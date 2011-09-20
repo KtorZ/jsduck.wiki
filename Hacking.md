@@ -103,3 +103,5 @@ Test the executable.
     jsduck.exe -o docs --verbose --builtin-classes
 
 Rename to the correct version and upload to Github.
+
+[ocra]: https://github.com/larsch/ocra
