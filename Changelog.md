@@ -1,6 +1,6 @@
 * 3.0.pre3 - Introducing custom tags (October 17th, 2011)
-  * Completely new system for defining custom tags.
-  * New --images option to replace the manual copying of images.
+  * Completely redesigned system for defining custom tags.
+  * New `--images` option to replace the manual copying of images.
   * Support for `{@img}`tag in guides.
   * Listing of `requires` and `uses` classes on sidebar.
   * Listing all source files of a class.
