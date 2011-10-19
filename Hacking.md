@@ -91,11 +91,11 @@ Install latest JSDuck:
 
 Try it out with builtin classes:
 
-    jsduck -o docs --processes=0 --verbose --builtin-classes
+    jsduck -o docs --verbose --builtin-classes
 
 Locate the jsduck executable in gems directory and build it with ocra. Something like this:
 
-    ocra C:\Ruby187\lib\ruby\gems\1.8\gems\jsduck-3.0.pre\bin\jsduck -- -p 0
+    ocra C:\Ruby187\lib\ruby\gems\1.8\gems\jsduck-3.0.pre\bin\jsduck
 
 Test the executable.
 
