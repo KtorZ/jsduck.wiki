@@ -249,6 +249,8 @@ This will be interpreted by JSDuck as if you had written:
         }
     });
 
+Config options may also be defined in `eventedConfig:` property which additionally generates a `'<config-name>change'` event. To auto-document that event include `@evented` tag alongside `@accessor`.
+
 Configs can also be part of class doc-comment. This is to support legacy code. Don't use this.
 
 ### Properties
