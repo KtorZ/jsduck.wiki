@@ -344,6 +344,9 @@ the member name:
 
     Listen to the {@link Ext.data.Store#event-load load event}
 
+Or you might need to reference a static method when an instance method of the same name exists:
+
+    Use {@link Ext.form.field.Field#static-method-getName getName} to get class name.
 
 ## Images
 
