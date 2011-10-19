@@ -145,14 +145,14 @@ I won't bother explaining the normal `@param` and `@return` syntax and will inst
      *
      * @param {Function} fn The callback function.
      * For every item in array the function will be called with:
-     * @param {Object} fn.item The item itself.
+     * @param {Mixed} fn.item The item itself.
      * @param {Number} fn.index Index of the item.
      * @param {Number} fn.return Should return a numeric score between 0 and 1.
      *
      * @param {Object} scope Value for `this`.
      *
      * @return {Object[]} Array of objects with fields:
-     * @return {Object} return.item The original item
+     * @return {Mixed} return.item The original item
      * @return {Number} return.score The score
      */
     score: function(array, fn, scope){
@@ -308,8 +308,9 @@ Throughout this guide you've seen type definitions like `{Number}`. These aren't
 - `{Number/String/Boolean}` - either number, string, or boolean.
 - `{Boolean...}` - variable number of boolean arguments.
 
-JSDuck will also check that you don't reference any unknown types.  For example if you specify `{Foo}` and you don't have class Foo included to you documentation, JSDuck will produce a warning. Warnings aren't thrown for JavaScript builtin types (Object, String, Number, Boolean, RegExp, Function, Array, Arguments, Date, Error) and few DOM types (HTMLElement, XMLElement, NodeList, TextNode, CSSStyleSheet, CSSStyleRule, Event).  To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
+JSDuck will also check that you don't reference any unknown types.  For example if you specify `{Foo}` and you don't have class Foo included to you documentation, JSDuck will produce a warning. Warnings aren't thrown for JavaScript builtin types (`Object`, `String`, `Number`, `Boolean`, `RegExp`, `Function`, `Array`, `Arguments`, `Date`, `Error`) and few DOM types (`HTMLElement`, `XMLElement`, `NodeList`, `TextNode`, `CSSStyleSheet`, `CSSStyleRule`, `Event`).  To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
 
+To document a variable that can be of any type whatsoever, use the `Mixed` type. But try to keep its use to the minimum, always prefer the `{Foo/Bar/Baz}` syntax to list possible types.
 
 ## Cross-references
 
