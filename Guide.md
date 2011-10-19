@@ -354,23 +354,19 @@ You can include images inside the documentation using the `{@img}` tag:
 
     {@img path/to/image.png alt text}
 
-By default images are expected to reside inside the `doc-resources/`
-directory.  So if you write:
+The paths should be relative to the directory specified by `--images` option (there can
+be more than one to list multiple search paths).
 
-    {@img fruits/apple.png A tasty apple}
+For ExtJS 4 you can simply refer to the doc-resources directory of downloaded release:
 
-It will be converted to the following HTML:
+    $ jsduck extjs-4.0.2/src --images=extjs-4.0.2/docs/doc-resources --output my-docs
 
-    <p><img src="doc-resources/fruits/apple.png" alt="A tasty apple"/></p>
+All the linked images will then be copied over to output directory, while `{@img}` tags
+will become repleced with markup like:
 
-When generating the docs, you are expected to ensure this directory exists.
-For ExtJS 4 you can simply copy it over from the downloaded release:
+    <p><img src="doc-resources/path/to/image.png" alt="alt text"/></p>
 
-    $ jsduck extjs-4.0.2/src --output my-docs
-    $ cp -r extjs-4.0.2/docs/doc-resources my-docs/doc-resources
-
-For full control you can use the `--img` command line option to specify
-the exact markup `{@img}` tags will be replaced with.
+For full control over the created markup you can use the `--img` command line option.
 
 
 ## Code examples
