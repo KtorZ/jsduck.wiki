@@ -144,3 +144,27 @@ Again the `--examples` options allows you to specify a JSON file which should ha
 The `url` specifies the example file relative to the directory where the JSON file is. `icon` refers to a file in directory `shared/screens/`. You need to copy all the examples by yourself to `jsduck-output/extjs/examples/` directory.
 
 Examples are just one big hack currently...
+
+## Custom tags
+
+JSDuck 3.0.pre3 implements support for custom tags - meant for marking up class-level metadata like author, date, license, version, etc. Each tag is implemented as a Ruby class extending from JsDuck::MetaTag. Here's an example implementation of a `@license` tag:
+
+    require "jsduck/meta_tag"
+
+    class LicenseTag < JsDuck::MetaTag
+      def initialize
+        # This defines the name of the @tag
+        @name = "license"
+        # Without this, tag contents will end at first newline
+        @multiline = true
+      end
+
+      # This will be called with an array of all @license tags on one class.
+      # One can make use of the #format method to easily support
+      # Markdown and {@link} tags inside the contents of the tag.
+      def to_html(licenses)
+        "<h2>Licenses:</h2>" + licenses.map {|lic| format(lic) }.join("\n")
+      end
+    end
+
+You then pass the path of this file through `--meta-tags` option to JSDuck.
