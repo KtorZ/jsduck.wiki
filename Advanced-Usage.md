@@ -67,9 +67,9 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
         ...
     ]
 
-Each `name` must refer to a directory residing in the subdirectory `guides/` relative to the location of guides JSON file. Each guide directory must contain a `README.md` file that contains the guide in Markdown format. Also there should be an `icon-lg.png` file that will be used as an icon for the guide in guides index page. Finally the directory can contain image files referenced from the markdown file using the syntax:
+Each `name` must refer to a directory residing in the subdirectory `guides/` relative to the location of guides JSON file. Each guide directory must contain a `README.md` file that contains the guide in Markdown format. Also there should be an `icon-lg.png` file that will be used as an icon for the guide in guides index page. Finally the directory can contain image files referenced from the markdown file using the @img tag:
 
-    ![Alt text](some-image.png)
+    {@img some-image.png Alt text}
 
 In short, you need the following directory structure for guides:
 
