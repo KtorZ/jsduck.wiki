@@ -29,6 +29,8 @@ following template:
     OUT_DIR='/path/to/ouput/dir'
     # path to SDK (for developers at Sencha)
     SDK_DIR='/path/to/SDK'
+    # path to Animator (for developers at Sencha)
+    ANIMATOR_DIR='/path/to/Animator'
 
 These config options define the input and output directories for the
 ext4 rake task.  Leave out the SDK_DIR option if you are not a Sencha
