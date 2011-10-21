@@ -359,7 +359,7 @@ be more than one to list multiple search paths).
 
 For ExtJS 4 you can simply refer to the doc-resources directory of downloaded release:
 
-    $ jsduck extjs-4.0.2/src --images=extjs-4.0.2/docs/doc-resources --output my-docs
+    $ jsduck extjs-4.0.7/src --images=extjs-4.0.7/docs/doc-resources --output my-docs
 
 All the linked images will then be copied over to output directory, while `{@img}` tags
 will become repleced with markup like:
@@ -374,8 +374,8 @@ For full control over the created markup you can use the `--img` command line op
 Code examples should be indented with four spaces like the Markdown syntax
 prescribes.  These examples will be automatically syntax-highlighted.
 
-For Ext JS 4 you can turn the examples into **live examples** by adding
-an @example tag at the beginning (must also be indented):
+You can optionally turn the examples into **live examples** by adding
+an @example tag at the beginning of code block (must also be indented):
 
     /**
      * See the example:
@@ -390,4 +390,52 @@ an @example tag at the beginning (must also be indented):
 These are useful for demoing visible components.  The code should be stand-alone
 and render the component into document body.
 
-**Note:** For now the live examples are limited to Ext JS 4 builtin components.  Expect more in the future...
+By default you can only demo builtin Ext JS 4 components. For live examples of
+your own components you should modify the default HTML file that's used for
+running the examples:
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <title>Sencha Examples</title>
+     
+        <script type="text/javascript" src="extjs/ext-all.js"></script>
+        <link rel="stylesheet" type="text/css" href="extjs/resources/css/ext-all.css">
+     
+        <script type="text/javascript">
+            function loadInlineExample(code, options) {
+                try {
+                    document.body.innerHTML = '';
+                    eval(code);
+                } catch (e) {
+                    document.body.innerHTML = e;
+                }
+            }
+        </script>
+    </head>
+    <body>
+    </body>
+    </html>
+
+Create a modified version of this file and pass it to JSDuck through `--eg-iframe`
+option. The file will then be copied to the directory you specified by `--output`
+option.
+
+You will probably want to change the `<script>` and `<link>` tags to point to your
+own JavaScript and CSS files - you need to copy any such custom resources into
+the docs output directory by your own.
+
+When the live example is activated the `loadInlineExample` function is called with
+the source code of the example and an options object which will contain options
+written after the @example tag:
+
+    @example preview small frame
+
+In the case of above example you will receive the following options object:
+
+    {preview: true, small: true, frame: true}
+
+Of these the `preview` option is special - it will start up the example in live
+preview mode (otherwise it starts in code editor mode). For any other options it's
+up to your code inside the iframe of what to do with them.
