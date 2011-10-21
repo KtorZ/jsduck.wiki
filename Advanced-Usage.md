@@ -143,7 +143,76 @@ Again the `--examples` options allows you to specify a JSON file which should ha
 
 The `url` specifies the example file relative to the directory where the JSON file is. `icon` refers to a file in directory `shared/screens/`. You need to copy all the examples by yourself to `jsduck-output/extjs/examples/` directory.
 
-Examples are just one big hack currently...
+Examples are just one big hack currently... look at the next Inline Examples section for something more solid:
+
+## Inline examples
+
+In addition to simple syntax-highlighted code blocks that you get by indenting
+code by 4 spaces, you can optionally turn them into **live examples**
+by adding an @example tag at the beginning of a code block (must also be indented):
+
+    /**
+     * See the example:
+     *
+     *     @example
+     *     Ext.create('Ext.Button', {
+     *         text: 'Click me',
+     *         renderTo: Ext.getBody()
+     *     });
+     */
+
+These are useful for demoing visible components.  The code should be stand-alone
+and render the component into document body.
+
+By default you can only demo builtin Ext JS 4 components. For live examples of
+your own components you should modify the default HTML file that's used for
+running the examples:
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <title>Sencha Examples</title>
+     
+        <script type="text/javascript" src="extjs/ext-all.js"></script>
+        <link rel="stylesheet" type="text/css" href="extjs/resources/css/ext-all.css">
+     
+        <script type="text/javascript">
+            function loadInlineExample(code, options) {
+                try {
+                    document.body.innerHTML = '';
+                    eval(code);
+                } catch (e) {
+                    document.body.innerHTML = e;
+                }
+            }
+        </script>
+    </head>
+    <body>
+    </body>
+    </html>
+
+Create a modified version of this file and pass it to JSDuck through `--eg-iframe`
+option. The file will then be copied to the directory you specified by `--output`
+option.
+
+You will probably want to change the `<script>` and `<link>` tags to point to your
+own JavaScript and CSS files - you need to copy any such custom resources into
+the docs output directory by your own.
+
+When the live example is activated the `loadInlineExample` function is called with
+the source code of the example and an options object which will contain options
+written after the @example tag:
+
+    @example preview small frame
+
+In the case of above example you will receive the following options object:
+
+    {preview: true, small: true, frame: true}
+
+Of these the `preview` option is special - it will start up the example in live
+preview mode (otherwise it starts in code editor mode). For any other options it's
+up to your code inside the iframe of what to do with them.
 
 ## Custom tags
 
@@ -168,3 +237,4 @@ JSDuck 3.0 implements support for custom tags - meant for marking up class-level
     end
 
 You then pass the path of this file through `--meta-tags` option to JSDuck.
+
