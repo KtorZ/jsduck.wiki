@@ -14,7 +14,7 @@ This is the simplest. Just use `--welcome=path/to/your-page.html`. The file shou
 
 ## Class categories
 
-To create the listing of classes by categories as seen on the opening page of API Documentation, you use the `--categories` option to specify a JSON file that defines which classes belong to which categories. The file should have the following structure:
+By default the list of classes on the opening page if API documentation is auto-generated based on the namespaces. To have some more control use the `--categories` option to specify a JSON file that defines which classes belong to which categories. The file should have the following structure:
 
     [
         {
@@ -147,7 +147,7 @@ Examples are just one big hack currently...
 
 ## Custom tags
 
-JSDuck 3.0.pre3 implements support for custom tags - meant for marking up class-level metadata like author, date, license, version, etc. Each tag is implemented as a Ruby class extending from JsDuck::MetaTag. Here's an example implementation of a `@license` tag:
+JSDuck 3.0 implements support for custom tags - meant for marking up class-level metadata like author, date, license, version, etc. Each tag is implemented as a Ruby class extending from JsDuck::MetaTag. Here's an example implementation of a `@license` tag:
 
     require "jsduck/meta_tag"
 
