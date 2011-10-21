@@ -1,3 +1,10 @@
+* 3.0 - Final touches (October 21st, 2011)
+  * Autogeneration of categories page.
+  * New `--eg-iframe` option to allow custom inline examples.
+  * Allow multiple `--head-html` and `--body-html` options to be used.
+  * Better handling of `--local-storage-db` option.
+  * Better regex tokenization in lexer.
+
 * 3.0.pre3 - Introducing custom tags (October 17th, 2011)
   * Completely redesigned system for defining custom tags.
   * New `--images` option to replace the manual copying of images.
