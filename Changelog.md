@@ -1,3 +1,6 @@
+* 3.0.1 - Downgrade required RubyGems (October 22nd, 2011)
+  * Require RubyGems >= 1.3.5 instead of 1.3.7.
+
 * 3.0 - Final touches (October 21st, 2011)
   * Autogeneration of categories page.
   * New `--eg-iframe` option to allow custom inline examples.
