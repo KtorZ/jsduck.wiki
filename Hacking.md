@@ -87,9 +87,9 @@ You need a working Ruby installation on your Windows machine and the [ocra][] ge
 
 Install latest JSDuck:
 
-    gem install --pre jsduck
+    gem install jsduck
     # or from a local .gem file
-    gem install jsduck-3.0.pre.gem
+    gem install jsduck-3.0.gem
 
 Try it out with builtin classes:
 
@@ -97,7 +97,7 @@ Try it out with builtin classes:
 
 Locate the jsduck executable in gems directory and build it with ocra. Something like this:
 
-    ocra C:\Ruby187\lib\ruby\gems\1.8\gems\jsduck-3.0.pre\bin\jsduck
+    ocra C:\Ruby187\lib\ruby\gems\1.8\gems\jsduck-3.0\bin\jsduck
 
 Test the executable.
 
