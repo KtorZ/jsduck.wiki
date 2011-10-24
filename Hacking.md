@@ -18,13 +18,13 @@ If everything is green continue with some configuration.  Copy an
 ExtJS 4 download inside template/extjs directory (you might just
 create a symlink if you wish so):
 
-    $ cp -r path/to/ext-4.0.2a template/extjs
+    $ cp -r path/to/ext-4.0.7 template/extjs
 
 Now create a file `sdk-vars.rb` inside the jsduck directory.  Use the
 following template:
 
     # path to Ext JS 4 build
-    EXT_DIR='/path/to/ext-4.0.2a'
+    EXT_DIR='/path/to/ext-4.0.7'
     # where to output the docs
     OUT_DIR='/path/to/ouput/dir'
     # path to SDK (for developers at Sencha)
