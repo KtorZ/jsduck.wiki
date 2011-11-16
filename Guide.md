@@ -51,6 +51,8 @@ Documenting an Ext JS 4 class will be a breeze if you are using the standard
         },
         alternateClassName: ['JustDuck', 'MyDuck'],
         alias: 'widget.duck',
+        requires: ['Wing', 'Tail'],
+        uses: ['Water'],
         singleton: true,
 
 JSDuck will automatically recognize that this is a doc-comment for class `Duck` and will also understand all the special class configs.
@@ -65,7 +67,10 @@ But JavaScript is a dynamic language and there are bazillion ways to define a cl
      * @mixins Fliable
      * @alternateClassName JustDuck
      * @alternateClassName MyDuck
-     * @xtype duck
+     * @alias widget.duck
+     * @requires Wing
+     * @requires Tail
+     * @uses Water
      * @singleton
      */
     (function() {
@@ -77,6 +82,8 @@ But JavaScript is a dynamic language and there are bazillion ways to define a cl
             },
             alternateClassName: ['JustDuck', 'MyDuck'],
             alias: 'widget.duck',
+            requires: ['Wing', 'Tail'],
+            uses: ['Water'],
             singleton: true,
 
 JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting the name of the class and parent:
