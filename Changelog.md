@@ -1,3 +1,27 @@
+* 3.1.0 - Granular warnings and code cleanup.
+  * Granular on/off switching of warnings.
+  * New `--export` option which replaces `--json` and `--stdout`.
+    The `--stdout` functionality is achieved by `--output=-`.
+  * New `@inheritdoc` tag which replaces `@alias`.
+    The new role of alias is to define class aliases like
+    `@alias widget.grid`; for backwards compatibility it
+    still works for inheriting docs.
+  * New `@uses` and `@requires` tags to complement the
+    auto-detection of `uses:` and `requires:` inside `Ext.define`.
+  * Private members now hide public members of parent class.
+  * Larger buttons above inline examples for switching
+    between code editor and preview.
+  * Members of current class now visually distinct.
+  * Allow use of user-defined meta-tags in members.
+  * Warning when class name matches alternate class name.
+  * Better class tree expansion when multiple root namespaces.
+  * Fix auto-detecting default cfg value if it's expression.
+  * Fix toolbar and button backrounds for Opera.
+  * TypeKit font loaded asynchronously to allow better offline experience.
+  * CSS fixes for IE and Opera.
+  * Exclude unneccessary files from JSDuck output.
+  * Lots of internal code cleanup.
+
 * 3.0.1 - Downgrade required RubyGems (October 22nd, 2011)
   * Require RubyGems >= 1.3.5 instead of 1.3.7.
 
