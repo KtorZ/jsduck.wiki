@@ -300,7 +300,7 @@ All types of members share the following tags:
 
 - `@member ClassName` defines that the member belongs to the specified class, not to the one who's doc-comment precedes it.
 
-- `@alias ClassName#member` defines that this member is alias of the specified member. All the documentation from the referenced member will be pulled into the docs of this member. Useful to avoid repeating the documentation when two members do the same thing.
+- `@inheritdoc` - inherits documentation from another member - see "Sharing documentation" section for details.
 
 Not all of these will make sense for all types of members.
 
@@ -374,3 +374,31 @@ will become repleced with markup like:
     <p><img src="doc-resources/path/to/image.png" alt="alt text"/></p>
 
 For full control over the created markup you can use the `--img` command line option.
+
+## Sharing documentation
+
+Sometimes you have documented a config option extensively in parent class:
+
+    /**
+     * @cfg
+     * Some very long documentation...
+     */
+    shape: 'line',
+
+But in subclass you want to change the default value of the config. Now it would be good if the documentation of subclass reflected this change, but you don't want to duplicate the long documentation again. That's where `@inheritdoc` steps in:
+
+    /**
+     * @cfg
+     * @inheritdoc
+     */
+    shape: 'rectangle'
+
+Another common use of `@inheritdoc` is defining an alias for some method. For example `Ext.each` is alias for `Ext.Array.each`. In such case specify the class and member to inherit:
+
+    /**
+     * @member Ext
+     * @method each
+     * @inheritdoc Ext.Array#each
+     */
+    Ext.each = Ext.Array.each
+
