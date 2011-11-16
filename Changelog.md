@@ -20,6 +20,7 @@
   * TypeKit font loaded asynchronously to allow better offline experience.
   * CSS fixes for IE and Opera.
   * Exclude unneccessary files from JSDuck output.
+  * Experimental `--stats` option for generating some statistics.
   * Lots of internal code cleanup.
 
 * 3.0.1 - Downgrade required RubyGems (October 22nd, 2011)
