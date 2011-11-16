@@ -1,4 +1,4 @@
-* 3.1.0 - Granular warnings and code cleanup.
+* 3.1.0 - Granular warnings and code cleanup. (November 16th, 2011)
   * Granular on/off switching of warnings.
   * New `--export` option which replaces `--json` and `--stdout`.
     The `--stdout` functionality is achieved by `--output=-`.
