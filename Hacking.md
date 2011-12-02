@@ -23,6 +23,7 @@ create a symlink if you wish so):
 Now create a file `sdk-vars.rb` inside the jsduck directory.  Use the
 following template:
 
+```ruby
     # path to Ext JS 4 build
     EXT_DIR='/path/to/ext-4.0.7'
     # where to output the docs
@@ -31,6 +32,7 @@ following template:
     SDK_DIR='/path/to/SDK'
     # path to Animator (for developers at Sencha)
     ANIMATOR_DIR='/path/to/Animator'
+```
 
 These config options define the input and output directories for the
 ext4 rake task.  Leave out the SDK_DIR option if you are not a Sencha
