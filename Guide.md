@@ -8,6 +8,7 @@ painless as possible.
 
 First off JSDuck allows you to [Markdown][] for structuring your text:
 
+```javascript
     /**
      * Returns description of the time of the day.
      *
@@ -23,6 +24,7 @@ First off JSDuck allows you to [Markdown][] for structuring your text:
      * - tea time
      */
     getDayTime: function() {
+```
 
 [Markdown]: http://daringfireball.net/projects/markdown/syntax
 
@@ -40,6 +42,7 @@ To see this in action, we have to get into the details...
 Documenting an Ext JS 4 class will be a breeze if you are using the standard
 `Ext.define` syntax:
 
+```javascript
     /**
      * A duck, not just a stupid bird.
      */
@@ -54,11 +57,13 @@ Documenting an Ext JS 4 class will be a breeze if you are using the standard
         requires: ['Wing', 'Tail'],
         uses: ['Water'],
         singleton: true,
+```
 
 JSDuck will automatically recognize that this is a doc-comment for class `Duck` and will also understand all the special class configs.
 
 But JavaScript is a dynamic language and there are bazillion ways to define a class.  JSDuck will only auto-detect all these properties when you strictly follow the above form.  But don't lose hope, you can always use @tags to say things explicitly:
 
+```javascript
     /**
      * @class Duck
      * A duck, not just a stupid bird.
@@ -85,9 +90,11 @@ But JavaScript is a dynamic language and there are bazillion ways to define a cl
             requires: ['Wing', 'Tail'],
             uses: ['Water'],
             singleton: true,
+```
 
 JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting the name of the class and parent:
 
+```javascript
     /**
      * A duck, not just a stupid bird.
      * @xtype duck
@@ -96,20 +103,25 @@ JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting 
         ...
     });
     Ext.reg('duck', Duck); // register xtype
+```
 
 Finally, JSDuck will assume a class definition when doc-comment is followed by assignment to a variable that looks like a class name (begins with uppercase letter):
 
+```javascript
     /**
      * A simple class.
      */
     namespace.MyClass = {};
+```
 
 It can also be a named function:
 
+```javascript
     /**
      * A simple class.
      */
     function MyClass(){};
+```
 
 Lastly there are few properties of classes that can't be auto-detected:
 
@@ -130,6 +142,7 @@ When doc-comment is followed by a function it's auto-detected as method. When au
 fails you can use `@method` optionally followed by a function name.  A common example where
 auto-detection fails is closures:
 
+```javascript
     /**
      * Returns a unique ID for use in HTML id attribute.
      * @param {String} [prefix="id-"] The prefix for the ID.
@@ -140,11 +153,13 @@ auto-detection fails is closures:
         var map = {};
         return function(prefix){ return ++map[prefix || "id-"]; };
     })(),
+```
 
 Here you can also see the syntax for optional parameters (these are enclosed in square brackets) and their default values. There's also an old syntax for optional parameters where you write "(optional)" right after parameter name.
 
 I won't bother explaining the normal `@param` and `@return` syntax and will instead diverge into a more complex example:
 
+```javascript
     /**
      * Calculates the score for each item in the array.
      *
@@ -163,6 +178,7 @@ I won't bother explaining the normal `@param` and `@return` syntax and will inst
      * @return {Number} return.score The score
      */
     score: function(array, fn, scope){
+```
 
 Here you see a syntax for describing parameters and return values of Function or Object type. For objects you can describe each property. For callback functions you can describe the parameters and return value. And of course you can do this all recursively however complex parameters or return values you need.
 
@@ -170,11 +186,13 @@ For template methods, meant to be overridden for extending the class, use the `@
 
 Constructors are documented just like normal methods:
 
+```javascript
     /**
      * Creates new Duck from proper duck egg.
      * @param {DuckEgg} egg  Egg with DNA configuration for new duck.
      */
     constructor: function(egg) {
+```
 
 You can also use the `@constructor` tag which for JSDuck means `@method constructor`. The `@constructor` tag can for legacy reasons be used inside class doc-comment. Don't use it like this in new code.
 
@@ -182,12 +200,14 @@ You can also use the `@constructor` tag which for JSDuck means `@method construc
 
 Events are a lot like methods, except that they don't have return values. Also it probably doesn't make sense to have optional parameters.
 
+```javascript
     /**
      * @event
      * Triggered after component gets hidden.
      * @param {Ext.Component}
      */
     "hide",
+```
 
 `@event` can be followed by event name, but in the above case it is auto-detected.
 
@@ -195,20 +215,24 @@ Events are a lot like methods, except that they don't have return values. Also i
 
 Configs are a lot like method parameters. They can have default values and sub-properties.
 
+```javascript
     /**
      * @cfg {Object} size Size of the item.
      * @cfg {Number} [size.width=0]
      * @cfg {Number} [size.height=0]
      */
     size: {width: 0, height: 0},
+```
 
 For configs with simple literal values one can take advantage of auto-detection of the type, the name and even of the default value:
 
+```javascript
     /**
      * @cfg
      * CSS class names to apply for root element.
      */
     cls: ["x-component", "x-item"],
+```
 
 The above will be auto detected as config option `cls` of type `String[]` with default value `["x-component", "x-item"]`.
 
@@ -216,13 +240,16 @@ JsDuck will auto-detect `Number`, `String`, `Boolean`, `RegExp` and `Function` t
 
 Unlike with parameters, all configs are optional by default. But there is a special syntax for marking up required configs:
 
+```javascript
     /**
      * @cfg {Ext.data.Store} store (required)
      * The store to use for this view.
      */
+```
 
 For Ext JS 4 configs that get auto-generated get/set methods the `@accessor` tag can be used to let JSDuck also generate automatic getter/setter documentation:
 
+```javascript
     Ext.define("MyClass", {
         config: {
             /**
@@ -233,9 +260,11 @@ For Ext JS 4 configs that get auto-generated get/set methods the `@accessor` tag
             store: undefined
         }
     });
+```
 
 This will be interpreted by JSDuck as if you had written:
 
+```javascript
     Ext.define("MyClass", {
         config: {
             /**
@@ -255,6 +284,7 @@ This will be interpreted by JSDuck as if you had written:
              */
         }
     });
+```
 
 Config options may also be defined in `eventedConfig:` property which additionally generates a `'<config-name>change'` event. To auto-document that event include `@evented` tag alongside `@accessor`.
 
@@ -264,25 +294,31 @@ Configs can also be part of class doc-comment. This is to support legacy code. D
 
 The syntax for `@property` is almost the same as for `@cfg` (there can be no required properties and @accessor's):
 
+```javascript
     /**
      * @property {Boolean} [readOnly=false]
      * True when component is in read-only state.
      */
+```
 
 Like with configs, you can take advantage of auto-detection. And with properties you can leave off the `@property` tag entirely:
 
+```javascript
     /**
      * True when component is in read-only state.
      */
     readOnly: false,
+```
 
 For properties there is one extra legacy tag - `@type` - which just defines the type of the property:
 
+```javascript
     /**
      * True when component is in read-only state.
      * @type Boolean
      */
     readOnly: getReadOnly(),
+```
 
 ### Common tags for all members
 
@@ -386,26 +422,32 @@ For full control over the created markup you can use the `--img` command line op
 
 Sometimes you have documented a config option extensively in parent class:
 
+```javascript
     /**
      * @cfg
      * Some very long documentation...
      */
     shape: 'line',
+```
 
 But in subclass you want to change the default value of the config. Now it would be good if the documentation of subclass reflected this change, but you don't want to duplicate the long documentation again. That's where `@inheritdoc` steps in:
 
+```javascript
     /**
      * @cfg
      * @inheritdoc
      */
     shape: 'rectangle'
+```
 
 Another common use of `@inheritdoc` is defining an alias for some method. For example `Ext.each` is alias for `Ext.Array.each`. In such case specify the class and member to inherit:
 
+```javascript
     /**
      * @member Ext
      * @method each
      * @inheritdoc Ext.Array#each
      */
     Ext.each = Ext.Array.each
+```
 
