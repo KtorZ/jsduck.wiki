@@ -16,6 +16,7 @@ This is the simplest. Just use `--welcome=path/to/your-page.html`. The file shou
 
 By default the list of classes on the opening page if API documentation is auto-generated based on the namespaces. To have some more control use the `--categories` option to specify a JSON file that defines which classes belong to which categories. The file should have the following structure:
 
+```javascript
     [
         {
             "name": "Components",
@@ -39,6 +40,7 @@ By default the list of classes on the opening page if API documentation is auto-
         },
         ...
     ]
+```
 
 You can list the classes one-by-one or use the wildcard `*` to let JSDuck include all the classes matching the specified pattern.
 
@@ -47,6 +49,7 @@ You can list the classes one-by-one or use the wildcard `*` to let JSDuck includ
 
 To include guides use the `--guides` option to specify a path to a JSON file with the following structure:
 
+```javascript
     [
         {
             "title": "Ext JS 4 Guides",
@@ -66,6 +69,7 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
         },
         ...
     ]
+```
 
 Each `name` must refer to a directory residing in the subdirectory `guides/` relative to the location of guides JSON file. Each guide directory must contain a `README.md` file that contains the guide in Markdown format. Also there should be an `icon-lg.png` file that will be used as an icon for the guide in guides index page. Finally the directory can contain image files referenced from the markdown file using the @img tag:
 
@@ -89,6 +93,7 @@ In short, you need the following directory structure for guides:
 
 Like with guides you specify a link to JSON file using the `--videos` option. JSON should have the following structore:
 
+```javascript
     [
         {
             "title": "Ext JS",
@@ -110,6 +115,7 @@ Like with guides you specify a link to JSON file using the `--videos` option. JS
         },
         ...
     ]
+```
 
 Note that the whole videos thing is currently highly tied with Vimeo. The `id` must be a valid Vimeo video clip ID. `thumb` is a reference to thumbnail image of video.
 
@@ -117,6 +123,7 @@ Note that the whole videos thing is currently highly tied with Vimeo. The `id` m
 
 Again the `--examples` options allows you to specify a JSON file which should have the following structure:
 
+```javascript
     [
         {
             "title": "Combination Examples",
@@ -140,6 +147,7 @@ Again the `--examples` options allows you to specify a JSON file which should ha
         },
         ...
     ]
+```
 
 The `url` specifies the example file relative to the directory where the JSON file is. `icon` refers to a file in directory `shared/screens/`. You need to copy all the examples by yourself to `jsduck-output/extjs/examples/` directory.
 
@@ -151,6 +159,7 @@ In addition to simple syntax-highlighted code blocks that you get by indenting
 code by 4 spaces, you can optionally turn them into **live examples**
 by adding an @example tag at the beginning of a code block (must also be indented):
 
+```javascript
     /**
      * See the example:
      *
@@ -160,6 +169,7 @@ by adding an @example tag at the beginning of a code block (must also be indente
      *         renderTo: Ext.getBody()
      *     });
      */
+```
 
 These are useful for demoing visible components.  The code should be stand-alone
 and render the component into document body.
@@ -168,6 +178,7 @@ By default you can only demo builtin Ext JS 4 components. For live examples of
 your own components you should modify the default HTML file that's used for
 running the examples:
 
+```html
     <!DOCTYPE html>
     <html>
     <head>
@@ -191,6 +202,7 @@ running the examples:
     <body>
     </body>
     </html>
+```
 
 Create a modified version of this file and pass it to JSDuck through `--eg-iframe`
 option. The file will then be copied to the directory you specified by `--output`
@@ -218,6 +230,7 @@ up to your code inside the iframe of what to do with them.
 
 JSDuck 3.0 implements support for custom tags - meant for marking up class-level metadata like author, date, license, version, etc. Each tag is implemented as a Ruby class extending from JsDuck::MetaTag. Here's an example implementation of a `@license` tag:
 
+```ruby
     require "jsduck/meta_tag"
 
     class LicenseTag < JsDuck::MetaTag
@@ -235,6 +248,7 @@ JSDuck 3.0 implements support for custom tags - meant for marking up class-level
         "<h2>Licenses:</h2>" + licenses.map {|lic| format(lic) }.join("\n")
       end
     end
+```
 
 You then pass the path of this file through `--meta-tags` option to JSDuck.
 
