@@ -24,14 +24,14 @@ Now create a file `sdk-vars.rb` inside the jsduck directory.  Use the
 following template:
 
 ```ruby
-    # path to Ext JS 4 build
-    EXT_DIR='/path/to/ext-4.0.7'
-    # where to output the docs
-    OUT_DIR='/path/to/ouput/dir'
-    # path to SDK (for developers at Sencha)
-    SDK_DIR='/path/to/SDK'
-    # path to Animator (for developers at Sencha)
-    ANIMATOR_DIR='/path/to/Animator'
+# path to Ext JS 4 build
+EXT_DIR='/path/to/ext-4.0.7'
+# where to output the docs
+OUT_DIR='/path/to/ouput/dir'
+# path to SDK (for developers at Sencha)
+SDK_DIR='/path/to/SDK'
+# path to Animator (for developers at Sencha)
+ANIMATOR_DIR='/path/to/Animator'
 ```
 
 These config options define the input and output directories for the
