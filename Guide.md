@@ -355,6 +355,13 @@ Or you might need to reference a static method when an instance method of the sa
 
     Use {@link Ext.form.field.Field#static-method-getName getName} to get class name.
 
+For links to other websites, and things within the docs app itself like guides, use [Markdown][] links:
+
+    See [Getting Started Guide](#!/guide/getting_started) or check
+    out [Sencha website][1] for more.
+
+    [1]: http://www.sencha.com/
+
 ## Images
 
 You can include images inside the documentation using the `{@img}` tag:
