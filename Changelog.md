@@ -3,11 +3,11 @@
   * Search now correctly works for alternateClassNames and aliases.
   * New --config option for loading JSDuck options from JSON file.
   * Support for loading list of input files from JSB file.
-  * Support for @readonly, @abstract and @preventable tags.
-  * New warning types: link_private, link_ambiguous, link_auto, no_doc.
+  * Support for `@readonly`, `@abstract` and `@preventable` tags.
+  * New warning types: `link_private`, `link_ambiguous`, `link_auto`, `no_doc`.
   * Explicit links to static members using `{@link #static-foo}`.
   * Improved meta-tags system.
-  * Several builtin tags are now implemented as meta-tags: @static, @protected, @deprecated, @template.
+  * Several builtin tags are now implemented as meta-tags: `@static`, `@protected`, `@deprecated`, `@template`.
     This means that in the JSON output these tags can be now found in `meta` section.
   * Bunch of bug fixes etc.
 
