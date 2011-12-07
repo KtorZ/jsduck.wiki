@@ -254,7 +254,7 @@ You then pass the path of this file through `--meta-tags` option to JSDuck.
 
 ## JSDuck config file
 
-Now that you know ah so many JSDuck options, it can get tedious to write them all on command line.
+Now that you know oh-so-many JSDuck options, it can get tedious to write them all on command line.
 Instead you can create a JSON config file like this:
 
 ```javascript
