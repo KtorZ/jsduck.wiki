@@ -362,13 +362,16 @@ Inside comments you can link to classes and class members using the
 
     {@link Class#member link text}
 
+But JSDuck will also automatically create links to classes if it sees
+`NameSpace.Class`, `SomeClass#method` or `#method`.
+
 For example:
 
     Look at the {@link Duck} class.  There are methods like
-    {@link Duck#fly} and {@link Duck#swim} and even this
+    Duck#fly and Duck#swim and even this
     {@link Duck#walk particularly slow method}.
 
-    Now compare it to {@link #move} method of this class, that does
+    Now compare it to #move method of this class, that does
     all the above.
 
 This will produce something like this:
