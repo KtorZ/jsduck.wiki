@@ -99,7 +99,7 @@ Try it out with builtin classes:
 
 Locate the jsduck executable in gems directory and build it with ocra. Something like this:
 
-    ocra C:\Ruby187\lib\ruby\gems\1.8\gems\jsduck-3.0\bin\jsduck
+    ocra --gem-full C:\Ruby187\lib\ruby\gems\1.8\gems\jsduck-3.0\bin\jsduck
 
 Test the executable.
 
