@@ -1,4 +1,4 @@
-* 3.2.0 - Config file, auto-linking, extra warnings. (December 7th, 2011)
+* 3.2.1 - Config file, auto-linking, extra warnings. (December 7th, 2011)
   * Better automatic linking of class and member names.
   * Search now correctly works for alternateClassNames and aliases.
   * New `--config` option for loading JSDuck options from JSON file.
@@ -10,6 +10,8 @@
   * Several builtin tags are now implemented as meta-tags: `@static`, `@protected`, `@deprecated`, `@template`.
     This means that in the JSON output these tags can be now found in `meta` section.
   * Bunch of bug fixes etc.
+
+* 3.2.0 - Bogus gem release. (December 6th, 2011)
 
 * 3.1.0 - Granular warnings and code cleanup. (November 16th, 2011)
   * Granular on/off switching of warnings.
