@@ -252,3 +252,30 @@ JSDuck 3.0 implements support for custom tags - meant for marking up class-level
 
 You then pass the path of this file through `--meta-tags` option to JSDuck.
 
+## JSDuck config file
+
+Now that you know ah so many JSDuck options, it can get tedious to write them all on command line.
+Instead you can create a JSON config file like this:
+
+```javascript
+{
+    "--title": "My personal docs",
+    "--welcome": "welcome.html",
+    "--warnings": ["-link", "-no_doc"],
+    "--": [
+        "src/Foo.js",
+        "src/Bar.js",
+        "src/Baz.js"
+    ]
+}
+```
+
+Note that all the listed paths will be taken relative to the config file itself.
+The special "--" option is for passing the input files.
+
+You pass this file to JSDuck using the `--config` option. The result is as if you had called JSDuck with the following options:
+
+    $ jsduck --title "My personal docs" --welcome "welcome.html"
+             --warnings -link --warnings -no_doc
+             src/Foo.js src/Bar.js src/Baz.js
+
