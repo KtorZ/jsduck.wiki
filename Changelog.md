@@ -1,7 +1,7 @@
 * 3.2.0 - Config file, auto-linking, extra warnings. (December 7th, 2011)
   * Better automatic linking of class and member names.
   * Search now correctly works for alternateClassNames and aliases.
-  * New --config option for loading JSDuck options from JSON file.
+  * New `--config` option for loading JSDuck options from JSON file.
   * Support for loading list of input files from JSB file.
   * Support for `@readonly`, `@abstract` and `@preventable` tags.
   * New warning types: `link_private`, `link_ambiguous`, `link_auto`, `no_doc`.
