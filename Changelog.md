@@ -1,3 +1,14 @@
+* 3.3.0 - Various fixes. (January 4th, 2012)
+  * New warning for duplicate member names.
+  * Info about overridden members in parent class.
+  * Redirect alternate classnames to canonical ones.
+  * Detect doc-comment before Ext.emptyFn as method.
+  * Allow configs to begin with uppercase letter.
+  * Preserve the order of members not belonging to classes.
+  * Fix crash when string "function" after doc-comment.
+  * Fix crash when documenting anonymous function.
+  * Fix hiding of parent members by @private in subclass.
+
 * 3.2.1 - Config file, auto-linking, extra warnings. (December 7th, 2011)
   * Better automatic linking of class and member names.
   * Search now correctly works for alternateClassNames and aliases.
