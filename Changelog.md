@@ -1,3 +1,10 @@
+* 3.3.1 - Minor fixes and tweaks. (January 19th, 2012)
+  * Perform source files writing in parallel (a tiny speedup).
+  * Fix too eager member name auto-detection.
+  * Fix grayed-out names of private classes in tree panel.
+  * Tweaks for comment URL-s.
+  * Add Chrome Frame tags.
+
 * 3.3.0 - Various fixes. (January 4th, 2012)
   * New warning for duplicate member names.
   * Info about overridden members in parent class.
