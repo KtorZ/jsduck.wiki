@@ -1,3 +1,5 @@
+* 3.4.1 - Fix @deprecated tag in class context. (January 30th, 2012)
+
 * 3.4.0 - Toggling of private classes and members. (January 30th, 2012)
   * Private members (those documented with `@private`, `@hide`, `@ignore`) now also included to docs.
   * New menu to toggle public/protected/private members and also inherited members and accessors.
