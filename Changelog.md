@@ -1,6 +1,6 @@
 * 3.5.0 - Lots of work around toggling @deprecated and @removed (February 15th, 2012)
   - Support for `@removed` tag.
-  - Support for `@aside` tag.
+  - Support for `@aside` tag (this should be considered experimental for now).
   - Custom tags can now `position` themselves above or below other content.
   - Custom tags can now access guides/examples/videos/... through `@assets`.
   - Videos and examples JSON can now define "name" field which is used for better URL-s.
