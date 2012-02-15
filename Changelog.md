@@ -1,3 +1,22 @@
+* 3.5.0 - Lots of work around toggling @deprecated and @removed (February 15th, 2012)
+  - Support for `@removed` tag.
+  - Support for `@aside` tag.
+  - Custom tags can now `position` themselves above or below other content.
+  - Custom tags can now access guides/examples/videos/... through `@assets`.
+  - Videos and examples JSON can now define "name" field which is used for better URL-s.
+  - Videos JSON structure unified with other configs. ("description" instead of "desc", "title" instead of "text", but the old field names will keep on working still).
+  - Mixins list separated to "Mixins" and "Inherited mixins".
+  - Warnings when mixins, requires, or uses classes are missing.
+  - @deprecated and @removed members hidden by default, but can be toggled through "show" menu.
+  - Member menus adjust to viewport height, making better use of available space.
+  - Member menus fully alphabetically sorted (static members no more at the end).
+  - Required config options listed before optional ones on page.
+  - "CSS Vars" and "CSS Mixins" menus on toolbar.
+  - "Subclasses" and "Mixed into" moved from toolbar to sidebar.
+  - New --examples-base-url option to define where examples are located.
+  - Allow absolute URL-s for examples.
+  - Lots of various fixes.
+
 * 3.4.1 - Fix @deprecated tag in class context. (January 30th, 2012)
 
 * 3.4.0 - Toggling of private classes and members. (January 30th, 2012)
