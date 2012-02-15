@@ -99,15 +99,17 @@ Like with guides you specify a link to JSON file using the `--videos` option. JS
             "title": "Ext JS",
             "items": [
                 {
-                    "id": "22863837",
+                    "name": "ext-js-4",
                     "title": "Ext JS 4",
                     "description": "Highlights of the release.",
+                    "id": "22863837",
                     "thumb": "http://b.vimeocdn.com/ts/148/397/148397103_200.jpg"
                 },
                 {
-                    "id": "17666102",
+                    "name": "intro",
                     "title": "Introducing Ext JS 4",
                     "description": "Presented by Ed Spencer.",
+                    "id": "17666102",
                     "thumb": "http://b.vimeocdn.com/ts/110/118/110118333_200.jpg"
                 },
                 ...
@@ -129,17 +131,19 @@ Again the `--examples` options allows you to specify a JSON file which should ha
             "title": "Combination Examples",
             "items": [
                 {
-                    "text": "Feed Viewer",
+                    "name": "feed-viewer",
+                    "title": "Feed Viewer",
+                    "description": "RSS feed reader example application.",
                     "url": "feed-viewer/feed-viewer.html",
                     "icon": "feeds.gif",
-                    "desc": "RSS feed reader example application.",
                     "status": "updated"
                 },
                 {
+                    "name": "web-desktop",
                     "text": "Web Desktop",
-                    "url": "desktop/desktop.html",
+                    "description": "A desktop in the browser using Ext components.",
+                    "url": "http://www.example.com/desktop.html",
                     "icon": "desktop.gif",
-                    "desc": "A desktop in the browser using Ext components.",
                     "status": "updated"
                 },
                 ...
@@ -149,9 +153,9 @@ Again the `--examples` options allows you to specify a JSON file which should ha
     ]
 ```
 
-The `url` specifies the example file relative to the directory where the JSON file is. `icon` refers to a file in directory `shared/screens/`. You need to copy all the examples by yourself to `jsduck-output/extjs/examples/` directory.
+The `url` specifies the example file relative to the directory where the JSON file is (unless the URL is absolute). `icon` refers to a file in directory `shared/screens/`. You need to copy all the examples by yourself to `jsduck-output/extjs/examples/` directory.
 
-Examples are just one big hack currently... look at the next Inline Examples section for something more solid:
+Examples are still a big hack... look at the next Inline Examples section for something more solid:
 
 ## Inline examples
 
