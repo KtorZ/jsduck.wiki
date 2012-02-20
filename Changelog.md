@@ -1,3 +1,11 @@
+* 3.6.0 - @hide and @ignore no more equivalent to @private (February 20th, 2012)
+  - @hide now only hides parent class members.
+  - @ignore completely ignores member of whole class.
+  - `pri`, `pro`, `dep`, ... labels in search results.
+  - Icons for CSS mixins and variables.
+  - Better icon management for guides.
+  - Fix crash when @cfg default value is `null`.
+
 * 3.5.0 - Lots of work around toggling @deprecated and @removed (February 15th, 2012)
   - Support for `@removed` tag.
   - Support for `@aside` tag (this should be considered experimental for now).
