@@ -125,7 +125,8 @@ It can also be a named function:
 
 Lastly there are few properties of classes that can't be auto-detected:
 
-- `@hide`, `@ignore` or `@private` marks the class as being for internal use only.
+- `@private` marks the class as being for internal use only.
+- `@ignore` removes the class together with all of its members completely from the docs, as if it wasn't documented at all.
 - `@author` and `@docauthor` allow documenting the names of code and documentation authors. You might want to check out the `--meta-tags` command line option for specifying additional tags like these.
 
 ## Members
@@ -324,7 +325,11 @@ For properties there is one extra legacy tag - `@type` - which just defines the 
 
 All types of members share the following tags:
 
-- `@private`, `@ignore` and `@hide` remove the member completely from documentation. As if the doc-comment never was there.
+- `@hide` hides a member of a parent class. Useful if child class doesn't support everything parent supports. (One should generally keep the Liskov substitution principle in mind though.)
+
+- `@ignore` removes the member completely from documentation. As if the doc-comment never was there.
+
+- `@private` marks member as private. (Private methods shouldn't be called from outside of the class itself).
 
 - `@protected` marks member as protected. (Protected methods should be only called by child classes).
 
