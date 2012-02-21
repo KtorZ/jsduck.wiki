@@ -1,3 +1,5 @@
+* 3.6.1 - Fix guide icons in @aside tag (February 21st, 2012)
+
 * 3.6.0 - @hide and @ignore no more equivalent to @private (February 20th, 2012)
   - @hide now only hides parent class members.
   - @ignore completely ignores member of whole class.
