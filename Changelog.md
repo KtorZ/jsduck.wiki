@@ -2,7 +2,7 @@
   - Inline examples now load faster as the code editor isn't started right away.
   - Support `@inheritdoc` on classes, and short syntax for local members: `@inheritdoc #method`.
   - `--examples-base-url` now also effects example icons.
-  - Inline examples no more work out-of-the-box. One has to manually create `extjs-build/` dir inside JSDuck output dir (or something else, naming it with `--examples-base-url`).
+  - Inline examples no more work out-of-the-box. One has to manually create `extjs-build/` dir inside JSDuck output dir.
   - Reduced download size for JSDuck.
 
 * 3.6.1 - Fix guide icons in @aside tag (February 21st, 2012)
