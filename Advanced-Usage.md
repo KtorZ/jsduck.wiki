@@ -135,7 +135,7 @@ Again the `--examples` options allows you to specify a JSON file which should ha
                     "title": "Feed Viewer",
                     "description": "RSS feed reader example application.",
                     "url": "feed-viewer/feed-viewer.html",
-                    "icon": "feeds.gif",
+                    "icon": "feed-viewer/feeds.gif",
                     "status": "updated"
                 },
                 {
@@ -143,7 +143,7 @@ Again the `--examples` options allows you to specify a JSON file which should ha
                     "text": "Web Desktop",
                     "description": "A desktop in the browser using Ext components.",
                     "url": "http://www.example.com/desktop.html",
-                    "icon": "desktop.gif",
+                    "icon": "http://www.example.com/desktop.gif",
                     "status": "updated"
                 },
                 ...
@@ -153,7 +153,7 @@ Again the `--examples` options allows you to specify a JSON file which should ha
     ]
 ```
 
-The `url` specifies the example file relative to the directory where the JSON file is (unless the URL is absolute). `icon` refers to a file in directory `shared/screens/`. You need to copy all the examples by yourself to `jsduck-output/extjs/examples/` directory.
+The `url` specifies the example file relative to `--examples-base-url` option which defaults to `extjs-build/examples/`. You need to copy all the examples by yourself to `jsduck-output/extjs-build/examples/` directory, or into some other directory you specify with `--examples-base-url` option.
 
 Examples are still a big hack... look at the next Inline Examples section for something more solid:
 
