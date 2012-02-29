@@ -178,9 +178,14 @@ by adding an @example tag at the beginning of a code block (must also be indente
 These are useful for demoing visible components.  The code should be stand-alone
 and render the component into document body.
 
-By default you can only demo builtin Ext JS 4 components. For live examples of
-your own components you should modify the default HTML file that's used for
-running the examples:
+To make the inline examples work, you have to create an `extjs-build/` directory
+inside the JSDuck output directory. For start, just copy over the full ExtJS SDK
+download:
+
+    $ cp -r ext-4.0.7/ jsduck-output/extjs-build
+
+With this in place, the inline examples iframe can load ext-all.js and ext-all.css
+from there. That's how the default eg-iframe.html file looks like:
 
 ```html
     <!DOCTYPE html>
@@ -189,8 +194,8 @@ running the examples:
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
         <title>Sencha Examples</title>
      
-        <script type="text/javascript" src="extjs/ext-all.js"></script>
-        <link rel="stylesheet" type="text/css" href="extjs/resources/css/ext-all.css">
+        <script type="text/javascript" src="extjs-build/ext-all.js"></script>
+        <link rel="stylesheet" type="text/css" href="extjs-build/resources/css/ext-all.css">
      
         <script type="text/javascript">
             function loadInlineExample(code, options) {
@@ -208,13 +213,10 @@ running the examples:
     </html>
 ```
 
-Create a modified version of this file and pass it to JSDuck through `--eg-iframe`
-option. The file will then be copied to the directory you specified by `--output`
-option.
-
-You will probably want to change the `<script>` and `<link>` tags to point to your
-own JavaScript and CSS files - you need to copy any such custom resources into
-the docs output directory by your own.
+You can create a modified version of this file and pass it to JSDuck through `--eg-iframe`
+option. The file will then be copied to the directory you specified by `--output` option.
+Instead of the default `extjs-build/` dir, you can place the source files to any other
+directory and modify the `<script>` and `<link>` tags in eg-iframe.html to point to these.
 
 When the live example is activated the `loadInlineExample` function is called with
 the source code of the example and an options object which will contain options
@@ -285,4 +287,3 @@ You pass this file to JSDuck using the `--config` option. The result is as if yo
     $ jsduck --title "My personal docs" --welcome "welcome.html"
              --warnings -link --warnings -no_doc
              src/Foo.js src/Bar.js src/Baz.js
-
