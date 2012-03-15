@@ -1,3 +1,5 @@
+* 3.8.1 - Fixed version info (March 15th, 2012)
+
 * 3.8.0 - Ruby 1.9 finally supported (March 15th, 2012)
   - Full support for Google Closure Compiler Type Expressions.
   - Improved encodings support and new `--encoding` option.
