@@ -16,7 +16,6 @@
   - Completely remove deprecated `--no-warnings` option.
   - Fix infinite loop when exporting JSON.
   - Sort constructors first again in member hover-menus.
-  - Show notification when subscribing to e-mail updates.
 
 * 3.7.0 - Improved inline examples (February 29th, 2012)
   - Inline examples now load faster as the code editor isn't started right away.
