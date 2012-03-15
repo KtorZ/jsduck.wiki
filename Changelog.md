@@ -1,3 +1,21 @@
+* 3.8.0 - Ruby 1.9 finally supported (March 15th, 2012)
+  - Full support for Google Closure Compiler Type Expressions.
+  - Improved encodings support and new `--encoding` option.
+  - New `{@video}` tag for easy inclusion of videos.
+  - Improved search. It now includes guides, videos and examples.
+    New icons for aliases and alternate class names.
+    Highlighting of matching parts of words in search results.
+  - Improved comments system. Deleting is now accompanied with undo.
+    Fixed commenting of static members.
+    Allow links in comments.
+    Paging of recent comments page works again.
+    Show notification when subscribing to e-mail updates.
+  - Duplicate overflow menu as context menu for all tabs.
+  - Completely remove deprecated `--no-warnings` option.
+  - Fix infinite loop when exporting JSON.
+  - Sort constructors first again in member hover-menus.
+  - Show notification when subscribing to e-mail updates.
+
 * 3.7.0 - Improved inline examples (February 29th, 2012)
   - Inline examples now load faster as the code editor isn't started right away.
   - Support `@inheritdoc` on classes, and short syntax for local members: `@inheritdoc #method`.
