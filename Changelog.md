@@ -1,7 +1,7 @@
 * 3.8.1 - Fixed version info (March 15th, 2012)
 
 * 3.8.0 - Ruby 1.9 finally supported (March 15th, 2012)
-  - Full support for Google Closure Compiler Type Expressions.
+  - Full support for [Google Closure Compiler Type Expressions][gcc].
   - Improved encodings support and new `--encoding` option.
   - New `{@video}` tag for easy inclusion of videos.
   - Improved search. It now includes guides, videos and examples.
@@ -16,6 +16,8 @@
   - Completely remove deprecated `--no-warnings` option.
   - Fix infinite loop when exporting JSON.
   - Sort constructors first again in member hover-menus.
+
+[gcc]: https://developers.google.com/closure/compiler/docs/js-for-compiler#types
 
 * 3.7.0 - Improved inline examples (February 29th, 2012)
   - Inline examples now load faster as the code editor isn't started right away.
