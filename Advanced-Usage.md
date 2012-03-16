@@ -5,14 +5,14 @@ But bear in mind that most of the stuff here is subject to change. The further y
 [official]: http://docs.sencha.com/ext-js/4-0/
 
 
-## The welcome page
+## <a name="the-welcome-page"></a>The welcome page
 
 This is the simplest. Just use `--welcome=path/to/your-page.html`. The file should contain only the `<body>` part of an HTML file. You might also want to include your own stylesheet, which you can place to the `<head>` section using something like that:
 
     --head-html='<link rel="stylesheet" href="style.css" type="text/css">'
 
 
-## Class categories
+## <a name="class-categories"></a>Class categories
 
 By default the list of classes on the opening page if API documentation is auto-generated based on the namespaces. To have some more control use the `--categories` option to specify a JSON file that defines which classes belong to which categories. The file should have the following structure:
 
@@ -45,7 +45,7 @@ By default the list of classes on the opening page if API documentation is auto-
 You can list the classes one-by-one or use the wildcard `*` to let JSDuck include all the classes matching the specified pattern.
 
 
-## Guides
+## <a name="guides"></a>Guides
 
 To include guides use the `--guides` option to specify a path to a JSON file with the following structure:
 
@@ -89,7 +89,7 @@ In short, you need the following directory structure for guides:
                 icon.png
 
 
-## Videos
+## <a name="videos"></a>Videos
 
 Like with guides you specify a link to JSON file using the `--videos` option. JSON should have the following structore:
 
@@ -121,7 +121,7 @@ Like with guides you specify a link to JSON file using the `--videos` option. JS
 
 Note that the whole videos thing is currently highly tied with Vimeo. The `id` must be a valid Vimeo video clip ID. `thumb` is a reference to thumbnail image of video.
 
-## Examples
+## <a name="examples"></a>Examples
 
 Again the `--examples` options allows you to specify a JSON file which should have the following structure:
 
@@ -157,7 +157,7 @@ The `url` specifies the example file relative to `--examples-base-url` option wh
 
 Examples are still a big hack... look at the next Inline Examples section for something more solid:
 
-## Inline examples
+## <a name="inline-examples"></a>Inline examples
 
 In addition to simple syntax-highlighted code blocks that you get by indenting
 code by 4 spaces, you can optionally turn them into **live examples**
@@ -232,7 +232,7 @@ Of these the `preview` option is special - it will start up the example in live
 preview mode (otherwise it starts in code editor mode). For any other options it's
 up to your code inside the iframe of what to do with them.
 
-## Custom tags
+## <a name="custom-tags"></a>Custom tags
 
 JSDuck 3.0 implements support for custom tags - meant for marking up class-level metadata like author, date, license, version, etc. Each tag is implemented as a Ruby class extending from [JsDuck::MetaTag][meta-tag] (see the file for lot's of documentation in there, also look at the implementation of [builtin tags][]). Here's an example implementation of a `@license` tag:
 
@@ -261,7 +261,7 @@ JSDuck 3.0 implements support for custom tags - meant for marking up class-level
 
 You then pass the path of this file through `--meta-tags` option to JSDuck.
 
-## JSDuck config file
+## <a name="jsduck-config-file"></a>JSDuck config file
 
 Now that you know oh-so-many JSDuck options, it can get tedious to write them all on command line.
 Instead you can create a JSON config file like this:
