@@ -129,7 +129,7 @@ Lastly there are few properties of classes that can't be auto-detected:
 - `@ignore` removes the class together with all of its members completely from the docs, as if it wasn't documented at all.
 - `@author` and `@docauthor` allow documenting the names of code and documentation authors. You might want to check out the `--meta-tags` command line option for specifying additional tags like these.
 
-## Members
+## <a name="members"></a>Members
 
 All doc-comments following a class doc-comment will be assumed to be members of that class.
 There are four types of members: configs, properties, methods, events.
@@ -137,7 +137,7 @@ There are four types of members: configs, properties, methods, events.
 Only methods are auto-detected.  Everything not looking like a method will be assumed to be a property.
 So be sure to always use @event and @cfg for documenting events and configs.
 
-### Methods
+### <a name="methods"></a>Methods
 
 When doc-comment is followed by a function it's auto-detected as method. When auto-detection
 fails you can use `@method` optionally followed by a function name.  A common example where
@@ -197,7 +197,7 @@ Constructors are documented just like normal methods:
 
 You can also use the `@constructor` tag which for JSDuck means `@method constructor`. The `@constructor` tag can for legacy reasons be used inside class doc-comment. Don't use it like this in new code.
 
-### Events
+### <a name="events"></a>Events
 
 Events are a lot like methods, except that they don't have return values. Also it probably doesn't make sense to have optional parameters.
 
@@ -212,7 +212,7 @@ Events are a lot like methods, except that they don't have return values. Also i
 
 `@event` can be followed by event name, but in the above case it is auto-detected.
 
-### Configs
+### <a name="configs"></a>Configs
 
 Configs are a lot like method parameters. They can have default values and sub-properties.
 
@@ -291,7 +291,7 @@ Config options may also be defined in `eventedConfig:` property which additional
 
 Configs can also be part of class doc-comment. This is to support legacy code. Don't use this.
 
-### Properties
+### <a name="properties"></a>Properties
 
 The syntax for `@property` is almost the same as for `@cfg` (there can be no required properties and @accessor's):
 
@@ -321,7 +321,7 @@ For properties there is one extra legacy tag - `@type` - which just defines the 
     readOnly: getReadOnly(),
 ```
 
-### Common tags for all members
+### <a name="common-tags-for-all-members"></a>Common tags for all members
 
 All types of members share the following tags:
 
@@ -346,7 +346,7 @@ All types of members share the following tags:
 Not all of these will make sense for all types of members.
 
 
-## Type definitions
+## <a name="type-definitions"></a>Type definitions
 
 Throughout this guide you've seen type definitions like `{Number}`. These aren't just arbitrary strings enclosed in curly braces - there's a specific syntax for specifying types and JSDuck will check that you follow it. Here's a short overview of supported syntax:
 
@@ -397,7 +397,7 @@ To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
 
 To document a variable that can be of any type whatsoever, use the `Mixed` type. But try to keep its use to the minimum, always prefer the `{Foo/Bar/Baz}` syntax to list possible types.
 
-## Cross-references
+## <a name="cross-references"></a>Cross-references
 
 Inside comments you can link to classes and class members using the
 `{@link}` tag:
@@ -443,7 +443,7 @@ For links to other websites, and things within the docs app itself like guides, 
 
     [1]: http://www.sencha.com/
 
-## Images
+## <a name="images"></a>Images
 
 You can include images inside the documentation using the `{@img}` tag:
 
@@ -463,7 +463,7 @@ will become repleced with markup like:
 
 For full control over the created markup you can use the `--img` command line option.
 
-## Videos
+## <a name="videos"></a>Videos
 
 This feature should be considered experimental, but at the moment you can include videos from Vimeo with a simple line like that:
 
@@ -471,7 +471,7 @@ This feature should be considered experimental, but at the moment you can includ
 
 The number is Vimeo clip ID.
 
-## Sharing documentation
+## <a name="sharing-documentation"></a>Sharing documentation
 
 Sometimes you have documented a config option extensively in parent class:
 
@@ -503,4 +503,3 @@ Another common use of `@inheritdoc` is defining an alias for some method. For ex
      */
     Ext.each = Ext.Array.each
 ```
-
