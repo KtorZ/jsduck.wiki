@@ -47,6 +47,8 @@ And a list of inline tags:
 - [{@img}][images]
 - [{@video}][videos]
 
+Not enough? Learn about creating [custom tags][custom-tags].
+
 [classes]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-classes
 [configs]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-configs
 [properties]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-properties
@@ -59,5 +61,6 @@ And a list of inline tags:
 [images]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-images
 [videos]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-videos
 [inline-examples]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-inline-examples
+[custom-tags]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-custom-tags
 
 
