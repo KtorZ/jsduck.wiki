@@ -1,5 +1,6 @@
 Here's a list of all supported at-tags:
 
+
 - @abstract
 - [@accessor][configs]
 - [@alias][classes]
@@ -18,7 +19,7 @@ Here's a list of all supported at-tags:
 - [@hide][common]
 - [@ignore][common]
 - [@inheritable][common]
-- [@inheritdoc][sharing-documentation]
+- [@inheritdoc][sharing]
 - @markdown
 - [@member][common]
 - [@method][methods]
@@ -46,3 +47,4 @@ Here's a list of all supported at-tags:
 [methods]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-methods
 [events]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-events
 [common]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-common-tags-for-all-memebers
+[sharing]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-sharing-documentation
