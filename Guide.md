@@ -463,6 +463,14 @@ will become repleced with markup like:
 
 For full control over the created markup you can use the `--img` command line option.
 
+## Videos
+
+This feature should be considered experimental, but at the moment you can include videos from Vimeo with a simple line like that:
+
+    {@video vimeo 465123 Some description here...}
+
+The number is Vimeo clip ID.
+
 ## Sharing documentation
 
 Sometimes you have documented a config option extensively in parent class:
