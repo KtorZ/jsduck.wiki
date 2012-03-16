@@ -356,7 +356,44 @@ Throughout this guide you've seen type definitions like `{Number}`. These aren't
 - `{Number/String/Boolean}` - either number, string, or boolean.
 - `{Boolean...}` - variable number of boolean arguments.
 
-JSDuck will also check that you don't reference any unknown types.  For example if you specify `{Foo}` and you don't have class Foo included to you documentation, JSDuck will produce a warning. Warnings aren't thrown for JavaScript builtin types (`Object`, `String`, `Number`, `Boolean`, `RegExp`, `Function`, `Array`, `Arguments`, `Date`, `Error`) and few DOM types (`HTMLElement`, `XMLElement`, `NodeList`, `TextNode`, `CSSStyleSheet`, `CSSStyleRule`, `Event`).  To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
+In addition to this, JSDuck has full support for [Google Closure Compiler Type Expressions][gcc]. So you can even use complex type expressions like this:
+
+- `{function((number|string), RegExp=): boolean}`
+
+[gcc]: https://developers.google.com/closure/compiler/docs/js-for-compiler#types
+
+JSDuck will also check that you don't reference any unknown types.  For example if you specify `{Foo}` and you don't have class Foo included to you documentation, JSDuck will produce a warning. Warnings aren't thrown for JavaScript primitive types:
+
+- `boolean`
+- `number`
+- `string`
+- `undefined`
+- `void`
+
+for built-in JavaScript types:
+
+- `Object`
+- `String`
+- `Number`
+- `Boolean`
+- `RegExp`
+- `Function`
+- `Array`
+- `Arguments`
+- `Date`
+- `Error`
+
+and for few DOM types:
+
+- `HTMLElement`
+- `XMLElement`
+- `NodeList`
+- `TextNode`
+- `CSSStyleSheet`
+- `CSSStyleRule`
+- `Event`
+
+To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
 
 To document a variable that can be of any type whatsoever, use the `Mixed` type. But try to keep its use to the minimum, always prefer the `{Foo/Bar/Baz}` syntax to list possible types.
 
