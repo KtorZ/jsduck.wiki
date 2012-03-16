@@ -40,6 +40,12 @@ Here's a list of all supported at-tags:
 - [@uses][classes]
 - [@xtype][classes]
 
+And a list of inline tags:
+
+- [{@link}][cross-references]
+- [{@img}][images]
+- [{@video}][videos]
+
 [classes]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-classes
 [configs]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-configs
 [properties]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-properties
@@ -48,3 +54,8 @@ Here's a list of all supported at-tags:
 [common]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-common-tags-for-all-memebers
 [sharing]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-sharing-documentation
 [aside]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-aside-links
+[cross-references]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
+[images]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-images
+[videos]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-videos
+
+
