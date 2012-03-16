@@ -105,6 +105,8 @@ JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting 
     Ext.reg('duck', Duck); // register xtype
 ```
 
+The above example also demonstrates the use of `@xtype` tag which is the same as using `@alias widget.yourname`. In similar way `@ftype foo` == `@alias feature.foo`, and `@ptype foo` == `@alias feature.foo`.
+
 Finally, JSDuck will assume a class definition when doc-comment is followed by assignment to a variable that looks like a class name (begins with uppercase letter):
 
 ```javascript
@@ -212,6 +214,8 @@ Events are a lot like methods, except that they don't have return values. Also i
 
 `@event` can be followed by event name, but in the above case it is auto-detected.
 
+Special `@preventable` tag can be used to denote that returning false from event handler will cause the action - that's supposed to follow the event - to be canceled.
+
 ### <a name="configs"></a>Configs
 
 Configs are a lot like method parameters. They can have default values and sub-properties.
@@ -311,6 +315,8 @@ Like with configs, you can take advantage of auto-detection. And with properties
     readOnly: false,
 ```
 
+`@readonly` tag can be used to denote read-only properties.
+
 For properties there is one extra legacy tag - `@type` - which just defines the type of the property:
 
 ```javascript
@@ -337,11 +343,17 @@ All types of members share the following tags:
 
 - `@inheritable` makes a static member inheritable.
 
+- `@abstract` marks member as abstract.
+
 - `@deprecated` marks member as deprecated. It's optionally followed by version number and description. For example `@deprecated 4.0.6 Use {@link #foo} instead`.
+
+- `@removed` marks member as removed. It's syntax is similar to @deprecated: `@removed 4.0 Some comment`.
 
 - `@member ClassName` defines that the member belongs to the specified class, not to the one who's doc-comment precedes it.
 
-- `@inheritdoc` - inherits documentation from another member - see "Sharing documentation" section for details.
+- `@inheritdoc` inherits documentation from another member - see "Sharing documentation" section for details.
+
+- `@markdown` is just ignored for backwards compatibility. There's no need for using it as everything is Markdown-formatted by default.
 
 Not all of these will make sense for all types of members.
 
