@@ -37,7 +37,7 @@ To see this in action, we have to get into the details...
 
 [ext-doc]: http://ext-doc.org/
 
-## <span id="classes">Classes</span>
+## <a name="classes"></a>Classes
 
 Documenting an Ext JS 4 class will be a breeze if you are using the standard
 `Ext.define` syntax:
