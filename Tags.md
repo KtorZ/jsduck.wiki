@@ -1,11 +1,10 @@
 Here's a list of all supported at-tags:
 
-
-- @abstract
+- [@abstract][common]
 - [@accessor][configs]
 - [@alias][classes]
 - [@alternateClassName][classes]
-- @aside
+- [@aside][aside]
 - [@author][classes]
 - [@cfg][configs]
 - [@class][classes]
@@ -15,23 +14,23 @@ Here's a list of all supported at-tags:
 - [@event][events]
 - [@evented][configs]
 - [@extends][classes]
-- @ftype
+- [@ftype][classes]
 - [@hide][common]
 - [@ignore][common]
 - [@inheritable][common]
 - [@inheritdoc][sharing]
-- @markdown
+- [@markdown][common]
 - [@member][common]
 - [@method][methods]
 - [@mixins][classes]
 - [@param][methods]
-- @preventable
+- [@preventable][events]
 - [@private][common]
 - [@property][properties]
 - [@protected][common]
-- @ptype
-- @readonly
-- @removed
+- [@ptype][classes]
+- [@readonly][properties]
+- [@removed][common]
 - [@requires][classes]
 - [@return][methods]
 - [@singleton][classes]
@@ -48,3 +47,4 @@ Here's a list of all supported at-tags:
 [events]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-events
 [common]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-common-tags-for-all-memebers
 [sharing]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-sharing-documentation
+[aside]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-aside-links
