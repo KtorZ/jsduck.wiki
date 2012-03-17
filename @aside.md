@@ -8,31 +8,35 @@ Creates a special type of cross-references to guide, video or example from class
 
 For example given these `@aside` tags:
 
-    /**
-     * @class Ext.Class
-     * Handles class creation throughout the framework.
-     *
-     * @aside guide class-system-guide
-     * @aside video class-system-video
-     */
+```javascript
+/**
+ * @class Ext.Class
+ * Handles class creation throughout the framework.
+ *
+ * @aside guide class-system-guide
+ * @aside video class-system-video
+ */
+```
 
 And given that guides.json and videos.json contain the following entries:
 
-    // in guides.json:
-    {
-        "name": "class-system-guide",
-        "title": "The Class System",
-        "description": "Tells you all you need to know..."
-    },
+```javascript
+// in guides.json:
+{
+    "name": "class-system-guide",
+    "title": "The Class System",
+    "description": "Tells you all you need to know..."
+},
 
-    // in videos.json:
-    {
-        "id": "33437222",
-        "name": "class-system-video",
-        "title": "Class System",
-        "description": "A complete picture of everything...",
-        "thumb": "http://b.vimeocdn.com/ts/226/999/226999489_200.jpg"
-    },
+// in videos.json:
+{
+    "id": "33437222",
+    "name": "class-system-video",
+    "title": "Class System",
+    "description": "A complete picture of everything...",
+    "thumb": "http://b.vimeocdn.com/ts/226/999/226999489_200.jpg"
+},
+```
 
 The documentation of Ext.Class will display the following blocks of additional info:
 
