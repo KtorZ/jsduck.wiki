@@ -1,3 +1,7 @@
+Syntax:
+
+    @aside ( guide | video | example ) <name>
+
 A special type of cross-references can be created with `@aside` tag to easily link relevant guide, video or example from class documentation:
 
     /**
