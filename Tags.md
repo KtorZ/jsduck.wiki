@@ -4,7 +4,7 @@ Here's a list of all supported at-tags:
 - [@accessor][configs]
 - [@alias][classes]
 - [@alternateClassName][classes]
-- [@aside][aside]
+- [@aside][]
 - [@author][classes]
 - [@cfg][configs]
 - [@class][classes]
@@ -56,11 +56,11 @@ Not enough? Learn about creating [custom tags][custom-tags].
 [events]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-events
 [common]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-common-tags-for-all-memebers
 [sharing]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-sharing-documentation
-[aside]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-aside-links
 [cross-references]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
 [images]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-images
 [videos]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-videos
+
 [inline-examples]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-inline-examples
 [custom-tags]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-custom-tags
 
-
+[@aside]: https://github.com/senchalabs/jsduck/wiki/@aside
