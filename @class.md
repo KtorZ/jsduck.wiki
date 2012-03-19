@@ -128,7 +128,7 @@ The code is a bit longer, but it's now consistent with how other members are doc
 
 The following tags are specifically meant to be used inside class documentation:
 
-- [@alternateClassName](https://github.com/senchalabs/jsduck/wiki/@alternateClassNames)
+- [@alternateClassName](https://github.com/senchalabs/jsduck/wiki/@alternateClassName)
 - [@mixins](https://github.com/senchalabs/jsduck/wiki/@mixins)
 - [@requires](https://github.com/senchalabs/jsduck/wiki/@requires)
 - [@uses](https://github.com/senchalabs/jsduck/wiki/@uses)
