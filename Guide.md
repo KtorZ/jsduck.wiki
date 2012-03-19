@@ -72,14 +72,7 @@ But JavaScript is a dynamic language and there are bazillion ways to define a cl
      * @mixins Fliable
      * @singleton
      */
-    (function() {
-        this.Duck = {
-            extend: "Bird",
-            mixins: {
-                observe: 'Ext.util.Observable',
-                fly: 'Fliable'
-            },
-            singleton: true,
+    var x = {};
 ```
 
 JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting the name of the class itself and its parent:
