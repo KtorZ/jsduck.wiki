@@ -31,3 +31,6 @@ Ext.define("Ext.panel.Table", {
 });
 ```
 
+Otherwise the auto-detection behaves just like with [@alternateClassName][] tag.
+
+[@alternateClassName]: https://github.com/senchalabs/jsduck/wiki/@alternateClassName
