@@ -1,4 +1,4 @@
-Synopsis
+Synopsis:
 
     @alias <prefix>.<name>
 
