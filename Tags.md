@@ -2,20 +2,20 @@ Here's a list of all supported at-tags:
 
 - [@abstract][common]
 - [@accessor][configs]
-- [@alias][classes]
-- [@alternateClassName][classes]
-- [@aside][]
+- [@alias](https://github.com/senchalabs/jsduck/wiki/@alias)
+- [@alternateClassName](https://github.com/senchalabs/jsduck/wiki/@alternateClassName)
+- [@aside](https://github.com/senchalabs/jsduck/wiki/@aside)
 - [@author][classes]
 - [@cfg][configs]
-- [@class][classes]
-- [@constructor][methods]
+- [@class](https://github.com/senchalabs/jsduck/wiki/@class)
+- [@constructor](https://github.com/senchalabs/jsduck/wiki/@constructor)
 - [@deprecated][common]
 - [@docauthor][classes]
 - [@event][events]
 - [@evented][configs]
 - [@example][inline-examples]
-- [@extends][classes]
-- [@ftype][classes]
+- [@extends](https://github.com/senchalabs/jsduck/wiki/@extends)
+- [@ftype](https://github.com/senchalabs/jsduck/wiki/@ftype)
 - [@hide][common]
 - [@ignore][common]
 - [@inheritable][common]
@@ -23,23 +23,23 @@ Here's a list of all supported at-tags:
 - [@markdown][common]
 - [@member][common]
 - [@method][methods]
-- [@mixins][classes]
+- [@mixins](https://github.com/senchalabs/jsduck/wiki/@mixins)
 - [@param][methods]
 - [@preventable][events]
 - [@private][common]
 - [@property][properties]
 - [@protected][common]
-- [@ptype][classes]
+- [@ptype](https://github.com/senchalabs/jsduck/wiki/@ptype)
 - [@readonly][properties]
 - [@removed][common]
-- [@requires][classes]
+- [@requires](https://github.com/senchalabs/jsduck/wiki/@requires)
 - [@return][methods]
-- [@singleton][classes]
+- [@singleton](https://github.com/senchalabs/jsduck/wiki/@singleton)
 - [@static][common]
 - [@template][methods]
 - [@type][properties]
-- [@uses][classes]
-- [@xtype][classes]
+- [@uses](https://github.com/senchalabs/jsduck/wiki/@uses)
+- [@xtype](https://github.com/senchalabs/jsduck/wiki/@xtype)
 
 And a list of inline tags:
 
@@ -62,5 +62,3 @@ Not enough? Learn about creating [custom tags][custom-tags].
 
 [inline-examples]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-inline-examples
 [custom-tags]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-custom-tags
-
-[@aside]: https://github.com/senchalabs/jsduck/wiki/@aside
