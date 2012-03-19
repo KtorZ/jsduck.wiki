@@ -80,3 +80,72 @@ In such case use the `@class` tags to force JSDuck treat it as class:
  */
 Ext.supports = {};
 ```
+
+## @constructor tag inside class
+
+For backwards compatibility with old ext-doc the class documentation may contain a `@constructor` tag:
+
+```javascript
+/**
+ * @class Ext.Panel
+ * The one-and-only panel class.
+ *
+ * @constructor
+ * Creates a new Panel instance.
+ * @param {Object} [config] Configuration.
+ */
+```
+
+JSDuck will treat everything following `@constructor` as being part of a `constructor` method. The above is equivalent of documenting a method named `constructor` inside the class:
+
+```javascript
+/**
+ * The one-and-only panel class.
+ */
+Ext.define("Ext.Panel", {
+    /**
+     * Creates a new Panel instance.
+     * @param {Object} [config] Configuration.
+     */
+    constructor: function() {
+    }
+});
+```
+
+That's the recommended way of documenting a constructor.
+
+## @cfg tags inside class
+
+For backwards compatibility with old ext-doc the class documentation may contain `@cfg` tags:
+
+```javascript
+/**
+ * @class Ext.Panel
+ * The one-and-only panel class.
+ *
+ * @cfg {Boolean} hidden
+ * True if panel should be hidden at first.
+ * @cfg {String} title
+ * Text to use as the title of the panel.
+ */
+```
+
+Instead of doing this, JSDuck recommends you document each configuration option separately:
+
+```javascript
+/**
+ * @class Ext.Panel
+ * The one-and-only panel class.
+ */
+
+    /**
+     * @cfg {Boolean} hidden
+     * True if panel should be hidden at first.
+     */
+    /**
+     * @cfg {String} title
+     * Text to use as the title of the panel.
+     */
+```
+
+The code is a bit longer, but it's now consistent with how other members are documented, plus it allows using additional tags like `@private` on each config option separately.
