@@ -3,10 +3,9 @@ And most developers are under ever-lasting pressure to concentrate on
 everything besides the documentation.  There is never enough
 time for writing the docs.
 
-And that's why JSDuck aims to make the process of writing documentation as
-painless as possible.
+And that's why JSDuck aims to make documentation as painless as possible.
 
-First off JSDuck allows you to [Markdown][] for structuring your text:
+First off JSDuck chooses [Markdown][] to ease the structuring of text:
 
 ```javascript
     /**
