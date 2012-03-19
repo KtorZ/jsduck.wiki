@@ -1,4 +1,4 @@
-Synopsis
+Synopsis:
 
     @xtype <name>
 
