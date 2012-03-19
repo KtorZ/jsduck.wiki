@@ -1,6 +1,6 @@
 Writing documentation is hard.  Writing good documentation is even harder.
 And for most developers there's a constant pressure to concentrate on
-everything besides the documentation.  There's never enough
+everything besides the documentation.  There is never enough
 time for writing docs.
 
 And that's why JSDuck aims to make the process of writing documentation as
