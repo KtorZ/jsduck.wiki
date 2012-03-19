@@ -123,3 +123,18 @@ Instead of doing this, JSDuck recommends you document each configuration option 
 ```
 
 The code is a bit longer, but it's now consistent with how other members are documented, plus it allows using additional tags like `@private` on each config option separately.
+
+## Other tags inside class
+
+The following tags are specifically meant to be used inside class documentation: [@alternateClassName][], [@mixins][], [@requires][], [@uses][], [@singleton][], [@aside][], [@alias][], [@ftype][], [@ptype][], [@xtype][].
+
+[@alias]: https://github.com/senchalabs/jsduck/wiki/@alias
+[@alternateClassName]: https://github.com/senchalabs/jsduck/wiki/@alternateClassNames
+[@aside]: https://github.com/senchalabs/jsduck/wiki/@aside
+[@ftype]: https://github.com/senchalabs/jsduck/wiki/@ftype
+[@mixins]: https://github.com/senchalabs/jsduck/wiki/@mixins
+[@ptype]: https://github.com/senchalabs/jsduck/wiki/@ptype
+[@requires]: https://github.com/senchalabs/jsduck/wiki/@requires
+[@singleton]: https://github.com/senchalabs/jsduck/wiki/@singleton
+[@uses]: https://github.com/senchalabs/jsduck/wiki/@uses
+[@xtype]: https://github.com/senchalabs/jsduck/wiki/@xtype
