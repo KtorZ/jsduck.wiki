@@ -17,7 +17,7 @@ Example:
 
 ## Auto-detection
 
-This tag is auto-detected when class comment is right above `Ext.define` which contains `mixins:` in its config object. The following code is equivalent of the above one:
+This tag is auto-detected when class comment is right above `Ext.define` which contains `mixins:`. The following code is equivalent of the above one:
 
 ```javascript
 /**
