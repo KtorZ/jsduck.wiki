@@ -28,7 +28,7 @@ Ext.define("Ext.panel.Panel", {
 });
 ```
 
-Note that when using `@alternateClassName` tag explicitly, it will override any `alternateClassName:` properties auto-detected from source code. This means you can't just use one `@alternateClassName` to document one additional alternate name to those detected from source, instead you have to document all your alternate names with `@alternateClassName` tags.
+**Note:** when using `@alternateClassName` tag explicitly, it will override any `alternateClassName:` properties auto-detected from source code. This means you can't just use one `@alternateClassName` to document one additional alternate name to those detected from source, instead you have to document all your alternate names with `@alternateClassName` tags.
 
 If you want to avoid the auto-detection and have a class with no alternate class names at all, use the @ignore tag:
 
