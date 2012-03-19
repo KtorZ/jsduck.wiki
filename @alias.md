@@ -27,7 +27,7 @@ Any other prefixes may also be used, but for them no mapping is done. So `@alias
 
 ## Auto-detection
 
-This tag is auto-detected when class comment is right above `Ext.define` which contains `alias:` in its config object. The following code is equivalent of the above one:
+This tag is auto-detected when class comment is right above `Ext.define` which contains `alias:`. The following code is equivalent of the above one:
 
 ```javascript
 /**
