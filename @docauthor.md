@@ -2,7 +2,7 @@ Synopsis:
 
     @docauthor Some name...
 
-Documents the author of the class or member documentation.
+Documents who wrote the documentation for the class or member.
 
 This tag behaves exactly the same as [@author][].
 
