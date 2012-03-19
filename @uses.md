@@ -2,7 +2,7 @@ Synopsis:
 
     @uses <name>
 
-Defines classes that the documented class uses (requires to be available at run time). To be used inside class documentation.
+Defines classes that the documented class uses.
 
 Example:
 
