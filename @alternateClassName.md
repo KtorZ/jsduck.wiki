@@ -17,7 +17,7 @@ Example:
 
 ## Auto-detection
 
-This tag is auto-detected when class comment is right above `Ext.define` which contains `alternateClassName:` in its config object. The following code is equivalent of the above one:
+This tag is auto-detected when class comment is right above `Ext.define` which contains `alternateClassName:`. The following code is equivalent of the above one:
 
 ```javascript
 /**
