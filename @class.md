@@ -126,15 +126,15 @@ The code is a bit longer, but it's now consistent with how other members are doc
 
 ## Other tags inside class
 
-The following tags are specifically meant to be used inside class documentation: [@alternateClassName][], [@mixins][], [@requires][], [@uses][], [@singleton][], [@aside][], [@alias][], [@ftype][], [@ptype][], [@xtype][].
+The following tags are specifically meant to be used inside class documentation:
 
-[@alias]: https://github.com/senchalabs/jsduck/wiki/@alias
-[@alternateClassName]: https://github.com/senchalabs/jsduck/wiki/@alternateClassNames
-[@aside]: https://github.com/senchalabs/jsduck/wiki/@aside
-[@ftype]: https://github.com/senchalabs/jsduck/wiki/@ftype
-[@mixins]: https://github.com/senchalabs/jsduck/wiki/@mixins
-[@ptype]: https://github.com/senchalabs/jsduck/wiki/@ptype
-[@requires]: https://github.com/senchalabs/jsduck/wiki/@requires
-[@singleton]: https://github.com/senchalabs/jsduck/wiki/@singleton
-[@uses]: https://github.com/senchalabs/jsduck/wiki/@uses
-[@xtype]: https://github.com/senchalabs/jsduck/wiki/@xtype
+- [@alternateClassName](https://github.com/senchalabs/jsduck/wiki/@alternateClassNames)
+- [@mixins](https://github.com/senchalabs/jsduck/wiki/@mixins)
+- [@requires](https://github.com/senchalabs/jsduck/wiki/@requires)
+- [@uses](https://github.com/senchalabs/jsduck/wiki/@uses)
+- [@singleton](https://github.com/senchalabs/jsduck/wiki/@singleton)
+- [@aside](https://github.com/senchalabs/jsduck/wiki/@aside)
+- [@alias](https://github.com/senchalabs/jsduck/wiki/@alias)
+- [@ftype](https://github.com/senchalabs/jsduck/wiki/@ftype)
+- [@ptype](https://github.com/senchalabs/jsduck/wiki/@ptype)
+- [@xtype](https://github.com/senchalabs/jsduck/wiki/@xtype)
