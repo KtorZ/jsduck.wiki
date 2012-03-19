@@ -52,14 +52,14 @@ Documenting an Ext JS 4 class will be a breeze if you are using the standard
             observe: 'Ext.util.Observable',
             fly: 'Fliable'
         },
-        alternateClassName: ['JustDuck', 'MyDuck'],
-        alias: 'widget.duck',
-        requires: ['Wing', 'Tail'],
-        uses: ['Water'],
         singleton: true,
 ```
 
-JSDuck will automatically recognize that this is a doc-comment for class `Duck` and will also understand all the special class configs.
+JSDuck will automatically recognize that this is a doc-comment for class `Duck` and will auto-detect several tags from the config object: [@extends][], [@mixins][] and [@singleton][].
+
+[@extends]: https://github.com/senchalabs/jsduck/wiki/@extends
+[@mixins]: https://github.com/senchalabs/jsduck/wiki/@mixins
+[@singleton]: https://github.com/senchalabs/jsduck/wiki/@singleton
 
 But JavaScript is a dynamic language and there are bazillion ways to define a class.  JSDuck will only auto-detect all these properties when you strictly follow the above form.  But don't lose hope, you can always use @tags to say things explicitly:
 
@@ -70,12 +70,6 @@ But JavaScript is a dynamic language and there are bazillion ways to define a cl
      * @extends Bird
      * @mixins Ext.util.Observable
      * @mixins Fliable
-     * @alternateClassName JustDuck
-     * @alternateClassName MyDuck
-     * @alias widget.duck
-     * @requires Wing
-     * @requires Tail
-     * @uses Water
      * @singleton
      */
     (function() {
@@ -85,51 +79,29 @@ But JavaScript is a dynamic language and there are bazillion ways to define a cl
                 observe: 'Ext.util.Observable',
                 fly: 'Fliable'
             },
-            alternateClassName: ['JustDuck', 'MyDuck'],
-            alias: 'widget.duck',
-            requires: ['Wing', 'Tail'],
-            uses: ['Water'],
             singleton: true,
 ```
 
-JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting the name of the class and parent:
+JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting the name of the class itself and its parent:
 
 ```javascript
     /**
      * A duck, not just a stupid bird.
-     * @xtype duck
      */
     Duck = Ext.extend(Bird, {
         ...
     });
-    Ext.reg('duck', Duck); // register xtype
 ```
 
-The above example also demonstrates the use of `@xtype` tag which is the same as using `@alias widget.yourname`. In similar way `@ftype foo` == `@alias feature.foo`, and `@ptype foo` == `@alias feature.foo`.
-
-Finally, JSDuck will assume a class definition when doc-comment is followed by assignment to a variable that looks like a class name (begins with uppercase letter):
-
-```javascript
-    /**
-     * A simple class.
-     */
-    namespace.MyClass = {};
-```
-
-It can also be a named function:
-
-```javascript
-    /**
-     * A simple class.
-     */
-    function MyClass(){};
-```
+See [@class][] documentation for details.
 
 Lastly there are few properties of classes that can't be auto-detected:
 
 - `@private` marks the class as being for internal use only.
 - `@ignore` removes the class together with all of its members completely from the docs, as if it wasn't documented at all.
 - `@author` and `@docauthor` allow documenting the names of code and documentation authors. You might want to check out the `--meta-tags` command line option for specifying additional tags like these.
+
+[@class]: https://github.com/senchalabs/jsduck/wiki/@class
 
 ## <a name="members"></a>Members
 
