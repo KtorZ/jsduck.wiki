@@ -188,3 +188,42 @@ As can be seen from the code, this property should belong to `Ext.Panel` class. 
  */
 Ext.Panel.prototype.height = 0;
 ```
+
+### Static members
+
+All class members are by default documented as instance members, but methods and properties can also be static. This won't be auto-detected by JSDuck and needs to be explicitly specified using `@static` tag:
+
+```javascript
+/**
+ * Represents an HTML fragment template.
+ */
+Ext.define("Ext.Template", {
+    statics: {
+        /**
+         * Creates a template from the passed element's value.
+         * @static
+         */
+        from: function() { ... }
+    }
+});
+```
+
+Note that the current auto-detection doesn't recognize that the method is defined inside the `statics:` block.
+
+Also by default the static members won't be inherited by subclasses. Again JSDuck doesn't recognize the `inheritableStatics:` block and needs to be told explicitly with `@inheritable` tag:
+
+```javascript
+/**
+ * Represents an HTML fragment template.
+ */
+Ext.define("Ext.Template", {
+    inheritableStatics: {
+        /**
+         * Creates a template from the passed element's value.
+         * @static
+         * @inheritable
+         */
+        from: function() { ... }
+    }
+});
+```
