@@ -453,33 +453,6 @@ The number is Vimeo clip ID.
 
 ## <a name="sharing-documentation"></a>Sharing documentation
 
-Sometimes you have documented a config option extensively in parent class:
+See [@inheritdoc][] for details.
 
-```javascript
-    /**
-     * @cfg
-     * Some very long documentation...
-     */
-    shape: 'line',
-```
-
-But in subclass you want to change the default value of the config. Now it would be good if the documentation of subclass reflected this change, but you don't want to duplicate the long documentation again. That's where `@inheritdoc` steps in:
-
-```javascript
-    /**
-     * @cfg
-     * @inheritdoc
-     */
-    shape: 'rectangle'
-```
-
-Another common use of `@inheritdoc` is defining an alias for some method. For example `Ext.each` is alias for `Ext.Array.each`. In such case specify the class and member to inherit:
-
-```javascript
-    /**
-     * @member Ext
-     * @method each
-     * @inheritdoc Ext.Array#each
-     */
-    Ext.each = Ext.Array.each
-```
+[@inheritdoc]: https://github.com/senchalabs/jsduck/wiki/@inheritdoc
