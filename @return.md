@@ -13,8 +13,6 @@ Documents the return value of a [method][@method].
 
 [@method]: https://github.com/senchalabs/jsduck/wiki/@method
 
-## Auto-detection
-
 For constructors the return type defaults to `Object`, otherwise it defaults to `undefined` which means the return value is not shown in documentation.
 
 ## Returning object
