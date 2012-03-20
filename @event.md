@@ -65,3 +65,15 @@ So if you wrote the first example at the top of this page in Ext 4 context, it w
  * @param {Object} eOpts The options object passed to {@link Ext.util.Observable#addListener}.
  */
 ```
+
+## Preventable events
+
+Ext 4 also more concretely defines a concept of preventable events. Returning false from such an event will stop the action, that is supposed to follow the event, from happening. For example:
+
+```javascript
+/**
+ * @event beforeexpand
+ * Fired before panel gets expanded.
+ * @preventable
+ */
+```
