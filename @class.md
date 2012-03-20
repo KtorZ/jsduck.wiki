@@ -145,9 +145,10 @@ Class members (configs, properties, methods, events) are automatically assigned 
 
 ```javascript
 /**
- * @property height
+ * @property
  * Current height of the Panel.
  */
+Ext.Panel.prototype.height = 0;
 
 /**
  * The one-and-only panel class.
@@ -181,8 +182,9 @@ As can be guessed from the comment, this property should belong to `Ext.Panel` c
 
 ```javascript
 /**
- * @property height
+ * @property
  * Current height of the Panel.
  * @member Ext.Panel
  */
+Ext.Panel.prototype.height = 0;
 ```
