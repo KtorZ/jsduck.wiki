@@ -68,7 +68,7 @@ So if you wrote the first example at the top of this page in Ext 4 context, it w
 
 ## Preventable events
 
-Ext 4 also more concretely defines a concept of preventable events. Returning false from such an event will stop the action, that is supposed to follow the event, from happening. For example:
+Ext 4 also more concretely defines a concept of preventable events. Returning false from such an event will stop the action, that is supposed to follow the event, from happening. JSDuck supports a special `@preventable` tag to mark up such events:
 
 ```javascript
 /**
