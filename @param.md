@@ -53,3 +53,38 @@ On rare cases you might want to avoid the auto-detection. Like when your method 
 function update(force) {
 }
 ```
+
+## Optional parameters and default values
+
+All parameters are required by default. To document a parameter as optional, wrap its name in square brackets:
+
+```javascript
+/**
+ * Calls function.
+ * @param {Function} fn The function to call.
+ * @param {Array} [args] Arguments for the function.
+ */
+function call(fn, args) {
+}
+```
+
+You can also follow the parameter name with `(optional)`:
+
+```javascript
+/**
+ * @param {Array} args (optional) Arguments for the function.
+ */
+```
+
+But this is not as convenient. Plus the square-bracket syntax allows specifying default value for the optional parameter:
+
+```javascript
+/**
+ * Joins array of strings into one.
+ * @param {String[]} pieces The list of strings to concatenate.
+ * @param {Array} [glue=", "] Separator to inject between strings.
+ */
+function join(pieces, glue) {
+}
+```
+
