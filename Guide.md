@@ -315,12 +315,13 @@ All types of members share the following tags:
 
 - `@member ClassName` defines that the member belongs to the specified class, not to the one who's doc-comment precedes it.
 
-- `@inheritdoc` inherits documentation from another member - see "Sharing documentation" section for details.
+- [@inheritdoc][] inherits documentation from another member.
 
 - `@markdown` is just ignored for backwards compatibility. There's no need for using it as everything is Markdown-formatted by default.
 
 Not all of these will make sense for all types of members.
 
+[@inheritdoc]: https://github.com/senchalabs/jsduck/wiki/@inheritdoc
 
 ## <a name="type-definitions"></a>Type definitions
 
@@ -450,9 +451,3 @@ This feature should be considered experimental, but at the moment you can includ
     {@video vimeo 465123 Some description here...}
 
 The number is Vimeo clip ID.
-
-## <a name="sharing-documentation"></a>Sharing documentation
-
-See [@inheritdoc][] for details.
-
-[@inheritdoc]: https://github.com/senchalabs/jsduck/wiki/@inheritdoc
