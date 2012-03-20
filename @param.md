@@ -84,7 +84,9 @@ But this is not as convenient. Plus the square-bracket syntax allows specifying 
  * @param {String[]} pieces The list of strings to concatenate.
  * @param {Array} [glue=", "] Separator to inject between strings.
  */
-function join(pieces, glue) {
+function implode(pieces, glue) {
+    glue = glue || ", ";
+    return pieces.join(glue);
 }
 ```
 
