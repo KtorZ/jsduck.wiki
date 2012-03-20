@@ -291,38 +291,6 @@ For properties there is one extra legacy tag - `@type` - which just defines the 
     readOnly: getReadOnly(),
 ```
 
-### <a name="common-tags-for-all-members"></a>Common tags for all members
-
-All types of members share the following tags:
-
-- `@hide` hides a member of a parent class. Useful if child class doesn't support everything parent supports. (One should generally keep the Liskov substitution principle in mind though.)
-
-- `@ignore` removes the member completely from documentation. As if the doc-comment never was there.
-
-- `@private` marks member as private. (Private methods shouldn't be called from outside of the class itself).
-
-- `@protected` marks member as protected. (Protected methods should be only called by child classes).
-
-- `@static` marks member as static. Note that static members aren't inherited by default.
-
-- `@inheritable` makes a static member inheritable.
-
-- `@abstract` marks member as abstract.
-
-- `@deprecated` marks member as deprecated. It's optionally followed by version number and description. For example `@deprecated 4.0.6 Use {@link #foo} instead`.
-
-- `@removed` marks member as removed. It's syntax is similar to @deprecated: `@removed 4.0 Some comment`.
-
-- `@member ClassName` defines that the member belongs to the specified class, not to the one who's doc-comment precedes it.
-
-- [@inheritdoc][] inherits documentation from another member.
-
-- `@markdown` is just ignored for backwards compatibility. There's no need for using it as everything is Markdown-formatted by default.
-
-Not all of these will make sense for all types of members.
-
-[@inheritdoc]: https://github.com/senchalabs/jsduck/wiki/@inheritdoc
-
 ## <a name="type-definitions"></a>Type definitions
 
 Throughout this guide you've seen type definitions like `{Number}`. These aren't just arbitrary strings enclosed in curly braces - there's a specific syntax for specifying types and JSDuck will check that you follow it. Here's a short overview of supported syntax:
