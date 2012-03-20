@@ -150,28 +150,29 @@ Class members (configs, properties, methods, events) are automatically assigned 
  */
 
 /**
- * @class Ext.Panel
  * The one-and-only panel class.
  */
-
+Ext.define("Ext.Panel", {
     /**
-     * @cfg {String} title
+     * @cfg {String}
      * Text to use as the title of the panel.
      */
-    /**
-     * @method hide
-     * Hides the panel.
-     */
+    title: false
+});
+/**
+ * Hides the panel.
+ */
+Ext.Panel.prototype.hide = function() {};
 
 /**
- * @class Ext.Element
  * The core element class.
  */
-
+Ext.define("Ext.Element", {
     /**
      * @event click
      * Fired when element is clicked on.
      */
+});
 ```
 
 Here the `title` config and `hide` method will be assigned to `Ext.Panel` class while the `click` event will go to `Ext.Element`. The `height` property however does not follow any class, so JSDuck assumes it's global and places it into special `global` class. Normally you don't want to have global properties, so JSDuck prints a warning when such a thing happens.
