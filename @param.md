@@ -1,5 +1,8 @@
 Synopsis:
 
+    @param name
+    Some description...
+
     @param {Type} name
     Some description...
 
@@ -35,12 +38,12 @@ The above code is equivalent to this:
 /**
  * @method setSize
  * Sets the width and height of the panel.
- * @param {Object} width
- * @param {Object} height
+ * @param width
+ * @param height
  */
 ```
 
-The types of auto-detected parameters will always default to `Object`. That's why you should not rely much on parameter auto-detection. Though it can be convenient for documenting private methods.
+When parameter type is not given (as is the case with auto-detected parameters) it will default to `Object`. That's why you should not rely much on parameter auto-detection. Though it can be convenient for documenting private methods.
 
 On rare cases you might want to avoid the auto-detection. Like when your method takes a parameter but you want publicly document the method as taking no parameters at all. In such case hide the code behind `@ignore` and document the method explicitly:
 
@@ -90,3 +93,17 @@ function implode(pieces, glue) {
 }
 ```
 
+## Parameters with properties
+
+If a parameter is expected to have a particular property, you can document that immediately after the `@param` tag for that parameter, like so:
+
+```javascript
+/**
+ * @param user A user record
+ * @param user.name The name of the user.
+ * @param user.email The email of the user.
+ */
+function logIn(user) {
+    doLogIn(user.name, user.email);
+}
+```
