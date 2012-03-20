@@ -18,6 +18,9 @@ Example:
 
 See [@param][] and [@return][] for further details on these most commonly used tags inside method documentation.
 
+[@param]: https://github.com/senchalabs/jsduck/wiki/@param
+[@return]: https://github.com/senchalabs/jsduck/wiki/@return
+
 ## Auto-detection
 
 This tag is auto-detected when doc-comment is right above function declaration. The following code is equivalent of the above one:
