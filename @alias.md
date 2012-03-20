@@ -44,3 +44,9 @@ Ext.define("Ext.panel.Table", {
 Otherwise the auto-detection behaves just like with [@alternateClassName][] tag.
 
 [@alternateClassName]: https://github.com/senchalabs/jsduck/wiki/@alternateClassName
+
+## Use as equivalent to @inheritdoc
+
+For backwards compatibility `@alias` can be used for copying documentation from another member. See [@inheritdoc][] for details.
+
+[@inheritdoc]: https://github.com/senchalabs/jsduck/wiki/@inheritdoc
