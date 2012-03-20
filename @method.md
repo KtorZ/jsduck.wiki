@@ -68,7 +68,7 @@ That's pretty much all. For example the following code would not be detected as 
 ```javascript
 /**
  * @method
- * Returns area of a circle
+ * Iterates over items in array.
  */
 Array.forEach = (function() {
     if (Array.prototype.forEach) {
