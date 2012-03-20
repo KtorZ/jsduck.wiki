@@ -43,3 +43,13 @@ Finally you can reference a member from the currect class:
  * @inheritdoc #forEach
  */
 ```
+
+## Use of @alias as @inheritdoc
+
+Old versions of JSDuck used [@alias][] in place of `@inheritdoc`. Later `@alias` was re-purposed for documenting Ext4 class name aliases. For backwards compatibility the old way is still supported when the following form is used:
+
+    @alias ClassName#member
+
+That is, `@alias` can't be followed by only class name or member name. For new code, always use `@inheritdoc`.
+
+[@alias]: https://github.com/senchalabs/jsduck/wiki/@alias
