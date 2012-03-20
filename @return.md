@@ -31,7 +31,9 @@ function getUser() {
 }
 ```
 
-Similarly returned functions can be documented:
+## Returning function
+
+When returning a function, its parameters and return value can also be documented:
 
 ```javascript
 /**
