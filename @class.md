@@ -138,3 +138,50 @@ The following tags are specifically meant to be used inside class documentation:
 - [@ftype](https://github.com/senchalabs/jsduck/wiki/@ftype)
 - [@ptype](https://github.com/senchalabs/jsduck/wiki/@ptype)
 - [@xtype](https://github.com/senchalabs/jsduck/wiki/@xtype)
+
+## Class members
+
+Class members (configs, properties, methods, events) are automatically assigned to the class after which they appear in the source code. It's best to explain with an example:
+
+```javascript
+/**
+ * @property height
+ * Current height of the Panel.
+ */
+
+/**
+ * @class Ext.Panel
+ * The one-and-only panel class.
+ */
+
+    /**
+     * @cfg {String} title
+     * Text to use as the title of the panel.
+     */
+    /**
+     * @method hide
+     * Hides the panel.
+     */
+
+/**
+ * @class Ext.Element
+ * The core element class.
+ */
+
+    /**
+     * @event click
+     * Fired when element is clicked on.
+     */
+```
+
+Here the `title` config and `hide` method will be assigned to `Ext.Panel` class while the `click` event will go to `Ext.Element`. The `height` property however does not follow any class, so JSDuck assumes it's global and places it into special `global` class. Normally you don't want to have global properties, so JSDuck prints a warning when such a thing happens.
+
+As can be guessed from the comment, this property should belong to `Ext.Panel` class. To correct this mistake you can use `@member` to explicitly document where the member belongs:
+
+```javascript
+/**
+ * @property height
+ * Current height of the Panel.
+ * @member Ext.Panel
+ */
+```
