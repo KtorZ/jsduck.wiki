@@ -107,3 +107,22 @@ function logIn(user) {
     doLogIn(user.name, user.email);
 }
 ```
+
+## Callback parameters
+
+If parameter is a function, you can document the parameters it gets passed using the same syntax as with object properties (the `return` property is reserved for documenting the return value):
+
+```javascript
+/**
+ * Filters elements in array with given function.
+ * @param {Function} fn The callback function.
+ * @param {Mixed}    fn.value Value of the element in iteration.
+ * @param {Number}   fn.index Index of the element in iteration.
+ * @param {Boolean}  fn.return True to keep the element.
+ * @param {Object}   scope The scope in which the function is executed.
+ */
+function filter(fn, scope) {
+}
+```
+
+**Note:** It is important to document callback type as `{Function}` for JSDuck to recognize it as callback - otherwise it will be treated as a parameter with properties.
