@@ -12,7 +12,7 @@ Synopsis:
     @param {Type} name.subproperty
     Some description...
 
-Documents parameters for [methods][@method] and [events][].
+Documents parameters for [methods][@method] and [events][@event].
 
 [@method]: https://github.com/senchalabs/jsduck/wiki/@method
 [@event]: https://github.com/senchalabs/jsduck/wiki/@event
