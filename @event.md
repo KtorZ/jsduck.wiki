@@ -47,3 +47,21 @@ this.addEvents({
 ```
 
 But the `@event` tag itself can never be left off entirely.
+
+## Ext4 event options
+
+In Ext JS 4 each event gets a special event-options object automatically appended to its parameters list. This is the configuration object that was used for setting up a listener for the event.
+
+JSDuck automatically detects if you are using Ext4 (by checking if any of the classes are defined with `Ext.define`) and then automatically appends the extra argument.
+
+So if you wrote the first example at the top of this page in Ext 4 context, it will show up in documentation as if you had written:
+
+```javascript
+/**
+ * @event click
+ * Fired when element is clicked on.
+ * @param {Ext.Element} el Target element of the click.
+ * @param {Ext.EventObject} e The event object.
+ * @param {Object} eOpts The options object passed to {@link Ext.util.Observable#addListener}.
+ */
+```
