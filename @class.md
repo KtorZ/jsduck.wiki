@@ -142,6 +142,16 @@ The following tags are specifically meant to be used inside class documentation:
 - [@ptype](https://github.com/senchalabs/jsduck/wiki/@ptype)
 - [@xtype](https://github.com/senchalabs/jsduck/wiki/@xtype)
 
+Also the following tags work in class context:
+
+- [@private](https://github.com/senchalabs/jsduck/wiki/@private)
+- [@ignore](https://github.com/senchalabs/jsduck/wiki/@ignore)
+- [@deprecated](https://github.com/senchalabs/jsduck/wiki/@deprecated)
+- [@removed](https://github.com/senchalabs/jsduck/wiki/@removed)
+- [@author](https://github.com/senchalabs/jsduck/wiki/@author)
+- [@docauthor](https://github.com/senchalabs/jsduck/wiki/@docauthor)
+- [@inheritdoc](https://github.com/senchalabs/jsduck/wiki/@inheritdoc)
+
 ## Class members
 
 Class members (configs, properties, methods, events) are automatically assigned to the class after which they appear in the source code. It's best to explain with an example:
