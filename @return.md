@@ -9,7 +9,7 @@ Synopsis:
     @return {Type} return.subproperty
     Some description...
 
-Documents the return value of a [method][@method].
+Documents the return value of a [method][@method]. You can either use `@return` or `@returns`.
 
 [@method]: https://github.com/senchalabs/jsduck/wiki/@method
 
