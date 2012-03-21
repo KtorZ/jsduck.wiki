@@ -39,7 +39,7 @@ Ext.Panel.prototype.hidden = false;
 
 Here the name (`hidden`), type (`Boolean`) and default value (`false`) of the property are all auto-detected.
 
-Here we use the `@property` tag to force JSDuck to treat `BASE_URL` as a property (otherwise it will think it is a class name becase it begins with an uppercase letter):
+In next example the `@property` tag is used to force JSDuck to treat `BASE_URL` as a property (otherwise it will think it is a class name becase it begins with an uppercase letter):
 
 ```javascript
 /**
@@ -49,7 +49,9 @@ Here we use the `@property` tag to force JSDuck to treat `BASE_URL` as a propert
 Ext.Ajax.BASE_URL = "/";
 ```
 
-JsDuck will auto-detect Number, String, Boolean, RegExp and Function types when it sees the corresponding literal assigned to the property. Also arrays of these literals will also detected:
+JsDuck will auto-detect `Number`, `String`, `Boolean`, `RegExp` and `Function` types when it sees the corresponding literal assigned to the property. For properties of `Function` type you need to use the `@property` tag again, as otherwise JSDuck will see a function and think it's a method documentation.
+
+Additionally arrays of these literals will be detected:
 
 ```javascript
 /**
@@ -58,11 +60,11 @@ JsDuck will auto-detect Number, String, Boolean, RegExp and Function types when 
 cls: ["x-component", "x-item"],
 ```
 
-Here the `cls` property will be detected with type `String[]`.
+Here the `cls` property will be detected with type `String[]` and default value `["x-component", "x-item"]`.
 
-With anything else the type will default to `Object`.
+With anything else the type will default to `Object` and default value to `undefined` (which will not be shown in the documentation).
 
-All the above also applies for detecting default values. To avoid auto-detection of default value specify `undefined` as the default:
+To completely avoid auto-detection of default value specify `undefined` as the default:
 
 ```javascript
 /**
@@ -70,4 +72,3 @@ All the above also applies for detecting default values. To avoid auto-detection
  */
 baseName: "foo",
 ```
-
