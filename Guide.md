@@ -106,6 +106,9 @@ So be sure to always use [@event][] and [@cfg][] for documenting events and conf
 
 Here's an example of typical method documentation with [@param][] and [@return][] tags:
 
+[@param]: https://github.com/senchalabs/jsduck/wiki/@param
+[@return]: https://github.com/senchalabs/jsduck/wiki/@return
+
 ```javascript
 /**
  * Returns a unique ID for use in HTML id attribute.
