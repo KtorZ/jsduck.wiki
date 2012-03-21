@@ -3,9 +3,12 @@ Synopsis:
     @constructor
     Documentation for constructor.
 
-Allows documenting the constructor within class documentation.
+Allows documenting the constructor within [class][@class] documentation.
 
-This tag is provided for backwards compatibility with old ext-doc. Don't use it for new code. Instead document a method named `constructor` (see below).
+This tag is provided for backwards compatibility with old ext-doc. Don't use it for new code. Instead document a [method][@method] named `constructor` (see below).
+
+[@class]: https://github.com/senchalabs/jsduck/wiki/@class
+[@method]: https://github.com/senchalabs/jsduck/wiki/@method
 
 Example:
 
@@ -37,4 +40,3 @@ Ext.define("Ext.Panel", {
 ```
 
 This is the recommended way of documenting the constructor.
-
