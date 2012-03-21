@@ -1,6 +1,9 @@
 Synopsis:
 
-    @inheritdoc [<reference>]
+    @inheritdoc
+    @inheritdoc ClassName
+    @inheritdoc #memberName
+    @inheritdoc ClassName#memberName
 
 Provides means for copying documentation from another class or member.
 
