@@ -237,17 +237,24 @@ There are three main visibility levels: public, protected and private. Additiona
 
 The following tags can be used in all members:
 
-- `@private` - member which may only be accessed from the the class itself.
+- [@private][] - member which may only be accessed from the the class itself.
 
-- `@protected` - member which may only be accessed from the class itself and its subclasses.
+- [@protected][] - member which may only be accessed from the class itself and its subclasses.
 
-- `@abstract` - an implementation for the member must be provided in subclasses.
+- [@abstract][] - an implementation for the member must be provided in subclasses.
 
-- `@deprecated` - member is supported for backwards compatibility and may be removed in future versions.
+- [@deprecated][] - member is supported for backwards compatibility and may be removed in future versions.
 
-- `@removed` - member existed in earlier version but has been removed since. Useful for giving directions to users upgrading from older version.
+- [@removed][] - member existed in earlier version but has been removed since. Useful for giving directions to users upgrading from older version.
 
-- `@hide` - hides a member of a parent class. Useful if child class doesn't support everything parent supports. (One should generally keep the Liskov substitution principle in mind though.)
+- [@hide][] - hides a member of a parent class. Useful if child class doesn't support everything parent supports. (One should generally keep the Liskov substitution principle in mind though.)
 
-- `@ignore` - removes the member completely from documentation. As if the doc-comment never was there.
+- [@ignore][] - removes the member completely from documentation. As if the doc-comment never was there.
 
+[@private]: https://github.com/senchalabs/jsduck/wiki/@private
+[@protected]: https://github.com/senchalabs/jsduck/wiki/@protected
+[@abstract]: https://github.com/senchalabs/jsduck/wiki/@abstract
+[@deprecated]: https://github.com/senchalabs/jsduck/wiki/@deprecated
+[@removed]: https://github.com/senchalabs/jsduck/wiki/@removed
+[@hide]: https://github.com/senchalabs/jsduck/wiki/@hide
+[@ignore]: https://github.com/senchalabs/jsduck/wiki/@ignore
