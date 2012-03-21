@@ -20,3 +20,5 @@ Example:
  */
 Ext.filter = Ext.Array.filter;
 ```
+
+For completely removed items see: [@removed](https://github.com/senchalabs/jsduck/wiki/@removed)
