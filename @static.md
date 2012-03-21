@@ -2,9 +2,7 @@ Synopsis:
 
     @static
 
-Marks member as static. Without this a [class][@class] member is documented as instance member.
-
-[@class]: https://github.com/senchalabs/jsduck/wiki/@class
+Marks member as static. Without this a member is documented as instance member.
 
 Although Ext4 has a special `statics:` block for defining static properties and method, JSDuck doesn't understand this and needs an explicit `@static` tag to be added to each static member:
 
