@@ -1,6 +1,9 @@
 Synopsis:
 
-    @class [<name>]
+    @class
+    Documentation for the class.
+
+    @class ClassName
     Documentation for the class.
 
 Documents the name of the class; or leaves the name for auto-detection and forces the documented entity to be treated as class.
