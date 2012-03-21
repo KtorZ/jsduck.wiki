@@ -2,9 +2,12 @@ Synopsis:
 
     @singleton
 
-Documents class as a singleton.
+Documents [class][@class] as a singleton.
 
-A singleton class is a single instance of itself. Because a class instance can't have static members, JSDuck will print a warning when a singleton class contains a member marked with `@static`. Parent classes may contain static members though.
+A singleton class is a single instance of itself. Because a class instance can't have static members, JSDuck will print a warning when a singleton class contains a member marked with [@static][]. Parent classes may contain static members though.
+
+[@class]: https://github.com/senchalabs/jsduck/wiki/@class
+[@static]: https://github.com/senchalabs/jsduck/wiki/@static
 
 Example:
 
@@ -29,9 +32,11 @@ Ext.define("Ext.ComponentQuery", {
 });
 ```
 
-If for some odd reason you don't want the class to be auto-detected as singleton, use the @ignore tag:
+If for some odd reason you don't want the class to be auto-detected as singleton, use the [@ignore][] tag:
 
 ```javascript
 /** @ignore */
 singleton: true,
 ```
+
+[@ignore]: https://github.com/senchalabs/jsduck/wiki/@ignore
