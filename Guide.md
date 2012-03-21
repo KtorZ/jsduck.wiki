@@ -8,21 +8,21 @@ And that's why JSDuck aims to make documentation as painless as possible.
 First off JSDuck chooses [Markdown][] to ease the structuring of text:
 
 ```javascript
-    /**
-     * Returns description of the time of the day.
-     *
-     * Different heuristics are used to come up with the **most** appropriate
-     * wording for the current user.
-     *
-     * @return {String} Possible return values are:
-     *
-     * - midday
-     * - late night
-     * - early morning
-     * - just before lunch
-     * - tea time
-     */
-    getDayTime: function() {
+/**
+ * Returns description of the time of the day.
+ *
+ * Different heuristics are used to come up with the **most** appropriate
+ * wording for the current user.
+ *
+ * @return {String} Possible return values are:
+ *
+ * - midday
+ * - late night
+ * - early morning
+ * - just before lunch
+ * - tea time
+ */
+getDayTime: function() {
 ```
 
 [Markdown]: http://daringfireball.net/projects/markdown/syntax
@@ -36,22 +36,22 @@ To see this in action, we have to get into the details...
 
 [ext-doc]: http://ext-doc.org/
 
-## <a name="classes"></a>Classes
+## Classes
 
 Documenting an Ext JS 4 class will be a breeze if you are using the standard
 `Ext.define` syntax:
 
 ```javascript
-    /**
-     * A duck, not just a stupid bird.
-     */
-    Ext.define("Duck", {
-        extend: "Bird",
-        mixins: {
-            observe: 'Ext.util.Observable',
-            fly: 'Fliable'
-        },
-        singleton: true,
+/**
+ * A duck, not just a stupid bird.
+ */
+Ext.define("Duck", {
+    extend: "Bird",
+    mixins: {
+        observe: 'Ext.util.Observable',
+        fly: 'Fliable'
+    },
+    singleton: true,
 ```
 
 JSDuck will automatically recognize that this is a doc-comment for class `Duck` and will auto-detect several tags from the config object: [@extends][], [@mixins][] and [@singleton][].
@@ -77,221 +77,127 @@ But JavaScript is a dynamic language and there are bazillion ways to define a cl
 JSDuck also supports `Ext.extend` syntax from Ext JS 3, automatically detecting the name of the class itself and its parent:
 
 ```javascript
-    /**
-     * A duck, not just a stupid bird.
-     */
-    Duck = Ext.extend(Bird, {
-        ...
-    });
+/**
+ * A duck, not just a stupid bird.
+ */
+Duck = Ext.extend(Bird, {
+    ...
+});
 ```
 
 See [@class][] documentation for details.
 
-Lastly there are few properties of classes that can't be auto-detected:
-
-- `@private` marks the class as being for internal use only.
-- `@ignore` removes the class together with all of its members completely from the docs, as if it wasn't documented at all.
-- `@author` and `@docauthor` allow documenting the names of code and documentation authors. You might want to check out the `--meta-tags` command line option for specifying additional tags like these.
-
 [@class]: https://github.com/senchalabs/jsduck/wiki/@class
 
-## <a name="members"></a>Members
+## Members
 
 All doc-comments following a class doc-comment will be assumed to be members of that class.
-There are four types of members: configs, properties, methods, events.
+There are four types of members: [configs][@cfg], [properties][@property], [methods][@method], [events][@event].
 
 Only methods are auto-detected.  Everything not looking like a method will be assumed to be a property.
-So be sure to always use @event and @cfg for documenting events and configs.
+So be sure to always use [@event][] and [@cfg][] for documenting events and configs.
 
-### <a name="methods"></a>Methods
+[@cfg]: https://github.com/senchalabs/jsduck/wiki/@cfg
+[@property]: https://github.com/senchalabs/jsduck/wiki/@property
+[@method]: https://github.com/senchalabs/jsduck/wiki/@method
+[@event]: https://github.com/senchalabs/jsduck/wiki/@event
 
-When doc-comment is followed by a function it's auto-detected as method. When auto-detection
-fails you can use `@method` optionally followed by a function name.  A common example where
-auto-detection fails is closures:
+### Methods
 
-```javascript
-    /**
-     * Returns a unique ID for use in HTML id attribute.
-     * @param {String} [prefix="id-"] The prefix for the ID.
-     * @return {String} the new ID
-     * @method
-     */
-    getId: (function(){
-        var map = {};
-        return function(prefix){ return ++map[prefix || "id-"]; };
-    })(),
-```
-
-Here you can also see the syntax for optional parameters (these are enclosed in square brackets) and their default values. There's also an old syntax for optional parameters where you write "(optional)" right after parameter name.
-
-I won't bother explaining the normal `@param` and `@return` syntax and will instead diverge into a more complex example:
+Here's an example of typical method documentation with [@param][] and [@return][] tags:
 
 ```javascript
-    /**
-     * Calculates the score for each item in the array.
-     *
-     * @param {Array} array The input array.
-     *
-     * @param {Function} fn The callback function.
-     * For every item in array the function will be called with:
-     * @param {Mixed} fn.item The item itself.
-     * @param {Number} fn.index Index of the item.
-     * @param {Number} fn.return Should return a numeric score between 0 and 1.
-     *
-     * @param {Object} scope Value for `this`.
-     *
-     * @return {Object[]} Array of objects with fields:
-     * @return {Mixed} return.item The original item
-     * @return {Number} return.score The score
-     */
-    score: function(array, fn, scope){
+/**
+ * Returns a unique ID for use in HTML id attribute.
+ * @param {String/Number} nr A name or number of the ID.
+ * @param {String} [prefix="id-"] The prefix for the ID.
+ * @return {String} the new ID
+ */
+createId: function(nr, prefix){
+},
 ```
 
-Here you see a syntax for describing parameters and return values of Function or Object type. For objects you can describe each property. For callback functions you can describe the parameters and return value. And of course you can do this all recursively however complex parameters or return values you need.
-
-For template methods, meant to be overridden for extending the class, use the `@template` tag to differentiate them in docs.
+You can see the types of parameters and return value (inside curly braces) and the syntax for optional parameter (enclosed in square brackets) and its default value.
 
 Constructors are documented just like normal methods:
 
 ```javascript
-    /**
-     * Creates new Duck from proper duck egg.
-     * @param {DuckEgg} egg  Egg with DNA configuration for new duck.
-     */
-    constructor: function(egg) {
+/**
+ * Creates new Duck from proper duck egg.
+ * @param {DuckEgg} egg  Egg with DNA configuration for new duck.
+ */
+constructor: function(egg) {
 ```
 
-You can also use the `@constructor` tag which for JSDuck means `@method constructor`. The `@constructor` tag can for legacy reasons be used inside class doc-comment. Don't use it like this in new code.
+See [@method][] for details.
 
-### <a name="events"></a>Events
+### Events
 
-Events are a lot like methods, except that they don't have return values. Also it probably doesn't make sense to have optional parameters.
+Events are a lot like methods, except that they don't have return values.
 
 ```javascript
-    /**
-     * @event
-     * Triggered after component gets hidden.
-     * @param {Ext.Component}
-     */
-    "hide",
+/**
+ * @event
+ * Triggered after component gets hidden.
+ * @param {Ext.Component}
+ */
+"hide",
 ```
 
-`@event` can be followed by event name, but in the above case it is auto-detected.
+`@event` tag can be followed by event name, but in the above case it is auto-detected.
 
-Special `@preventable` tag can be used to denote that returning false from event handler will cause the action - that's supposed to follow the event - to be canceled.
+See [@event][] for details.
 
-### <a name="configs"></a>Configs
+### Configs
 
 Configs are a lot like method parameters. They can have default values and sub-properties.
 
 ```javascript
-    /**
-     * @cfg {Object} size Size of the item.
-     * @cfg {Number} [size.width=0]
-     * @cfg {Number} [size.height=0]
-     */
-    size: {width: 0, height: 0},
+/**
+ * @cfg {Object} size Size of the item.
+ * @cfg {Number} [size.width=0]
+ * @cfg {Number} [size.height=0]
+ */
+size: {width: 0, height: 0},
 ```
 
-For configs with simple literal values one can take advantage of auto-detection of the type, the name and even of the default value:
+For configs with simple literal values one can take advantage of auto-detection:
 
 ```javascript
-    /**
-     * @cfg
-     * CSS class names to apply for root element.
-     */
-    cls: ["x-component", "x-item"],
+/**
+ * @cfg
+ * CSS class names to apply for root element.
+ */
+cls: ["x-component", "x-item"],
 ```
 
 The above will be auto detected as config option `cls` of type `String[]` with default value `["x-component", "x-item"]`.
 
-JsDuck will auto-detect `Number`, `String`, `Boolean`, `RegExp` and `Function` types. Everything else will be labeled as `Object`.
+See [@cfg][] for details.
 
-Unlike with parameters, all configs are optional by default. But there is a special syntax for marking up required configs:
+### Properties
 
-```javascript
-    /**
-     * @cfg {Ext.data.Store} store (required)
-     * The store to use for this view.
-     */
-```
-
-For Ext JS 4 configs that get auto-generated get/set methods the `@accessor` tag can be used to let JSDuck also generate automatic getter/setter documentation:
+The syntax for `@property` is almost the same as for `@cfg`:
 
 ```javascript
-    Ext.define("MyClass", {
-        config: {
-            /**
-             * @cfg {Ext.data.Store} store (required)
-             * The store to use for this view.
-             * @accessor
-             */
-            store: undefined
-        }
-    });
-```
-
-This will be interpreted by JSDuck as if you had written:
-
-```javascript
-    Ext.define("MyClass", {
-        config: {
-            /**
-             * @cfg {Ext.data.Store} store (required)
-             * The store to use for this view.
-             */
-            store: undefined
-            /**
-             * @method setStore
-             * Sets the value of {@link #store}.
-             * @param {Ext.data.Store} store
-             */
-            /**
-             * @method getStore
-             * Returns the value of {@link #store}.
-             * @return {Ext.data.Store}
-             */
-        }
-    });
-```
-
-Config options may also be defined in `eventedConfig:` property which additionally generates a `'<config-name>change'` event. To auto-document that event include `@evented` tag alongside `@accessor`.
-
-Configs can also be part of class doc-comment. This is to support legacy code. Don't use this.
-
-### <a name="properties"></a>Properties
-
-The syntax for `@property` is almost the same as for `@cfg` (there can be no required properties and @accessor's):
-
-```javascript
-    /**
-     * @property {Boolean} [readOnly=false]
-     * True when component is in read-only state.
-     */
+/**
+ * @property {Boolean} [readOnly=false]
+ * True when component is in read-only state.
+ */
 ```
 
 Like with configs, you can take advantage of auto-detection. And with properties you can leave off the `@property` tag entirely:
 
 ```javascript
-    /**
-     * True when component is in read-only state.
-     */
-    readOnly: false,
+/**
+ * True when component is in read-only state.
+ */
+readOnly: false,
 ```
 
-`@readonly` tag can be used to denote read-only properties.
+See [@property][] for details.
 
-For properties there is one extra legacy tag - `@type` - which just defines the type of the property:
-
-```javascript
-    /**
-     * True when component is in read-only state.
-     * @type Boolean
-     */
-    readOnly: getReadOnly(),
-```
-
-## <a name="type-definitions"></a>Type definitions
+## Type definitions
 
 Throughout this guide you've seen type definitions like `{Number}`. These aren't just arbitrary strings enclosed in curly braces - there's a specific syntax for specifying types and JSDuck will check that you follow it. Here's a short overview of supported syntax:
 
