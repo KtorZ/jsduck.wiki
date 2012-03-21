@@ -101,4 +101,4 @@ To mark that property should not be modified, just add the `@readonly` tag:
 
 ## Using @type
 
-For backwards compatibility the `@type` tag can also be used to denote a property and document its type. Don't use it for new code.
+For backwards compatibility the `@type` tag can also be used to denote a property and document its type. For new code always use the `@property` tag instead.
