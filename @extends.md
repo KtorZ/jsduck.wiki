@@ -1,6 +1,6 @@
 Synopsis:
 
-    @extends <name>
+    @extends ParentClassName
 
 Documents the class that this class extends.
 
