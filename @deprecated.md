@@ -7,7 +7,7 @@ Synopsis:
 
 Documents a class or member that is supported for backwards compatibility and may be removed in future versions.
 
-The @deprecated tag may be optionally followed by a version number denoting since when the item is deprecated.
+The `@deprecated` tag may be optionally followed by a version number denoting since when the item is deprecated.
 
 Example:
 
