@@ -52,7 +52,7 @@ See [@param][] for more details. Configs of Function type are an odd case, but i
 
 [@param]: https://github.com/senchalabs/jsduck/wiki/@param
 
-## Required properties
+## Required config options
 
 All config options (as the name tells) are optional by default. To document them as required add `(required)` after the name:
 
