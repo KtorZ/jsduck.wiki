@@ -1,4 +1,4 @@
-JSDuck checks that your type definitions (specified like `{Number}`) follow a rigid specification.
+Type definitions (specified like `{Number/String}`) must follow a rigid specification.
 
 JSDuck supports a basic syntax which is used throughout ExtJS documentation and the syntax supported by Google Closure Compiler.
 
