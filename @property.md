@@ -90,14 +90,9 @@ See [@param][] for more details. Properties of Function type are an odd case, bu
 
 ## Read-only properties
 
-To mark that property should not be modified, just add the `@readonly` tag:
+To mark that property should not be modified, use the [@readonly][] tag.
 
-```javascript
-/**
- * @property {Number} length  Number of items in list.
- * @readonly
- */
-```
+[@readonly]: https://github.com/senchalabs/jsduck/wiki/@readonly
 
 ## Using @type
 
