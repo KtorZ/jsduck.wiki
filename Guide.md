@@ -202,54 +202,9 @@ See [@property][] for details.
 
 ## Type definitions
 
-Throughout this guide you've seen type definitions like `{Number}`. These aren't just arbitrary strings enclosed in curly braces - there's a specific syntax for specifying types and JSDuck will check that you follow it. Here's a short overview of supported syntax:
+Throughout this guide you've seen type definitions like `{Number}`. These aren't just arbitrary strings enclosed in curly braces - there's a specific syntax for specifying types and JSDuck will check that you follow it. See [Type Definitions guide][typedef] for details.
 
-- `{Ext.Element}` - a single Ext.Element.
-- `{String[]}` - array of strings.
-- `{String[][]}` - 2D array of strings.
-- `{Number/String/Boolean}` - either number, string, or boolean.
-- `{Boolean...}` - variable number of boolean arguments.
-
-In addition to this, JSDuck has full support for [Google Closure Compiler Type Expressions][gcc]. So you can even use complex type expressions like this:
-
-- `{function((number|string), RegExp=): boolean}`
-
-[gcc]: https://developers.google.com/closure/compiler/docs/js-for-compiler#types
-
-JSDuck will also check that you don't reference any unknown types.  For example if you specify `{Foo}` and you don't have class Foo included to you documentation, JSDuck will produce a warning. Warnings aren't thrown for JavaScript primitive types:
-
-- `boolean`
-- `number`
-- `string`
-- `undefined`
-- `void`
-
-for built-in JavaScript types:
-
-- `Object`
-- `String`
-- `Number`
-- `Boolean`
-- `RegExp`
-- `Function`
-- `Array`
-- `Arguments`
-- `Date`
-- `Error`
-
-and for few DOM types:
-
-- `HTMLElement`
-- `XMLElement`
-- `NodeList`
-- `TextNode`
-- `CSSStyleSheet`
-- `CSSStyleRule`
-- `Event`
-
-To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
-
-To document a variable that can be of any type whatsoever, use the `Mixed` type. But try to keep its use to the minimum, always prefer the `{Foo/Bar/Baz}` syntax to list possible types.
+[typedef]: https://github.com/senchalabs/jsduck/wiki/Type-Definitions
 
 ## <a name="cross-references"></a>Cross-references
 
