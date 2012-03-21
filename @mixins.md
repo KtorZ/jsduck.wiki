@@ -1,6 +1,6 @@
 Synopsis:
 
-    @mixins <name>
+    @mixins ClassName
 
 Defines classes that are mixed into the documented class.
 
