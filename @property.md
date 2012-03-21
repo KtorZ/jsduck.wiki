@@ -87,3 +87,14 @@ user: {},
 See [@param][] for more details. Properties of Function type are an odd case, but if you really want to, you can have them and even document the parameters.
 
 [@param]: https://github.com/senchalabs/jsduck/wiki/@param
+
+## Read-only properties
+
+To mark that property should not be modified, just add the `@readonly` tag:
+
+```javascript
+/**
+ * @property {Number} length  Number of items in list.
+ * @readonly
+ */
+```
