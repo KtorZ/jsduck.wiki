@@ -191,7 +191,9 @@ Ext.define("Ext.Element", {
 
 Here the `title` config and `hide` method will be assigned to `Ext.Panel` class while the `click` event will go to `Ext.Element`. The `height` property however does not follow any class, so JSDuck assumes it's global and places it into special `global` class. Normally you don't want to have global properties, so JSDuck prints a warning when such a thing happens.
 
-As can be seen from the code, this property should belong to `Ext.Panel` class. To correct this mistake you can use `@member` to explicitly document where the member belongs:
+As can be seen from the code, this property should belong to `Ext.Panel` class. To correct this mistake you can use [@member][] to explicitly document where the member belongs:
+
+[@member]: https://github.com/senchalabs/jsduck/wiki/@member
 
 ```javascript
 /**
