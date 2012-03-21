@@ -1,6 +1,6 @@
 Synopsis:
 
-    @alias <prefix>.<name>
+    @alias prefix.name
 
 Defines aliases for the class name.
 
