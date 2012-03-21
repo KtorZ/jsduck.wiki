@@ -70,3 +70,20 @@ With anything else the type will default to `Object` and default value to `undef
  */
 baseName: "foo",
 ```
+
+## Object properties and function properties
+
+Here's a quick example:
+
+```javascript
+/**
+ * @property user A user record
+ * @property user.name The name of the user.
+ * @property user.email The email of the user.
+ */
+user: {},
+```
+
+See [@param][] for more details. Properties of Function type are an odd case, but if you really want to, you can have them and even document the parameters.
+
+[@param]: https://github.com/senchalabs/jsduck/wiki/@param
