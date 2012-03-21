@@ -1,6 +1,9 @@
 Synopsis:
 
-    @method [<name>]
+    @method
+    Documentation for the method.
+
+    @method name
     Documentation for the method.
 
 Documents the name of the method; or leaves the name for auto-detection and forces the documented entity to be treated as a method.
