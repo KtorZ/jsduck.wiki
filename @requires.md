@@ -1,6 +1,6 @@
 Synopsis:
 
-    @uses <name>
+    @uses ClassName
 
 Defines classes that the documented class requires.
 
