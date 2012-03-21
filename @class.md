@@ -95,7 +95,7 @@ This use is deprecated. See [@constructor][] for details.
 
 ## @cfg tags inside class
 
-For backwards compatibility with old ext-doc the class documentation may contain `@cfg` tags:
+For backwards compatibility with old ext-doc the class documentation may contain [@cfg][] tags:
 
 ```javascript
 /**
@@ -127,7 +127,7 @@ Instead of doing this, JSDuck recommends you document each configuration option 
      */
 ```
 
-The code is a bit longer, but it's now consistent with how other members are documented, plus it allows using additional tags like `@private` on each config option separately.
+The code is a bit longer, but it's now consistent with how other members are documented, plus it allows using additional tags like [@private][] on each config option separately.
 
 ## Other tags inside class
 
@@ -156,7 +156,12 @@ Also the following tags work in class context:
 
 ## Class members
 
-Class members (configs, properties, methods, events) are automatically assigned to the class after which they appear in the source code. It's best to explain with an example:
+Class members ([configs][@cfg], [properties][@property], [methods][@method], [events][@event]) are automatically assigned to the class after which they appear in the source code. It's best to explain with an example:
+
+[@cfg]: https://github.com/senchalabs/jsduck/wiki/@cfg
+[@property]: https://github.com/senchalabs/jsduck/wiki/@property
+[@method]: https://github.com/senchalabs/jsduck/wiki/@method
+[@event]: https://github.com/senchalabs/jsduck/wiki/@event
 
 ```javascript
 /**
