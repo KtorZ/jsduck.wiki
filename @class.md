@@ -32,7 +32,9 @@ Ext.define("Ext.Component", {
 });
 ```
 
-**Note:** When no `extend:` or `@extends` used with `Ext.define`, the parent class will default to `Ext.Base`. When not using `Ext.define` the parent class will default to `Object`.
+**Note:** When no `extend:` or [@extends][] used with `Ext.define`, the parent class will default to `Ext.Base`. When not using `Ext.define` the parent class will default to `Object`.
+
+[@extends]: https://github.com/senchalabs/jsduck/wiki/@extends
 
 Auto-detection of Ext3 style class definition with `Ext.extend` is also supported:
 
