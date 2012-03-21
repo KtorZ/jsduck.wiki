@@ -62,7 +62,7 @@ cls: ["x-component", "x-item"],
 
 Here the `cls` property will be detected with type `String[]` and default value `["x-component", "x-item"]`.
 
-With anything else the type will default to `Object` and default value to `undefined` (which will not be shown in the documentation). That's why if you want to completely avoid auto-detection of default value, specify `undefined` as the default:
+With anything else the type will default to `Object` and default value to `undefined` (which will not be shown in the documentation). That's why if you want to completely avoid auto-detection of default value, specify it explicitly as `undefined`:
 
 ```javascript
 /**
