@@ -1,0 +1,23 @@
+Synopsis:
+
+    @removed
+    Some description...
+
+    @removed 2.0 Some description...
+
+Documents a class or member that existed in some previous version but has been removed since.
+
+The `@removed` tag may be optionally followed by a version number denoting since when the item is unavailable.
+
+Example:
+
+```javascript
+/**
+ * @member Ext
+ * @method reg
+ * Registers new xtype.
+ * @removed 4.0 Use the new `alias:` config of class system instead.
+ */
+```
+
+For not completely removed items see: [@deprecated](https://github.com/senchalabs/jsduck/wiki/@deprecated)
