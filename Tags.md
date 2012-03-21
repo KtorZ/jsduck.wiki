@@ -1,43 +1,43 @@
 Here's a list of all supported at-tags:
 
-- [@abstract][common]
-- [@accessor][configs]
+- [@abstract](https://github.com/senchalabs/jsduck/wiki/@abstract)
+- [@accessor](https://github.com/senchalabs/jsduck/wiki/@accessor)
 - [@alias](https://github.com/senchalabs/jsduck/wiki/@alias)
 - [@alternateClassName](https://github.com/senchalabs/jsduck/wiki/@alternateClassName)
 - [@aside](https://github.com/senchalabs/jsduck/wiki/@aside)
-- [@author][classes]
-- [@cfg][configs]
+- [@author](https://github.com/senchalabs/jsduck/wiki/@author)
+- [@cfg](https://github.com/senchalabs/jsduck/wiki/@cfg)
 - [@class](https://github.com/senchalabs/jsduck/wiki/@class)
 - [@constructor](https://github.com/senchalabs/jsduck/wiki/@constructor)
-- [@deprecated][common]
-- [@docauthor][classes]
-- [@event][events]
-- [@evented][configs]
+- [@deprecated](https://github.com/senchalabs/jsduck/wiki/@deprecated)
+- [@docauthor](https://github.com/senchalabs/jsduck/wiki/@docauthor)
+- [@event](https://github.com/senchalabs/jsduck/wiki/@event)
+- [@evented](https://github.com/senchalabs/jsduck/wiki/@evented)
 - [@example][inline-examples]
 - [@extends](https://github.com/senchalabs/jsduck/wiki/@extends)
 - [@ftype](https://github.com/senchalabs/jsduck/wiki/@ftype)
-- [@hide][common]
-- [@ignore][common]
-- [@inheritable][common]
-- [@inheritdoc][sharing]
-- [@markdown][common]
-- [@member][common]
-- [@method][methods]
+- [@hide](https://github.com/senchalabs/jsduck/wiki/@hide)
+- [@ignore](https://github.com/senchalabs/jsduck/wiki/@ignore)
+- [@inheritable](https://github.com/senchalabs/jsduck/wiki/@inheritable)
+- [@inheritdoc](https://github.com/senchalabs/jsduck/wiki/@inheritdoc)
+- [@markdown](https://github.com/senchalabs/jsduck/wiki/@markdown)
+- [@member](https://github.com/senchalabs/jsduck/wiki/@member)
+- [@method](https://github.com/senchalabs/jsduck/wiki/@method)
 - [@mixins](https://github.com/senchalabs/jsduck/wiki/@mixins)
-- [@param][methods]
-- [@preventable][events]
-- [@private][common]
-- [@property][properties]
-- [@protected][common]
+- [@param](https://github.com/senchalabs/jsduck/wiki/@param)
+- [@preventable](https://github.com/senchalabs/jsduck/wiki/@preventable)
+- [@private](https://github.com/senchalabs/jsduck/wiki/@private)
+- [@property](https://github.com/senchalabs/jsduck/wiki/@property)
+- [@protected](https://github.com/senchalabs/jsduck/wiki/@protected)
 - [@ptype](https://github.com/senchalabs/jsduck/wiki/@ptype)
-- [@readonly][properties]
-- [@removed][common]
+- [@readonly](https://github.com/senchalabs/jsduck/wiki/@readonly)
+- [@removed](https://github.com/senchalabs/jsduck/wiki/@removed)
 - [@requires](https://github.com/senchalabs/jsduck/wiki/@requires)
-- [@return][methods]
+- [@return](https://github.com/senchalabs/jsduck/wiki/@return)
 - [@singleton](https://github.com/senchalabs/jsduck/wiki/@singleton)
-- [@static][common]
-- [@template][methods]
-- [@type][properties]
+- [@static](https://github.com/senchalabs/jsduck/wiki/@static)
+- [@template](https://github.com/senchalabs/jsduck/wiki/@template)
+- [@type](https://github.com/senchalabs/jsduck/wiki/@type)
 - [@uses](https://github.com/senchalabs/jsduck/wiki/@uses)
 - [@xtype](https://github.com/senchalabs/jsduck/wiki/@xtype)
 
@@ -49,16 +49,8 @@ And a list of inline tags:
 
 Not enough? Learn about creating [custom tags][custom-tags].
 
-[classes]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-classes
-[configs]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-configs
-[properties]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-properties
-[methods]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-methods
-[events]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-events
-[common]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-common-tags-for-all-memebers
-[sharing]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-sharing-documentation
 [cross-references]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
 [images]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-images
 [videos]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-videos
-
 [inline-examples]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-inline-examples
 [custom-tags]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-custom-tags
