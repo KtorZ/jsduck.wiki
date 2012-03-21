@@ -1,6 +1,9 @@
 Synopsis:
 
-    @event [<name>]
+    @event
+    Documentation for the event.
+
+    @event name
     Documentation for the event.
 
 Documents an event (the name of the event can be left for auto-detection).
