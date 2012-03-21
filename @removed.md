@@ -20,4 +20,4 @@ Example:
  */
 ```
 
-For not completely removed items see: [@deprecated](https://github.com/senchalabs/jsduck/wiki/@deprecated)
+For still functioning classes/members see: [@deprecated](https://github.com/senchalabs/jsduck/wiki/@deprecated)
