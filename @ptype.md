@@ -1,6 +1,6 @@
 Synopsis:
 
-    @ptype <name>
+    @ptype name
 
 Documents plugin type of the class.
 
