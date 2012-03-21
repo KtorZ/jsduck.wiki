@@ -9,6 +9,9 @@ Synopsis:
     @property {Type} name
     Documentation for the property.
 
+    @property {Type} [name="default value"]
+    Documentation for the property.
+
     @property {Type} name.subproperty
     Documentation for the subproperty.
 
