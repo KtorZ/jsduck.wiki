@@ -15,7 +15,7 @@ Synopsis:
     @property {Type} name.subproperty
     Documentation for the subproperty.
 
-Documents the property.
+Documents the property: its name, type and default value.
 
 Example:
 
