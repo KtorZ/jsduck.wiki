@@ -85,3 +85,20 @@ Array.forEach = (function() {
     }
 })();
 ```
+
+## Template methods
+
+Sometimes a method is provided as a hook for extending the functionality of the class. Such methods should be marked with [@template][] (this tag usually goes along with [@protected][]):
+
+```javascript
+/**
+ * called when this Component's DOM structure is created.
+ * @template
+ * @protected
+ */
+onRender: function() {
+}
+```
+
+[@template]: https://github.com/senchalabs/jsduck/wiki/@template
+[@protected]: https://github.com/senchalabs/jsduck/wiki/@protected
