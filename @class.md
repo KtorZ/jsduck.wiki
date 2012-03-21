@@ -241,7 +241,7 @@ Ext.define("Ext.Template", {
 });
 ```
 
-### Member visibility
+### Member visibility and other common tags
 
 There are three main visibility levels: public, protected and private. Additionally members can be abstract, deprecated, removed, hidden and ignored. By default every documented member is public.
 
