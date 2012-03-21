@@ -1,6 +1,6 @@
 Synopsis:
 
-    @alternateClassName <name>
+    @alternateClassName OtherClassName
 
 Defines an alternate name for class. To be used inside class documentation.
 
