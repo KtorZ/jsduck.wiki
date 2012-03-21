@@ -1,6 +1,6 @@
 Synopsis:
 
-    @xtype <name>
+    @xtype name
 
 Documents xtype of the class.
 
