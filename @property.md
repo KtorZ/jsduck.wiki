@@ -101,4 +101,6 @@ To mark that property should not be modified, just add the `@readonly` tag:
 
 ## Using @type
 
-For backwards compatibility the `@type` tag can also be used to denote a property and document its type. For new code always use the `@property` tag instead.
+For backwards compatibility the [@type][] tag can also be used to denote a property and document its type. For new code always use the `@property` tag instead.
+
+[@type]: https://github.com/senchalabs/jsduck/wiki/@type
