@@ -73,7 +73,7 @@ baseName: "foo",
 
 ## Object properties and function properties
 
-The syntax is the same as used for `@param` tag:
+The syntax is the same as used for [@param][] tag:
 
 ```javascript
 /**
@@ -84,7 +84,7 @@ The syntax is the same as used for `@param` tag:
 user: {},
 ```
 
-See [@param][] for more details. Properties of Function type are an odd case, but if you really want to, you can have them and even document the parameters.
+Properties of Function type are an odd case, but if you really want to, you can have them and even document the parameters.
 
 [@param]: https://github.com/senchalabs/jsduck/wiki/@param
 
