@@ -73,7 +73,7 @@ baseName: "foo",
 
 ## Object properties and function properties
 
-Here's a quick example:
+The syntax is the same as used for `@param` tag:
 
 ```javascript
 /**
