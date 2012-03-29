@@ -1,3 +1,11 @@
+* 3.8.2 - Bug fixes (March 29th, 2012)
+  - Various IE fixes.
+  - Fix history navigation in Firefox.
+  - Fixes to comments system.
+  - Only load TypeKit fonts when on sencha.com site.
+  - CSS refactorings.
+  - Initial in adopting Ext JS 4.1.
+
 * 3.8.1 - Fixed version info (March 15th, 2012)
 
 * 3.8.0 - Ruby 1.9 finally supported (March 15th, 2012)
