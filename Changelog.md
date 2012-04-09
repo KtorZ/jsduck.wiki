@@ -1,3 +1,8 @@
+* 3.8.4 - Bug fixes (April 9th, 2012)
+  - Fix regression in CodeMirror editor styles.
+  - Fix avatar images in comments.
+  - Better handling of fatal parse errors.
+
 * 3.8.3 - Bug fixes (April 5th, 2012)
   - Fix login from comments block.
   - Friendlier error messsages.
