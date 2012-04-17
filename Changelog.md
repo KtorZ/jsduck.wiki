@@ -1,3 +1,8 @@
+* 3.9.0 - Switch front-end to Ext JS 4.1 (April 17th, 2012)
+  - Bunch of fixes to make it run on Ext JS 4.1.
+  - Fix regression with guide page styles.
+  - Fix regression with CodeMirror editor styles.
+
 * 3.8.4 - Bug fixes (April 9th, 2012)
   - Fix regression in CodeMirror editor styles.
   - Fix avatar images in comments.
