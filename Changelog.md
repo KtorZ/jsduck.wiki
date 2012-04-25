@@ -1,3 +1,6 @@
+* 3.9.1 - Switch to final Ext JS 4.1 (April 25th, 2012)
+  - Built using latest sencha SDK tools 2 beta3.
+
 * 3.9.0 - Switch front-end to Ext JS 4.1 (April 17th, 2012)
   - Bunch of fixes to make it run on Ext JS 4.1.
   - Fix regression with guide page styles.
