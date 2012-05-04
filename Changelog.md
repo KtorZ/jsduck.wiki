@@ -1,3 +1,12 @@
+* 3.10.0 - Inline examples test page (May 4th, 2012)
+  - Added `--tests` option which creates testing page for all inline examples.
+  - Added `--export=examples` option which exports inline examples as JSON.
+  - Added `--no-source` option which disables output of source files and hides related links.
+  - Switch from Typekit to Google Web Fonts - heading font is no more restricted to just sencha.com.
+  - Allow Docs app to run inside iframe.
+  - Fix navigation to hidden members.
+  - Various style fixes.
+
 * 3.9.1 - Switch to final Ext JS 4.1 (April 25th, 2012)
   - Built using latest sencha SDK tools 2 beta3.
 
