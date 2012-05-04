@@ -198,12 +198,14 @@ from there. That's how the default eg-iframe.html file looks like:
         <link rel="stylesheet" type="text/css" href="extjs-build/resources/css/ext-all.css">
      
         <script type="text/javascript">
-            function loadInlineExample(code, options) {
+            function loadInlineExample(code, options, callback) {
                 try {
                     document.body.innerHTML = '';
                     eval(code);
+                    callback && callback(true);
                 } catch (e) {
                     document.body.innerHTML = e;
+                    callback && callback(false, e);
                 }
             }
         </script>
@@ -219,8 +221,8 @@ Instead of the default `extjs-build/` dir, you can place the source files to any
 directory and modify the `<script>` and `<link>` tags in eg-iframe.html to point to these.
 
 When the live example is activated the `loadInlineExample` function is called with
-the source code of the example and an options object which will contain options
-written after the @example tag:
+the source code of the example, callback function, and an options object which will
+contain options written after the @example tag:
 
     @example preview small frame
 
@@ -231,6 +233,10 @@ In the case of above example you will receive the following options object:
 Of these the `preview` option is special - it will start up the example in live
 preview mode (otherwise it starts in code editor mode). For any other options it's
 up to your code inside the iframe of what to do with them.
+
+The callback function is to notify the Docs app whether running of example succeeded
+or failed.  This is only required when you want to run examples in batch mode
+(enabled with `--tests` option), but for completeness it's better to include it always.
 
 ## <a name="custom-tags"></a>Custom tags
 
