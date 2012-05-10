@@ -75,6 +75,15 @@ Happy hacking.
 [compass]: http://compass-style.org/
 [sdk-tools]: http://www.sencha.com/products/sdk-tools/
 
+## Working on Windows
+
+First get yourself some Ruby. For example visit rubyinstaller.org and grab the latest installer from the [download page][]. Run it and make sure Ruby executable gets added to your `PATH`. You also need to install the development kit to be able to build native extensions - download it from the same site, then follow the [installation instructions] (be careful when using the self-extracting exe - if you don't give it a new directory name, it will unpack all files to the current directory, which you probably don't want).
+
+Now you can finally install jsduck...
+
+[download page]: http://rubyinstaller.org/downloads/
+[installation instructions]: https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
+
 ## Building the gem file
 
 Update JSDuck version number and release date in `jsduck.gemspec` and version number in `jsduck/lib/options.rb`. Then simply run the gem task:
