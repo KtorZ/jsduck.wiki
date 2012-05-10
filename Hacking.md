@@ -18,20 +18,20 @@ If everything is green continue with some configuration.  Copy an
 ExtJS 4 download inside template/extjs directory (you might just
 create a symlink if you wish so):
 
-    $ cp -r path/to/ext-4.0.7 template/extjs
+    $ cp -r path/to/extjs-4.1.0 template/extjs
 
 Now create a file `sdk-vars.rb` inside the jsduck directory.  Use the
 following template:
 
 ```ruby
 # path to Ext JS 4 build
-EXT_DIR='/path/to/ext-4.0.7'
+EXT_BUILD='/path/to/extjs-4.1.0'
+# path to Touch 2 build
+TOUCH2_BUILD='/path/to/touch-2.0.1'
 # where to output the docs
 OUT_DIR='/path/to/ouput/dir'
 # path to SDK (for developers at Sencha)
 SDK_DIR='/path/to/SDK'
-# path to Animator (for developers at Sencha)
-ANIMATOR_DIR='/path/to/Animator'
 ```
 
 These config options define the input and output directories for the
