@@ -1,3 +1,11 @@
+* 3.10.1 - CodeMirror upgrade and better IE support.
+  - Upgraded CodeMirror editor to 2.24 and enable line-wrapping when editing Markdown.
+  - Fix regressions with guides in previous version.
+  - Fix bug with it being possible to drag class overview page out of view.
+  - Fix inline examples in IE7/8.
+  - Fix toggling by package/inheritance in IE7/8.
+  - Style fixes for IE7/8.
+
 * 3.10.0 - Inline examples test page (May 4th, 2012)
   - Added `--tests` option which creates testing page for all inline examples. If you have you own `eg-iframe.html` file, then see the updated [Inline examples][eg] section in Advanced usage guide.
   - Added `--export=examples` option which exports inline examples as JSON.
