@@ -1,6 +1,7 @@
 * 3.10.2 - Fixes for inline examples (May 14th, 2012)
   - Fix default ExtJS path for inline examples.
   - Fix header icon for singleton components.
+  - Fix overly large size of Windows executable.
 
 * 3.10.1 - CodeMirror upgrade and better IE support (May 18th, 2012)
   - Upgraded CodeMirror editor to 2.24 and enable line-wrapping when editing Markdown.
