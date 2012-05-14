@@ -1,3 +1,5 @@
+* 3.10.3 - Fix JS error on welcome page (May 14th, 2012)
+
 * 3.10.2 - Fixes for inline examples (May 14th, 2012)
   - Fix default ExtJS path for inline examples.
   - Fix header icon for singleton components.
