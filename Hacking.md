@@ -1,13 +1,16 @@
-For hacking fork it from github:
+For hacking fork it from github (if your really plan do develop, you should create your own fork in github and clone from that):
 
     $ git clone git://github.com/senchalabs/jsduck.git
 
 JsDuck depends on [json][], [RDiscount][], and [parallel][]; plus
-[RSpec][] for tests, [compass][] for compiling the stylesheets, and
-[Sencha SDK tools][sdk-tools] for combining JavaScript files.  Make
-sure you have these installed:
+[Rake][] for building, [RSpec][] for tests, [compass][] for compiling the stylesheets, and
+[Sencha SDK tools][sdk-tools] for combining JavaScript files. Everything besides
+the last one are easily obtained by using bundler (`gem install bundler` to get it) -
+go to jsduck directory and run `bundle install` to install both runtime and development
+dependencies of JSDuck:
 
-    $ gem list
+    $ cd jsduck
+    $ bundle install
 
 First smoke test. Run the testsuite:
 
@@ -35,8 +38,7 @@ SDK_DIR='/path/to/SDK'
 ```
 
 These config options define the input and output directories for the
-ext4 rake task.  Leave out the SDK_DIR option if you are not a Sencha
-developer.  Now run the task:
+ext4 rake task.  Now run the task:
 
     $ rake ext4
 
@@ -52,16 +54,6 @@ allowing you to modify the files there and see the results by just
 refreshing the browser window (and not having to run the rake task
 again and again).
 
-To generate a stand-alone version of documentation (which you could
-upload to some server), add export parameter to the rake task:
-
-    $ rake ext4[export]
-
-This will combine and compress the javascript files using Sencha SDK
-Tools and does not create symlinks to the development directory.
-
-For developing the Ruby side, try to please the unit tests.
-
 If you are a Sencha developer, use the `sdk` and `touch` tasks instead
 to generate either extjs or touch docs from the corresponding branches
 in SDK repository.
@@ -72,6 +64,7 @@ Happy hacking.
 [RDiscount]: https://github.com/rtomayko/rdiscount
 [parallel]: https://github.com/grosser/parallel
 [RSpec]: http://rspec.info/
+[Rake]: http://rake.rubyforge.org/
 [compass]: http://compass-style.org/
 [sdk-tools]: http://www.sencha.com/products/sdk-tools/
 
@@ -79,14 +72,7 @@ Happy hacking.
 
 First get yourself some Ruby. For example visit rubyinstaller.org and grab the latest installer from the [download page][]. Run it and make sure Ruby executable gets added to your `PATH`. You also need to install the development kit to be able to build native extensions - download it from the same site, then follow the [installation instructions][] (be careful when using the self-extracting exe - if you don't give it a new directory name, it will unpack all files to the current directory, which you probably don't want).
 
-If you don't yet have git, get [Git for Windows][wingit] first. Now clone the jsduck repository (if your really plan do develop, you should create your own fork in github and clone from that):
-
-    > git clone git://github.com/senchalabs/jsduck.git
-
-Now you need to install all the dependencies for JSDuck. The easiest way is to use bundler (`gem install bundler` to get it). Go to jsduck directory and run `bundle install` to install both runtime and development dependencies of JSDuck:
-
-    > cd jsduck
-    > bundle install
+If you don't yet have git, get [Git for Windows][wingit] first. Then continue with the main hacking guide at the top of the page.
 
 [download page]: http://rubyinstaller.org/downloads/
 [installation instructions]: https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
@@ -107,16 +93,10 @@ You need a working Ruby installation on your Windows machine and the [ocra][] ge
 Install latest JSDuck:
 
     gem install jsduck
-    # or from a local .gem file
-    gem install jsduck-3.0.gem
-
-Try it out with builtin classes:
-
-    jsduck -o docs --verbose --builtin-classes
 
 Locate the jsduck executable in gems directory and build it with ocra. Something like this:
 
-    ocra --gem-full C:\Ruby193\lib\ruby\gems\1.9.1\gems\jsduck-3.8.1\bin\jsduck
+    ocra --gem-full C:\Ruby193\lib\ruby\gems\1.9.1\gems\jsduck-3.10.3\bin\jsduck
 
 Test the executable.
 
