@@ -77,7 +77,7 @@ Happy hacking.
 
 ## Working on Windows
 
-First get yourself some Ruby. For example visit rubyinstaller.org and grab the latest installer from the [download page][]. Run it and make sure Ruby executable gets added to your `PATH`. You also need to install the development kit to be able to build native extensions - download it from the same site, then follow the [installation instructions] (be careful when using the self-extracting exe - if you don't give it a new directory name, it will unpack all files to the current directory, which you probably don't want).
+First get yourself some Ruby. For example visit rubyinstaller.org and grab the latest installer from the [download page][]. Run it and make sure Ruby executable gets added to your `PATH`. You also need to install the development kit to be able to build native extensions - download it from the same site, then follow the [installation instructions][] (be careful when using the self-extracting exe - if you don't give it a new directory name, it will unpack all files to the current directory, which you probably don't want).
 
 If you don't yet have git, get [Git for Windows][wingit] first. Now clone the jsduck repository (if your really plan do develop, you should create your own fork in github and clone from that):
 
