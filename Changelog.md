@@ -1,3 +1,7 @@
+* 3.10.4 - Comments server improvements (May 16th, 2012)
+  - Fix crash of recent comments page when no comments.
+  - Implement sorting of recent comments by score.
+
 * 3.10.3 - Fix JS error on welcome page (May 14th, 2012)
 
 * 3.10.2 - Fixes for inline examples (May 14th, 2012)
@@ -5,7 +9,7 @@
   - Fix header icon for singleton components.
   - Fix overly large size of Windows executable.
 
-* 3.10.1 - CodeMirror upgrade and better IE support (May 18th, 2012)
+* 3.10.1 - CodeMirror upgrade and better IE support (May 11th, 2012)
   - Upgraded CodeMirror editor to 2.24 and enable line-wrapping when editing Markdown.
   - Fix regressions with guides in previous version.
   - Fix bug with it being possible to drag class overview page out of view.
