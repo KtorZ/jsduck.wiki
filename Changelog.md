@@ -1,3 +1,11 @@
+* 3.10.5 - Comments improvements (May 23rd, 2012)
+  - Remember recent comments page settings.
+  - Hiding comments by current user.
+  - Remove comment action types.
+  - Improve comments date formatting.
+  - Fix regression in API search results sorting.
+  - Fix rendering of Google Closure compiler type annotations.
+
 * 3.10.4 - Comments server improvements (May 16th, 2012)
   - Fix crash of recent comments page when no comments.
   - Implement sorting of recent comments by score.
