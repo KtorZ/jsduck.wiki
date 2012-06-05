@@ -92,7 +92,7 @@ See [@class][] documentation for details.
 ## Members
 
 All doc-comments following a class doc-comment will be assumed to be members of that class.
-There are four types of members: [configs][@cfg], [properties][@property], [methods][@method], [events][@event].
+There are six types of members: [configs][@cfg], [properties][@property], [methods][@method], [events][@event], [SCSS variables][@var], [SCSS mixins][@scss-mixin].
 
 Only methods are auto-detected.  Everything not looking like a method will be assumed to be a property.
 So be sure to always use [@event][] and [@cfg][] for documenting events and configs.
@@ -101,6 +101,8 @@ So be sure to always use [@event][] and [@cfg][] for documenting events and conf
 [@property]: https://github.com/senchalabs/jsduck/wiki/@property
 [@method]: https://github.com/senchalabs/jsduck/wiki/@method
 [@event]: https://github.com/senchalabs/jsduck/wiki/@event
+[@var]: https://github.com/senchalabs/jsduck/wiki/@var
+[@scss-mixin]: https://github.com/senchalabs/jsduck/wiki/@scss-mixin
 
 ### Methods
 
@@ -199,6 +201,28 @@ readOnly: false,
 ```
 
 See [@property][] for details.
+
+### SCSS variables and mixins
+
+JSDuck comes with some initial support for documenting SCSS variables and mixins. 
+
+```scss
+/**
+ * @var {color}
+ * A base text color.
+ */
+$base-color: red !default;
+
+/**
+ * Creates a pretty button.
+ * @param {color} $color Which color to use
+ * @param {percentage} [$scale=100%] Relative size
+ */
+@mixin my-button($color, $scale: 100%) {
+}
+```
+
+The SCSS support should still be considered somewhat experimental and subject to change, though Sencha Touch documentation has been using it for quite a while now.
 
 ## Type definitions
 
