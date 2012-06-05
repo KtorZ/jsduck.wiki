@@ -63,3 +63,4 @@ $foo: rgb(255, 0, 0);        // color
 $foo: hsla(80%, 0, 0, 0.5);  // color
 ```
 
+**NB!** SCSS support in JSDuck is still experimental and subject to change.
