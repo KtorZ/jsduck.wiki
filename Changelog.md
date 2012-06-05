@@ -1,3 +1,10 @@
+* 3.11.0 - Much improved SCSS variables/mixins support (June 5th, 2012)
+  - An actual proper SCSS lexer.
+  - Improved auto-detection of SCSS variables.
+  - Support for `@throws` tag.
+  - Allow `--ext-namespaces` to contain dots in names.
+  - Notify when posting comment to inherited member.
+
 * 3.10.5 - Comments improvements (May 23rd, 2012)
   - Remember recent comments page settings.
   - Hiding comments by current user.
