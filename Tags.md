@@ -35,10 +35,13 @@ Here's a list of all supported at-tags:
 - [@requires](https://github.com/senchalabs/jsduck/wiki/@requires)
 - [@return](https://github.com/senchalabs/jsduck/wiki/@return)
 - [@singleton](https://github.com/senchalabs/jsduck/wiki/@singleton)
+- [@scss-mixin](https://github.com/senchalabs/jsduck/wiki/@scss-mixin)
 - [@static](https://github.com/senchalabs/jsduck/wiki/@static)
 - [@template](https://github.com/senchalabs/jsduck/wiki/@template)
+- [@throws](https://github.com/senchalabs/jsduck/wiki/@throws)
 - [@type](https://github.com/senchalabs/jsduck/wiki/@type)
 - [@uses](https://github.com/senchalabs/jsduck/wiki/@uses)
+- [@var](https://github.com/senchalabs/jsduck/wiki/@var)
 - [@xtype](https://github.com/senchalabs/jsduck/wiki/@xtype)
 
 And a list of inline tags:
