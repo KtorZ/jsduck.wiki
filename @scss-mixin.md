@@ -17,4 +17,6 @@ Example:
 
 Parameters are documented just like in methods with [@param][] tag. Currently there is no auto-detection of parameters - all of them have to be specified manually - sorry for that.
 
+**NB!** SCSS support in JSDuck is still experimental and subject to change.
+
 [@param]: https://github.com/senchalabs/jsduck/wiki/@param
