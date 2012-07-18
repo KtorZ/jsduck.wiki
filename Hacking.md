@@ -30,7 +30,7 @@ following template:
 # path to Ext JS 4 build
 EXT_BUILD='/path/to/extjs-4.1.0'
 # path to Touch 2 build
-TOUCH2_BUILD='/path/to/touch-2.0.1'
+TOUCH_BUILD='/path/to/touch-2.0.1'
 # where to output the docs
 OUT_DIR='/path/to/ouput/dir'
 # path to SDK (for developers at Sencha)
