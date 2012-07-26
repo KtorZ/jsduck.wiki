@@ -38,6 +38,49 @@ In short, here's and example directory structure for guides:
                 icon.png
                 example.zip
 
+## Formatting
+
+Here's an example of how the guide should be formatted and structured:
+
+    # My Example guide
+
+    A guide about blah blah blah...
+
+    ## First subsection
+
+    More text...
+
+    ### A sub-subsection
+
+    - some
+    - bulleted
+    - list
+
+    ## Second subsection
+
+    Even more text...
+
+        @example
+        function foo() {
+            // live code example
+        }
+
+A guide must begin with a `<h1>` heading. That heading will be specially formatted when guide is shown. Normally that's the same as the `"title"` of the guide given in guides config JSON file.
+
+All following headings must be `<h2>` or below. The `<h2>` headings will be used to generate a table of contents of the guide (it will only get created if there are at least two `<h2>` headings.
+
+## Style guide
+
+The following is just recommendation, not a strict requirement.
+
+Use the `###...` style markup for headings instead of the underlined headings, as you need to use that style anyway if you want `<h3>` headings and beyond, plus it's harder for somebody who doesn't know Markdown syntax by hart, to tell the difference between `<h1>` and `<h2>` heading in the underlined markup. And just add the `#` chars at the beginning of line, don't repeat them at the end - keep it DRY.
+
+Leave a blank line between the heading and text that follows - it will keep the markup more readable when one doesn't have editor with Markdown syntax highlighting.
+
+Don't number your headings. The `<h2>` headings will get numbered in the generated table of contents anyway, so if you add your own numbers, the result will look silly and sloppy.
+
+Don't write excessively long lines, relying on the line-wrapping of your editor. Instead wrap the lines manually like you do when writing comments in normal source code. This way it'll work much better with source control, making the diff much more useful and pleasant to read.
+
 ## Icon
 
 If guide directory contains an `icon.png` file, it will be used as an icon for the guide in guides index page (otherwise a default icon will be used).
@@ -75,4 +118,3 @@ You can include any other files inside the guide directory, and all of these wil
 But to link those resources, you need to use Markdown links with URL-s in form of `guides/<guide-name>/<your-file>`. For example:
 
     [Download MVC example](guides/class_system/example.zip)
-
