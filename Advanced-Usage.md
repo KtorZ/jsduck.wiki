@@ -47,46 +47,7 @@ You can list the classes one-by-one or use the wildcard `*` to let JSDuck includ
 
 ## <a name="guides"></a>Guides
 
-To include guides use the `--guides` option to specify a path to a JSON file with the following structure:
-
-```javascript
-    [
-        {
-            "title": "Ext JS 4 Guides",
-            "items": [
-                {
-                    "name": "getting_started",
-                    "title": "Getting Started with Ext JS 4",
-                    "description": "This introduction to Ext JS 4 explains how you can get started."
-                },
-                {
-                    "name": "class_system",
-                    "title": "The Class System",
-                    "description": "Creating classes with the new class system in Ext JS 4.x."
-                },
-                ...
-            ]
-        },
-        ...
-    ]
-```
-
-Each `name` must refer to a directory residing in the subdirectory `guides/` relative to the location of guides JSON file. Each guide directory must contain a `README.md` file that contains the guide in Markdown format. Also there can be an `icon.png` file that will be used as an icon for the guide in guides index page (otherwise a default icon will be used). Finally the directory can contain image files referenced from the markdown file using the @img tag:
-
-    {@img some-image.png Alt text}
-
-In short, you need the following directory structure for guides:
-
-    somedir/
-        guides.json
-        guides/
-            getting_started/
-                README.md
-                icon.png
-                some-image.png
-            class_system/
-                README.md
-                icon.png
+See [Guides guide](https://github.com/senchalabs/jsduck/wiki/Guides) for details.
 
 
 ## <a name="videos"></a>Videos
