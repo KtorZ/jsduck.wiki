@@ -1,3 +1,8 @@
+* 3.11.1 - Minor bugfixes (July 26th, 2012)
+  - Improve fatal error handling.
+  - Avoid crash when guide not found.
+  - Default value of --title option changed from "Sencha Docs - Ext JS" to "Ext JS - Sencha Docs".
+
 * 3.11.0 - Much improved SCSS variables/mixins support (June 5th, 2012)
   - An actual proper SCSS lexer.
   - Improved auto-detection of SCSS variables.
