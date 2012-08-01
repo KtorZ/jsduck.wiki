@@ -122,4 +122,7 @@ Each class and every public method in it must have a doc-comment `/** */`. A pub
 
 Format your commit messages with a well established convention of short summary line + longer description. For example, follow this guide: [A Note About Git Commit Messages][commits]. If you change multiple things, do multiple commits. In general more granular commits are preferred, but if it's just one large change, it's fine having it as one large commit.
 
+Last, but not least, you need to sign the [Sencha Contributor License Agreement][cla] - otherwise we won't accept your code into this SenchaLabs project. (It basically gives Sencha rights to use your contributions however it pleases.)
+
 [commits]: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+[cla]: http://www.sencha.com/cla
