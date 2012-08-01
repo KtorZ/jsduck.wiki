@@ -98,6 +98,10 @@ Locate the jsduck executable in gems directory and build it with ocra. Something
 
     ocra --gem-full C:\Ruby193\lib\ruby\gems\1.9.1\gems\jsduck-3.10.3\bin\jsduck
 
+For the 4.x release explicitly include the multi_json gem (for some reason it doesn't get auto-detected):
+
+    ocra --gem-full C:\Ruby193\lib\ruby\gems\1.9.1\gems\jsduck-4.0.beta2\bin\jsduck --gem-full=multi_json
+
 Test the executable.
 
     jsduck.exe -o docs --verbose --builtin-classes
