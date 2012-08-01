@@ -34,8 +34,6 @@ A colon `":"` character is used to separate the version name and path. Versions 
 
 JSDuck will then check in which version the class/member first appears in and creates an appropriate `@since` tag. Of course when documentation is not perfect, the auto-detection doesn't always work - for such cases add the `@since` tag manually (an explicit `@since` tag will always take precedence over auto-generated one).
 
-## See also
-
-Auto-generation of `@since` tags will also auto-generate [@new][] tags.
+Auto-generation of `@since` tags will also auto-generate **[@new][]** tags - all the classes/members introduced in the latest version will additionally get a `@new` tag.
 
 [@new]: https://github.com/senchalabs/jsduck/wiki/@new
