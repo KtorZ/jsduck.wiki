@@ -1,18 +1,25 @@
-For hacking fork it from github (if your really plan do develop, you should create your own fork in github and clone from that):
+*(Updated for JSDuck 4.x)* 
+
+For hacking fork it from github (if your really plan do develop, you should
+create your own fork in github and clone from that):
 
     $ git clone git://github.com/senchalabs/jsduck.git
 
-JsDuck depends on [json][], [RDiscount][], and [parallel][]; plus
-[Rake][] for building, [RSpec][] for tests, [compass][] for compiling the stylesheets, and
-[Sencha SDK tools][sdk-tools] for combining JavaScript files. Everything besides
-the last one are easily obtained by using bundler (`gem install bundler` to get it) -
-go to jsduck directory and run `bundle install` to install both runtime and development
-dependencies of JSDuck:
+The main development currently goes to JSDuck 4.x which is in the `esprima-parser`
+branch. The `master` branch is for JSDuck 3.x, reserved for small important fixes.
+So go ahead and switch to the `esprima-parser` branch.
 
-    $ cd jsduck
-    $ bundle install
+JsDuck depends on [json][], [RDiscount][], [parallel][] and [therubyracer][].
+Those you should already have if you have jsduck installed.
 
-First smoke test. Run the testsuite:
+In development [Rake][] is used for building, [RSpec][] for tests, [compass][]
+for compiling the stylesheets, and [Sencha SDK tools][sdk-tools] for combining
+JavaScript files. The last one you need to download separately, the first three
+are just a gem-install away:
+
+    $ gem install rake rspec compass
+
+For first smoke test. Run the testsuite:
 
     $ cd jsduck
     $ rake
@@ -21,14 +28,14 @@ If everything is green continue with some configuration.  Copy an
 ExtJS 4 download inside template/extjs directory (you might just
 create a symlink if you wish so):
 
-    $ cp -r path/to/extjs-4.1.0 template/extjs
+    $ cp -r path/to/extjs-4.1.1 template/extjs
 
 Now create a file `sdk-vars.rb` inside the jsduck directory.  Use the
 following template:
 
 ```ruby
 # path to Ext JS 4 build
-EXT_BUILD='/path/to/extjs-4.1.0'
+EXT_BUILD='/path/to/extjs-4.1.1'
 # path to Touch 2 build
 TOUCH_BUILD='/path/to/touch-2.0.1'
 # where to output the docs
@@ -54,7 +61,7 @@ allowing you to modify the files there and see the results by just
 refreshing the browser window (and not having to run the rake task
 again and again).
 
-If you are a Sencha developer, use the `sdk` and `touch` tasks instead
+If you are a Sencha developer, use the `sdk` and `touch2` tasks instead
 to generate either extjs or touch docs from the corresponding branches
 in SDK repository.
 
@@ -63,6 +70,7 @@ Happy hacking.
 [json]: http://flori.github.com/json/
 [RDiscount]: https://github.com/rtomayko/rdiscount
 [parallel]: https://github.com/grosser/parallel
+[therubyracer]: https://github.com/cowboyd/therubyracer
 [RSpec]: http://rspec.info/
 [Rake]: http://rake.rubyforge.org/
 [compass]: http://compass-style.org/
@@ -84,7 +92,7 @@ Update JSDuck version number and release date in `jsduck.gemspec` and version nu
 
     $ rake gem
 
-Upload the gem to RubyGems.org or whatever you please.
+You can't push new versions of JSDuck into rubygems.org by yourself. See the "Contributing your changes" section below.
 
 ## Building Windows executable
 
@@ -96,17 +104,13 @@ Install latest JSDuck:
 
 Locate the jsduck executable in gems directory and build it with ocra. Something like this:
 
-    ocra --gem-full C:\Ruby193\lib\ruby\gems\1.9.1\gems\jsduck-3.10.3\bin\jsduck
-
-For the 4.x release explicitly include the multi_json gem (for some reason it doesn't get auto-detected):
-
-    ocra --gem-full C:\Ruby193\lib\ruby\gems\1.9.1\gems\jsduck-4.0.beta2\bin\jsduck --gem-full=multi_json
+    ocra --gem-full C:\Ruby193\lib\ruby\gems\1.9.1\gems\jsduck-4.0.0\bin\jsduck
 
 Test the executable.
 
     jsduck.exe -o docs --verbose --builtin-classes
 
-Rename to the correct version and upload to Github.
+Rename to the correct version and upload to your place of choice.
 
 [ocra]: https://github.com/larsch/ocra
 
