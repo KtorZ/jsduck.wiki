@@ -1,3 +1,10 @@
+* 3.11.2 - Ext JS 3.4.1 compatibility and print page fixes (August 7th, 2012)
+  - Add `--ext4-events` option to force addition of the last parameter in Ext4 events.
+  - Add `@chainable` tag.
+  - Several fixes for print page. The styles are now mostly correct and links work.
+  - Make Google font loading work nicely when docs page server over HTTPS.
+  - Drop use of Bundler.
+
 * 3.11.1 - Minor bugfixes (July 26th, 2012)
   - Improve fatal error handling.
   - Avoid crash when guide not found.
