@@ -2,7 +2,7 @@ Synopsis:
 
     @chainable
 
-Documents a [method][@method] as chainable. Such a method must return `this` so one can call another method of this same class on the return value.
+Documents a [method][@method] as chainable. Such a method must **always** return `this` so one can call another method of this same class on the return value. If the method can exit without returning `this` it shouldn't be marked as chainable.
 
 [@method]: https://github.com/senchalabs/jsduck/wiki/@method
 
