@@ -143,6 +143,7 @@ The following tags are specifically meant to be used inside class documentation:
 - [@ftype](https://github.com/senchalabs/jsduck/wiki/@ftype)
 - [@ptype](https://github.com/senchalabs/jsduck/wiki/@ptype)
 - [@xtype](https://github.com/senchalabs/jsduck/wiki/@xtype)
+- [@override](https://github.com/senchalabs/jsduck/wiki/@override)
 
 Also the following tags work in class context:
 
