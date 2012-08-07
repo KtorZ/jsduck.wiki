@@ -153,6 +153,7 @@ Also the following tags work in class context:
 - [@author](https://github.com/senchalabs/jsduck/wiki/@author)
 - [@docauthor](https://github.com/senchalabs/jsduck/wiki/@docauthor)
 - [@inheritdoc](https://github.com/senchalabs/jsduck/wiki/@inheritdoc)
+- [@abstract](https://github.com/senchalabs/jsduck/wiki/@abstract)
 
 ## Class members
 
