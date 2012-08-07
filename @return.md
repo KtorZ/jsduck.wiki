@@ -29,6 +29,12 @@ function getUser() {
 }
 ```
 
+## Returning this
+
+Methods always returning `this` should be with [@chainable][].
+
+[@chainable]: https://github.com/senchalabs/jsduck/wiki/@chainable
+
 ## Returning function
 
 When returning a function, its parameters and return value can also be documented:
