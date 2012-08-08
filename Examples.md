@@ -30,4 +30,6 @@ The `--examples` options allows you to specify a JSON file which should have the
 
 The `url` specifies the example file relative to `--examples-base-url` option which defaults to `extjs-build/examples/`. You need to copy all the examples by yourself to `jsduck-output/extjs-build/examples/` directory, or into some other directory you specify with `--examples-base-url` option.
 
-Examples are still a big hack... look at the Inline Examples section for something more solid:
+Examples are still a big hack... look at the [Inline Examples][] section for something more solid.
+
+[Inline Examples]: https://github.com/senchalabs/jsduck/wiki/Inline-examples
