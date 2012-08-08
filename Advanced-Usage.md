@@ -7,10 +7,7 @@ But bear in mind that most of the stuff here is subject to change. The further y
 
 ## <a name="the-welcome-page"></a>The welcome page
 
-This is the simplest. Just use `--welcome=path/to/your-page.html`. The file should contain only the `<body>` part of an HTML file. You might also want to include your own stylesheet, which you can place to the `<head>` section using something like that:
-
-    --head-html='<link rel="stylesheet" href="style.css" type="text/css">'
-
+See [Welcome page guide](https://github.com/senchalabs/jsduck/wiki/Welcome-page) for details.
 
 ## <a name="class-categories"></a>Class categories
 
