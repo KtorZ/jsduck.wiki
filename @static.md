@@ -50,6 +50,24 @@ Ext.define("Ext.Template", {
 });
 ```
 
-In cases where JSDuck is unable to auto-detect `inheritableStatics:` block one needs to explicitly tell him by using both `@static` and [@inheritable][] tag.
+In cases where JSDuck is unable to auto-detect `inheritableStatics:` block one needs to explicitly tell him by using both `@static` and [@inheritable][] tag:
+
+```javascript
+/**
+ * Represents an HTML fragment template.
+ */
+Ext.define("Ext.Template", function() {
+    return {
+        inheritableStatics: {
+            /**
+             * Creates a template from the passed element's value.
+             * @static
+             * @inheritable
+             */
+            from: function() { ... }
+        }
+    }
+});
+```
 
 [@inheritable]: https://github.com/senchalabs/jsduck/wiki/@inheritable
