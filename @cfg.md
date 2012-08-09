@@ -33,7 +33,45 @@ Example:
 
 ## Auto-detection
 
-See the auto-detection documentation for [@property][]. The only difference with config options is that you need to always include `@cfg` tag - otherwise it will be treated as a property.
+When config options are defined within `config: {...}` block of `Ext.define()` JSDuck 4 will auto-detect all those configs:
+
+```javascript
+Ext.define("MyClass", {
+    config: {
+        /**
+         * True to hide panel initially.
+         */
+        hidden: false,
+        // A CSS class for the panel
+        cls: "x-my-class",
+
+        maxHeight: 250
+    }
+});
+```
+
+In the above code the `hidden` will be detected as public config, `cls` as a private config with some docs, and `maxHeight` as a private config without any docs.  The same will work with `eventedConfig: {...}` block. See also [@accessor][] docs for auto-generated getters/setters documentation.
+
+Configs defined outside of `config: {...}` will work much the same as [@property][], with the important difference that a `@cfg` tag needs to be added to distinguish it from a property. Though a `@cfg` tag can be skipped when documenting a config that's overriding the same config in parent class:
+
+```javascript
+/** Parent class */
+Ext.define("Parent", {
+    /**
+     * @cfg
+     * A CSS class name for the component.
+     */
+    cls: "x-parent"
+});
+
+/** Child class */
+Ext.define("Child", {
+    extend: "Parent",
+    cls: "x-child"
+});
+```
+
+In the above code the `cls` in `Child` class will also be detected as config because the parent has a config with that name. If the parent didn't have `cls` documented with `@cfg`, it would be treated there as property and similarly in child.
 
 [@property]: https://github.com/senchalabs/jsduck/wiki/@property
 
