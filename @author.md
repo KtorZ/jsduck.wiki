@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Synopsis:
 
     @author Some name...
@@ -16,4 +18,3 @@ Example:
  * My neat class.
  * @author John Doe <john@example.com>
  */
-
