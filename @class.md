@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Synopsis:
 
     @class
@@ -20,7 +22,7 @@ Example:
 
 ## Auto-detection
 
-This tag is auto-detected when class comment is right above `Ext.define`. The following code is equivalent of the above one:
+This tag is auto-detected when doc-comment is right above `Ext.define`. The following code is equivalent of the above one:
 
 ```javascript
 /**
