@@ -41,6 +41,17 @@ Ext.Panel.prototype.hidden = false;
 
 Here the name (`hidden`), type (`Boolean`) and default value (`false`) of the property are all auto-detected.
 
+Auto-detection within classes defined with `Ext.define()`, `Ext.extend()` and object literal is even more extensive. In the following code JSDuck 4 will pick up both `baseName` and `maxHeight` properties, they will get documented as private as they have no doc-comment:
+
+```javascript
+Ext.define("MyClass", {
+    // A private property with some documentation
+    baseName: "foo",
+
+    maxHeight: 7
+});
+```
+
 In next example the `@property` tag is used to force JSDuck to treat `BASE_URL` as a property (otherwise it will think it is a class name becase it begins with an uppercase letter):
 
 ```javascript
@@ -71,17 +82,6 @@ With anything else the type will default to `Object` and default value to `undef
  * @property {String} [baseName=undefined]
  */
 baseName: "foo",
-```
-
-Auto-detection within classes defined with `Ext.define()`, `Ext.extend()` and object literal is even more extensive. In the following code JSDuck 4 will pick up both `baseName` and `maxHeight` properties, they will get documented as private as they have no doc-comment:
-
-```javascript
-Ext.define("MyClass", {
-    // A private property with some documentation
-    baseName: "foo",
-
-    maxHeight: 7
-});
 ```
 
 ## Object properties and function properties
