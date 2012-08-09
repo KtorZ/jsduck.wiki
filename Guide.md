@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Writing documentation is hard.  Writing good documentation is even harder.
 And most developers are under ever-lasting pressure to concentrate on
 everything besides the documentation.  There is never enough
@@ -94,8 +96,7 @@ See [@class][] documentation for details.
 All doc-comments following a class doc-comment will be assumed to be members of that class.
 There are six types of members: [configs][@cfg], [properties][@property], [methods][@method], [events][@event], [SCSS variables][@var], [SCSS mixins][@scss-mixin].
 
-Only methods are auto-detected.  Everything not looking like a method will be assumed to be a property.
-So be sure to always use [@event][] and [@cfg][] for documenting events and configs.
+Only methods and configs inside `config: {...}` are auto-detected.  Everything not looking like a method will be assumed to be a property. So be sure to always use [@event][] and [@cfg][] for documenting events.
 
 [@cfg]: https://github.com/senchalabs/jsduck/wiki/@cfg
 [@property]: https://github.com/senchalabs/jsduck/wiki/@property
@@ -123,6 +124,21 @@ createId: function(nr, prefix){
 ```
 
 You can see the types of parameters and return value (inside curly braces) and the syntax for optional parameter (enclosed in square brackets) and its default value.
+
+JSDuck will also auto-detect all the methods without a doc-comment inside `Ext.define()` as private methods:
+
+```javascript
+/** */
+Ext.define("MyClass", {
+    privateMethod: function() {
+    },
+
+    statics: {
+        staticPrivateMethod: function() {
+        }
+    }
+});
+```
 
 Constructors are documented just like normal methods:
 
@@ -166,14 +182,18 @@ Configs are a lot like method parameters. They can have default values and sub-p
 size: {width: 0, height: 0},
 ```
 
-For configs with simple literal values one can take advantage of auto-detection:
+Configs inside `config:{}` block are auto-detected:
 
 ```javascript
-/**
- * @cfg
- * CSS class names to apply for root element.
- */
-cls: ["x-component", "x-item"],
+/** */
+Ext.define("MyClass", {
+    config: {
+        /**
+         * CSS class names to apply for root element.
+         */
+        cls: ["x-component", "x-item"],
+    }
+});
 ```
 
 The above will be auto detected as config option `cls` of type `String[]` with default value `["x-component", "x-item"]`.
@@ -191,13 +211,24 @@ The syntax for `@property` is almost the same as for `@cfg`:
  */
 ```
 
-Like with configs, you can take advantage of auto-detection. And with properties you can leave off the `@property` tag entirely:
+Properties with simple literal default values can take advantage of auto-detection:
 
 ```javascript
 /**
  * True when component is in read-only state.
  */
 readOnly: false,
+```
+
+JSDuck will also detect all your private properties inside `Ext.define`:
+
+```javascript
+/** */
+Ext.define("MyClass", {
+    visible: true,
+    title: "hello",
+    pattern: /.*/
+});
 ```
 
 See [@property][] for details.
@@ -223,6 +254,8 @@ $base-color: red !default;
 ```
 
 The SCSS support should still be considered somewhat experimental and subject to change, though Sencha Touch documentation has been using it for quite a while now.
+
+See [@var][] and [@scss-mixin][] for details.
 
 ## Type definitions
 
