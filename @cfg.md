@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Synopsis:
 
     @cfg
@@ -64,7 +66,7 @@ All config options (as the name tells) are optional by default. To document them
 
 ## Accessors
 
-Ext4 generates get/set accessor methods for the configs defined inside `config: {}` block. JSDuck doesn't recognize this automatically, so an [@accessor][] tag needs to be added to each such config. For evented accessors the [@evented][] tag is also needed.
+Ext4 generates get/set accessor methods for the configs defined inside `config: {}` block. JSDuck 4 will recognize this automatically, but when it doesn't an [@accessor][] and [@evented][] tags can be used.
 
 [@accessor]: https://github.com/senchalabs/jsduck/wiki/@accessor
 [@evented]: https://github.com/senchalabs/jsduck/wiki/@evented
