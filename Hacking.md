@@ -5,9 +5,8 @@ create your own fork in github and clone from that):
 
     $ git clone git://github.com/senchalabs/jsduck.git
 
-The main development currently goes to JSDuck 4.x which is in the `esprima-parser`
-branch. The `master` branch is for JSDuck 3.x, reserved for small important fixes.
-So go ahead and switch to the `esprima-parser` branch.
+The `master` branch is for JSDuck 4.x development. 3.x development is no
+more actively happening.
 
 JsDuck depends on [json][], [RDiscount][], [parallel][] and [therubyracer][].
 Those you should already have if you have jsduck installed.
