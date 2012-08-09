@@ -1,3 +1,12 @@
+* 4.0.0 - New JavaScript parser engine using Esprima.js (August 9th, 2012)
+  - Esprima.js-based actual JavaScript parser.
+  - Support for enumerations using `@enum` tag.
+  - Auto-generation of `@since` tags using the new `--import` option.
+  - Overhauled command line help system.
+  - More uniform logging and warnings with colors.
+  - Default value of `--title` option changed to "Documentation - JSDuck".
+  - Improved display of Private, abstract and other class attributes.
+
 * 3.11.2 - Ext JS 3.4.1 compatibility and print page fixes (August 7th, 2012)
   - Add `--ext4-events` option to force addition of the last parameter in Ext4 events.
   - Add `@chainable` tag.
