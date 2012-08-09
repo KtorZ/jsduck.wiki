@@ -78,6 +78,19 @@ Ext.define("Ext.data.MyStore", {
     ...
 ```
 
+## Alternative for small enums
+
+Sometimes you need to define an enumeration of a few values that you need to use in only one or few places. In such case it can be more effective to define the enumeration of values inside the type definition:
+
+```
+/**
+ * @cfg {"top"/"bottom"} align
+ */
+align: "top",
+```
+
+See [type definitions guide](https://github.com/senchalabs/jsduck/wiki/Type-Definitions) for details.
+
 ## See also
 
 `@enum` tag as supported by Google Closure Compiler: https://developers.google.com/closure/compiler/docs/js-for-compiler#tag-enum (JSDuck provides a compatible implementation)
