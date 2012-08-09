@@ -6,10 +6,12 @@ JSDuck supports a basic syntax which is used throughout ExtJS documentation and 
 
 This list covers what you can do with the basic syntax:
 
+- `{"blah"}` - a string value "blah".
+- `{42}` - a number value 42.
 - `{Ext.Element}` - a single Ext.Element.
 - `{String[]}` - array of strings.
 - `{String[][]}` - 2D array of strings.
-- `{Number/String/Boolean}` - either number, string, or boolean.
+- `{Boolean/"top"/"bottom"}` - either boolean, or String "top" or "bottom".
 - `{Boolean...}` - variable number of boolean arguments.
 
 These of course can be combined. For example:
