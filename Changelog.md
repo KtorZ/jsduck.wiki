@@ -2,6 +2,7 @@
   - Esprima.js-based actual JavaScript parser.
   - Support for enumerations using `@enum` tag.
   - Auto-generation of `@since` tags using the new `--import` option.
+  - Support for Ext JS 4 overrides.
   - Overhauled command line help system.
   - More uniform logging and warnings with colors.
   - Default value of `--title` option changed to "Documentation - JSDuck".
