@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Synopsis:
 
     @event
@@ -68,6 +70,8 @@ So if you wrote the first example at the top of this page in Ext 4 context, it w
  * @param {Object} eOpts The options object passed to {@link Ext.util.Observable#addListener}.
  */
 ```
+
+The auto-detection is can go wrong though. Especially as the `Ext.define()` construct has been back-ported to Ext JS 3.4.1. In such cases the auto-detection can be overridden with `--ext4-events` to force addition of the event options parameter, or with `--no-ext4-events` to force skipping the addition of it.
 
 ## Preventable events
 
