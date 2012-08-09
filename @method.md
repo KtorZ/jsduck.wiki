@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Synopsis:
 
     @method
@@ -69,7 +71,18 @@ JSDuck also understands Ext.emptyFn and treats the following as a method documen
 MyClass.prototype.area = Ext.emptyFn;
 ```
 
-That's pretty much all. For example the following code would not be detected as a method if we weren't using the `@method` tag. JSDuck does however detect the name:
+JSDuck 4 will also pick up all the doc-comment-less methods defined inside `Ext.define()`, `Ext.extend() or `object literal`:
+
+```javascript
+Ext.define("MyClass", {
+    someMethod: function() {
+    }
+});
+```
+
+See [@class][] docs for more details on this.
+
+The following code would not be detected as a method if we weren't using the `@method` tag. JSDuck does however detect the name:
 
 ```javascript
 /**
@@ -102,3 +115,4 @@ onRender: function() {
 
 [@template]: https://github.com/senchalabs/jsduck/wiki/@template
 [@protected]: https://github.com/senchalabs/jsduck/wiki/@protected
+[@class]: https://github.com/senchalabs/jsduck/wiki/@class
