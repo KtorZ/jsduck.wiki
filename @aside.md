@@ -1,5 +1,3 @@
-*(Updated for JSDuck 4)*
-
 Synopsis:
 
     @aside guide <name>
