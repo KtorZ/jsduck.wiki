@@ -215,9 +215,45 @@ As can be seen from the code, this property should belong to `Ext.Panel` class. 
 Ext.Panel.prototype.height = 0;
 ```
 
+JSDuck 4 additionally detects all the members within `Ext.define()`, `Ext.extend()` and `object literal` that don't have a doc-comment as private members:
+
+```
+Ext.define("MyClass", {
+    title: "Hello",
+    // True to show the component
+    hidden: false,
+    show: function() {
+    }
+});
+```
+
+Here the private `title` and `hidden` properties are auto-detected and the private `show` method. The comment of `hidden` property is also detected. Similarly this will work:
+
+```
+var MyClass = Ext.extend(Object, {
+    title: "Hello",
+    // True to show the component
+    hidden: false,
+    show: function() {
+    }
+});
+```
+
+And this:
+
+```
+var MyClass = {
+    title: "Hello",
+    // True to show the component
+    hidden: false,
+    show: function() {
+    }
+};
+```
+
 ### Static members
 
-All class members are by default documented as instance members, but methods and properties can also be static. See [@static][] tag for details on documenting such members.
+All class members are by default documented as instance members, but methods and properties can also be static. JSDuck 4 auto-detects members as static when they are defined inside `statics: {...}` or `inheritableStatics: {...}` blocks. See [@static][] tag for details.
 
 [@static]: https://github.com/senchalabs/jsduck/wiki/@static
 
