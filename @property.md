@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Synopsis:
 
     @property
@@ -69,6 +71,17 @@ With anything else the type will default to `Object` and default value to `undef
  * @property {String} [baseName=undefined]
  */
 baseName: "foo",
+```
+
+Auto-detection within classes defined with `Ext.define()`, `Ext.extend()` and object literal is even more extensive. In the following code JSDuck 4 will pick up both `baseName` and `maxHeight` properties, they will get documented as private as they have no doc-comment:
+
+```javascript
+Ext.define("MyClass", {
+    // A private property with some documentation
+    baseName: "foo",
+
+    maxHeight: 7
+});
 ```
 
 ## Object properties and function properties
