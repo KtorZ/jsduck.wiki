@@ -1,3 +1,5 @@
+*(Updated for JSDuck 4)*
+
 Synopsis:
 
     @alias prefix.name
