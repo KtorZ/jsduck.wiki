@@ -5,7 +5,7 @@
   - Overhauled command line help system.
   - More uniform logging and warnings with colors.
   - Default value of `--title` option changed to "Documentation - JSDuck".
-  - Improved display of Private, abstract and other class attributes.
+  - Improved display of private, abstract and other class attributes.
 
 * 3.11.2 - Ext JS 3.4.1 compatibility and print page fixes (August 7th, 2012)
   - Add `--ext4-events` option to force addition of the last parameter in Ext4 events.
