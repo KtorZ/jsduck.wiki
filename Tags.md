@@ -55,5 +55,5 @@ Not enough? Learn about creating [custom tags][custom-tags].
 [cross-references]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
 [images]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-images
 [videos]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-videos
-[inline-examples]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-inline-examples
-[custom-tags]: https://github.com/senchalabs/jsduck/wiki/Advanced-Usage#wiki-custom-tags
+[inline-examples]: https://github.com/senchalabs/jsduck/wiki/Inline-examples
+[custom-tags]: https://github.com/senchalabs/jsduck/wiki/Custom-tags
