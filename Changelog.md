@@ -1,3 +1,8 @@
+* 4.0.1 - Some much-needed bug fixes (August 21st, 2012)
+  - Show tooltip for stars created by `@new` tags.
+  - Detect doc-comments with `@param` and `@return` tags as methods.
+  - Eliminate warnings caused by having overrides in `requires:[]` list.
+
 * 4.0.0 - New JavaScript parser engine using Esprima.js (August 9th, 2012)
   - Esprima.js-based actual JavaScript parser.
   - Support for enumerations using `@enum` tag.
