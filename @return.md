@@ -1,8 +1,5 @@
 Synopsis:
 
-    @return
-    Some description...
-
     @return {Type}
     Some description...
 
