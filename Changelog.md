@@ -1,3 +1,19 @@
+* 4.1.1 - Code base cleanup (September 14th, 2012)
+  - Support nested grouping of guides/videos/examples.
+  - Basic mobile-friendly version of docs.
+  - Auto-detection of `@chainable` tag.
+  - Hide parameter types in method signatures.
+  - Return values of constructors now default to the owner class.
+  - Remove 'api' export type (`--export=full` can be used instead of `--export=api`).
+  - Remove `--stats` option. The statistics page wasn't of much use.
+  - Fix crash in IE8 when loading a class into view.
+  - Upgrade embedded Esprima.js to latest version.
+  - Large refactoring of how class members are internally stored.
+  - Lots of other refactorings to improve JsDuck code base.
+  - Rewrite of comments backend (not available public use for now).
+
+* 4.1.0 - Bogus release (September 14th, 2012)
+
 * 4.0.1 - Some much-needed bug fixes (August 21st, 2012)
   - Show tooltip for stars created by `@new` tags.
   - Detect doc-comments with `@param` and `@return` tags as methods.
