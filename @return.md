@@ -10,7 +10,7 @@ Documents the return value of a [method][@method]. You can either use `@return` 
 
 [@method]: https://github.com/senchalabs/jsduck/wiki/@method
 
-For constructors the return type defaults to `Object`, otherwise it defaults to `undefined` which means the return value is not shown in documentation.
+For constructors the return type defaults to the class where the constructor belongs, otherwise it defaults to `undefined` which means the return value is not shown in documentation.
 
 ## Returning object
 
