@@ -15,6 +15,12 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
                     "title": "The Class System",
                     "description": "Creating classes with the new class system in Ext JS 4.x."
                 },
+                {
+                    "title": "Subgroup of guides",
+                    "items": [
+                        ...
+                    ]
+                }
                 ...
             ]
         },
