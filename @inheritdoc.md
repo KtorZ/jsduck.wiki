@@ -4,6 +4,7 @@ Synopsis:
     @inheritdoc ClassName
     @inheritdoc #memberName
     @inheritdoc ClassName#memberName
+    @inheritdoc ClassName#static-type-memberName
 
 Provides means for copying documentation from another class or member.
 
@@ -38,7 +39,7 @@ Another common use of `@inheritdoc` is defining an alias for some method. For ex
 Ext.each = Ext.Array.each
 ```
 
-Finally you can reference a member from the currect class:
+Or you can reference a member from the currect class:
 
 ```javascript
 /**
@@ -46,6 +47,19 @@ Finally you can reference a member from the currect class:
  * @inheritdoc #forEach
  */
 ```
+
+Finally as an odd case you can inherit from a different type of member:
+
+```javascript
+/**
+ * @method foo
+ * @inheritdoc #event-bar
+ */
+```
+
+The whole syntax of the reference following the `@inheritdoc` is the same as with [`{@link}`][@link] tags.
+
+[@link]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
 
 ## Use of @alias as @inheritdoc
 
