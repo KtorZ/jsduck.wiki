@@ -57,7 +57,7 @@ Finally as an odd case you can inherit from a different type of member:
  */
 ```
 
-The whole syntax of the reference following the `@inheritdoc` is the same as with [`{@link}`][@link] tags.
+The whole syntax of the reference following the `@inheritdoc` is the same as with [@link][] tags.
 
 [@link]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
 
