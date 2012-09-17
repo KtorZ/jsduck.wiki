@@ -15,3 +15,9 @@ If this didn't work out, or you think it would be a generally useful feature, po
 ## Q: JSDuck doesn't support `<my-favorite-language>`.
 
 A: JSDuck is focused on documenting JavaScript source code (with some rudimentary support for documentation in CSS and SCSS files), if you're trying to run JSDuck over the source code of any other language, you're just asking for trouble. Even if it works, that's just pure luck, and it's probably not going to work in the next major JSDuck release that's going to have a much stricter JavaScript parser.
+
+## Q: JSDuck doesn't support `<my-favorite-character>` in class/member name.
+
+A: JSDuck expects all member names to be proper JavaScript identifier names. This means only 0...9, A...Z, a...z, _ and $. Class names can additionally contain dots (`.`). Anything else that happens to work should be considered a bug and not relied on.
+
+Here's a separate article about the [reasons for not supporting other characters.](http://triin.net/2012/09/17/Why_not_support_this_valid_JavaScript)
