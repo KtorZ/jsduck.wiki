@@ -1,4 +1,4 @@
-* 4.2.0 - New comments index page (October 1st, 2012)
+## 4.2.0 - New comments index page (October 1st, 2012)
 
   - New comments index page that gets shown to all users.
   - Improved auto-detection of `@chainable` tag.
