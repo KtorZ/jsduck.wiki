@@ -1,3 +1,10 @@
+* 4.2.0 - New comments index page (October 1st, 2012)
+  - New comments index page that gets shown to all users.
+  - Improved auto-detection of `@chainable` tag.
+  - Avoid creating excessive amounts of sessions in comments backend.
+  - Make @inheritdoc work for inheriting from one member type to another.
+  - Remove hard-coded scrolling offset from class overview page.
+
 * 4.1.1 - Code base cleanup (September 14th, 2012)
   - Support nested grouping of guides/videos/examples.
   - Basic mobile-friendly version of docs.
@@ -10,7 +17,7 @@
   - Upgrade embedded Esprima.js to latest version.
   - Large refactoring of how class members are internally stored.
   - Lots of other refactorings to improve JsDuck code base.
-  - Rewrite of comments backend (not available public use for now).
+  - Rewrite of comments backend (not available for public use for now).
 
 * 4.1.0 - Bogus release (September 14th, 2012)
 
