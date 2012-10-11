@@ -1,4 +1,4 @@
-Since version 3.0 JSDuck implements support for custom tags - meant for marking up class-level metadata like author, date, license, version, etc. Each tag is implemented as a Ruby class extending from [JsDuck::MetaTag][meta-tag] (see the file for lot's of documentation in there, also look at the implementation of [builtin tags][]). Here's an example implementation of a `@license` tag:
+Since version 3.0 JSDuck implements support for custom tags - meant for marking up class-level metadata like author, date, license, version, etc. Each tag is implemented as a Ruby class extending from [JsDuck::MetaTag][meta-tag] (see the file for lots of documentation in there, also look at the implementation of [builtin tags][]). Here's an example implementation of a `@license` tag:
 
 [meta-tag]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/meta_tag.rb
 [builtin tags]: https://github.com/senchalabs/jsduck/tree/master/lib/jsduck/tag
