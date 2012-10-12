@@ -1,5 +1,5 @@
 #### 4.2.1 - Patch a few fatal bugs (October 1st, 2012)
-  - Fix crash when --export option is used.
+  - Fix crash when --encoding option is used.
   - Fix crash in comments server undo_delete/ request.
   - Fix crash of the bin/compare script.
   - Inherit parent type of auto-detected configs/properties.
