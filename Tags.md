@@ -12,6 +12,7 @@ Here's a list of all supported at-tags:
 - [@constructor](https://github.com/senchalabs/jsduck/wiki/@constructor)
 - [@deprecated](https://github.com/senchalabs/jsduck/wiki/@deprecated)
 - [@docauthor](https://github.com/senchalabs/jsduck/wiki/@docauthor)
+- [@enum](https://github.com/senchalabs/jsduck/wiki/@enum)
 - [@event](https://github.com/senchalabs/jsduck/wiki/@event)
 - [@evented](https://github.com/senchalabs/jsduck/wiki/@evented)
 - [@example][inline-examples]
