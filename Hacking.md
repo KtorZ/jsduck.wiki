@@ -8,6 +8,8 @@ create your own fork in github and clone from that):
 The `master` branch is for JSDuck 4.x development. 3.x development is no
 more actively happening.
 
+## Dependencies
+
 JsDuck depends on [json][], [RDiscount][], [parallel][] and [therubyracer][].
 Those you should already have if you have jsduck installed.
 
@@ -18,41 +20,28 @@ are just a gem-install away:
 
     $ gem install rake rspec compass
 
-For first smoke test. Run the testsuite:
+Additionally JSDuck needs the build of Ext JS to be available in `jsduck/template/extjs/`.
+The simplest way to set it up is to run the configure script:
 
     $ cd jsduck
+    $ rake configure
+
+This will also generate a sdk-vars.rb config file which should be good enough for start.
+
+## First run
+
+For first smoke test. Run the testsuite:
+
     $ rake
 
-If everything is green continue with some configuration.  Copy an
-ExtJS 4 download inside template/extjs directory (you might just
-create a symlink if you wish so):
+If everything is green... well, happy days.
 
-    $ cp -r path/to/extjs-4.1.1 template/extjs
-
-Now create a file `sdk-vars.rb` inside the jsduck directory.  Use the
-following template:
-
-```ruby
-# path to Ext JS 4 build
-EXT_BUILD='/path/to/extjs-4.1.1'
-# path to Touch 2 build
-TOUCH_BUILD='/path/to/touch-2.0.1'
-# where to output the docs
-OUT_DIR='/path/to/ouput/dir'
-# path to SDK (for developers at Sencha)
-SDK_DIR='/path/to/SDK'
-```
-
-These config options define the input and output directories for the
-ext4 rake task.  Now run the task:
+Now run the task:
 
     $ rake ext4
 
-This will generate a development/debug version of the docs app into
-the output directory you specified in `sdk-vars.rb` file.  Open up the
-directory in your web browser and see if everything looks fine.  (This
-task only creates the class documentation, don't worry about guides,
-examples, etc being missing, and the index page of api docs blank).
+This will generate a development/debug version of the documentation for Ext JS
+into the `jsduck/output/` dir.
 
 This rake task is most suitable when developing the JavaScript side of
 the app, as it only symlinks the files in template/ directory,
@@ -60,9 +49,32 @@ allowing you to modify the files there and see the results by just
 refreshing the browser window (and not having to run the rake task
 again and again).
 
-If you are a Sencha developer, use the `sdk` and `touch2` tasks instead
-to generate either extjs or touch docs from the corresponding branches
-in SDK repository.
+Open up the directory in your web browser and see if everything looks fine.
+
+## Additional manual configuration
+
+Here's an example of all the possible variables in the sdk-vars.rb config file:
+
+```ruby
+# path to Ext JS 4 build
+EXT_BUILD='/path/to/extjs-4.1.1'
+# where to output the docs
+OUT_DIR='/path/to/ouput/dir'
+# path to SDK (for developers at Sencha)
+SDK_DIR='/path/to/SDK'
+# path to Touch 2 build (for developers at Sencha when building Touch)
+TOUCH_BUILD='/path/to/touch-2.0.1'
+```
+
+The last two options don't concern you if you're not working in Sencha.
+
+But you'll likely want to change where the documentation gets written
+when you run the :ext4 task, or when you want to build docs for some
+other version of ExtJS than the one in `jsduck/template/extjs` dir.
+
+If you are a Sencha developer, you should use the `sdk` and `touch2` tasks
+instead to generate either extjs or touch docs from the corresponding branches
+in SDK repository. For that set up the appropriate variables in sdk-vars.rb.
 
 Happy hacking.
 
