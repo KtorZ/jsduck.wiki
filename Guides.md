@@ -7,11 +7,13 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
             "items": [
                 {
                     "name": "getting_started",
+                    "url": "guides/getting_started",
                     "title": "Getting Started with Ext JS 4",
                     "description": "This introduction to Ext JS 4 explains how you can get started."
                 },
                 {
                     "name": "class_system",
+                    "url": "guides/class_system",
                     "title": "The Class System",
                     "description": "Creating classes with the new class system in Ext JS 4.x."
                 },
@@ -20,7 +22,7 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
                     "items": [
                         ...
                     ]
-                }
+                }../some/other/path/to/class_system_guide
                 ...
             ]
         },
@@ -28,9 +30,9 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
     ]
 ```
 
-Each `name` must refer to a directory residing in the subdirectory `guides/` relative to the location of guides JSON file. Each guide directory must contain a `README.md` file that contains the guide in Markdown format.
+Each guide directory must contain a `README.md` file that contains the guide in Markdown format. For icon and other images, read further below.
 
-In short, here's and example directory structure for guides:
+Here's an example directory structure for the above guides.json:
 
     somedir/
         guides.json
@@ -43,6 +45,8 @@ In short, here's and example directory structure for guides:
                 README.md
                 icon.png
                 example.zip
+
+Each guide must have a unique `name`. But the `url` field is not required - when it's not specified it will default to `guides/<name>`, e.g. in the case of the above example the `url` could be safely left out.
 
 ## Formatting
 
