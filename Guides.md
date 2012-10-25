@@ -22,7 +22,7 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
                     "items": [
                         ...
                     ]
-                }../some/other/path/to/class_system_guide
+                }
                 ...
             ]
         },
