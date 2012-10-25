@@ -1,3 +1,15 @@
+#### 4.3.1 - Fix failure of doing tags/ and targets/ queries to comments server. (October 24th, 2012)
+
+#### 4.3.0 - Rewrite of comments system frontend (October 24th, 2012)
+  - New tagging system for comments.
+  - Users without avatars now get auto-generated identicons.
+  - Ability to define custom paths for guides.
+  - Allow `@link`s to private members.
+  - Allow `@cfg` with subproperties inside class-level doc-comment.
+  - Sort mixins/requires/uses lists in export.
+  - Constructors are now always public, unless explicitly marked with `@private`
+  - Skip the "this enum is for documentation only" warning for normal enums.
+
 #### 4.2.1 - Patch a few fatal bugs (October 1st, 2012)
   - Fix crash when --encoding option is used.
   - Fix crash in comments server undo_delete/ request.
