@@ -1,3 +1,8 @@
+#### 4.3.2 - Switch to JS-based solution for mobile browser detection. (October 26th, 2012)
+  - Prevent caching problems by using a client-side solution for browser detection.
+  - Check for circular dependencies and print error message instead of crashing.
+  - Add `--comments-url` and `--comments-domain` options for easier integration with comments server.
+
 #### 4.3.1 - Fix failure of doing tags/ and targets/ queries to comments server. (October 24th, 2012)
 
 #### 4.3.0 - Rewrite of comments system frontend (October 24th, 2012)
