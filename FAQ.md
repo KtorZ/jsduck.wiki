@@ -21,3 +21,7 @@ A: JSDuck is focused on documenting JavaScript source code (with some rudimentar
 A: JSDuck expects all member names to be proper JavaScript identifier names. This means only 0...9, A...Z, a...z, _ and $. Class names can additionally contain dots (`.`). Anything else that happens to work should be considered a bug and not relied on.
 
 Here's a separate article about the [reasons for not supporting other characters.](http://triin.net/2012/09/17/Why_not_support_this_valid_JavaScript)
+
+## Q: How to set up user commenting like the docs.sencha.com has?
+
+A: The comments server is available as a separate project. See https://github.com/senchalabs/jsduck-comments
