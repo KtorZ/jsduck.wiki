@@ -1,3 +1,8 @@
+#### 4.4.0 - Separation of JSDuck comments server to a separate project. (November 12th, 2012)
+  - The comments server is now available at https://github.com/senchalabs/jsduck-comments
+  - Added ability to post replies to comments.
+  - Fix crash when clicking class comments count on toolbar.
+
 #### 4.3.2 - Switch to JS-based solution for mobile browser detection. (October 26th, 2012)
   - Prevent caching problems by using a client-side solution for browser detection.
   - Check for circular dependencies and print error message instead of crashing.
