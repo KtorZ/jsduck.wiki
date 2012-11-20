@@ -1,3 +1,7 @@
+#### 4.4.1 - Caching improvements and style fixes. (November 20th, 2012)
+  - Improve caching of JSDuck resources.
+  - Various small style fixes.
+
 #### 4.4.0 - Separation of JSDuck comments server to a separate project. (November 12th, 2012)
   - The comments server is now available at https://github.com/senchalabs/jsduck-comments
   - Added ability to post replies to comments.
