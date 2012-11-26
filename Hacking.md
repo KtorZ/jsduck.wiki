@@ -105,6 +105,8 @@ Update JSDuck version number and release date in `jsduck.gemspec` and version nu
 
 You can't push new versions of JSDuck into rubygems.org by yourself. See the "Contributing your changes" section below.
 
+**NB!** The `gem` task is currently somewhat broken. To run it you need to have a JSDuck-built documentation app available at `http://localhost/docs/` (you can go and change this hardcoded URL in `Rakefile` to point at your own preferred location).
+
 ## Building Windows executable
 
 You need a working Ruby installation on your Windows machine and the [ocra][] gem which is used for creating the actual .exe.
