@@ -26,6 +26,8 @@ Ext.define("My.Element.Override", {
 
 The `blowUp` method will be moved over to `Ext.dom.Element` and the `My.Element.Override` class itself will be discarded from documentation. Though the method will get a small note saying that it originates from an override named `My.Element.Override`. If the `Ext.dom.Element` already has a `blowUp` method, then the documentation from the override will be appended to the docs of that method.
 
+## Explicit use of `@override` tag
+
 However, if you're not using Ext.define to create the override, you need to use the `@override` tag explicitly. The following code will result in equivalent docs:
 
 ```javascript
