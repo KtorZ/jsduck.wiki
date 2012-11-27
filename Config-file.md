@@ -5,6 +5,7 @@ Instead of listing oh-so-many JSDuck options on command line you can create a JS
     "--title": "My personal docs",
     "--welcome": "welcome.html",
     "--warnings": ["-link", "-no_doc"],
+    "--seo": true,
     "--": [
         "src/Foo.js",
         "src/Bar.js",
@@ -26,4 +27,5 @@ The result is as if you had called JSDuck with the following options:
              --welcome="welcome.html" \
              --warnings=-link \
              --warnings=-no_doc \
+             --seo \
              src/Foo.js src/Bar.js src/Baz.js
