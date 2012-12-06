@@ -251,6 +251,16 @@ var MyClass = {
 };
 ```
 
+Or in case you're using some kind of other construct for creating your class, which JSDuck doesn't natively understand, you can place a `@class` tag right in front of the object literal containing class members:
+
+```
+makeClass("MyClass", /** @class MyClass */ {
+    title: "Hello",
+    show: function() {
+    }
+};
+```
+
 ### Static members
 
 All class members are by default documented as instance members, but methods and properties can also be static. JSDuck 4 auto-detects members as static when they are defined inside `statics: {...}` or `inheritableStatics: {...}` blocks. See [@static][] tag for details.
