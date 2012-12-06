@@ -258,7 +258,7 @@ makeClass("MyClass", /** @class MyClass */ {
     title: "Hello",
     show: function() {
     }
-};
+});
 ```
 
 ### Static members
