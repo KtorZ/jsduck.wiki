@@ -19,12 +19,24 @@ Ext.define("My.Element.Override", {
 
     /** An additional method for Ext.dom.Element */
     blowUp: function() {
-        // amazing graphics manipulation code here
     }
 };
 ```
 
 The `blowUp` method will be moved over to `Ext.dom.Element` and the `My.Element.Override` class itself will be discarded from documentation. Though the method will get a small note saying that it originates from an override named `My.Element.Override`. If the `Ext.dom.Element` already has a `blowUp` method, then the documentation from the override will be appended to the docs of that method.
+
+Additionally JSDuck detects the `Ext.override` construct:
+
+```javascript
+/** */
+Ext.override(Ext.dom.Element, {
+    /**
+     * An additional method for Ext.dom.Element
+     */
+    blowUp: function() {
+    }
+});
+```
 
 ## Explicit use of `@override` tag
 
@@ -35,7 +47,7 @@ However, if you're not using Ext.define to create the override, you need to use 
  * @class My.Element.Override
  * @override Ext.dom.Element
  */
-Ext.override(Ext.dom.Element, {
+Ext.apply(Ext.dom.Element.prototype, {
     /**
      * An additional method for Ext.dom.Element
      */
@@ -45,13 +57,17 @@ Ext.override(Ext.dom.Element, {
 });
 ```
 
-Note that you need to use `@class` tag and give some kind of name for your override. The name won't show up anywhere in the docs, but Ext JS 4 requires overrides to have a name. The problem is that the above code is not really an Ext JS 4 override - it simply overrides a method within a class, but it doesn't create a separate override-class.  Therefore it's usually better to just use a `@class` tag - all members will then simply be added to that class:
+The `@class` tag is used to give a name for the override. If you don't care about the name, just leave it off and JSDuck will create an anonymous override for you.
+
+## Alternative documentation of overrides using `@class`
+
+Istead of documenting an actual override you could just use an `@class` tag - all members will then simply be added to that class:
 
 ```javascript
 /**
  * @class Ext.dom.Element
  */
-Ext.override(Ext.dom.Element, {
+Ext.apply(Ext.dom.Element.prototype, {
     /**
      * An additional method for Ext.dom.Element
      */
@@ -61,4 +77,4 @@ Ext.override(Ext.dom.Element, {
 });
 ```
 
-The only problem is, that this only works for adding new members to a class. If you override an existing method, JSDuck will complain about duplicate members in class - in that case you need to go back and still use the `@override` tag.
+But the drawback is that this only works for adding new members to a class. If you override an existing method, JSDuck will complain about duplicate members in class - in that case you need to go back and still use the `@override` tag.
