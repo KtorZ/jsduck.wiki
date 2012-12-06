@@ -27,6 +27,19 @@ See [@param][] for further details on documenting event parameters.
 
 ## Auto-detection
 
+The `@event` tag is completely auto-detected when the doc-comment is followed by `this.fireEvent()` call:
+
+```javascript
+/**
+ * Fired when element is clicked on.
+ * @param {Ext.Component} this
+ * @param {String} value
+ */
+this.fireEvent("click", this, value);
+```
+
+The parameters still need to be documented explicitly, but `@event` tag won't be needed.
+
 Event name is auto-detected when doc-comment with `@event` is followed by a string:
 
 ```javascript
@@ -51,7 +64,7 @@ this.addEvents({
 });
 ```
 
-But the `@event` tag itself can never be left off entirely.
+But in both cases the `@event` tag itself can't be left off - JSDuck won't otherwise understand that it's dealing with an event.
 
 ## Ext4 event options
 
