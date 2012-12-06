@@ -1,4 +1,4 @@
-#### 4.5.0 - Caching improvements and style fixes. (December 6th, 2012)
+#### 4.5.0 - Improved `@class` and `@override`. (December 6th, 2012)
   - Avoid waiting for fonts.google.com to load before the rest of the docs app.
   - Improve loading speed of class docs.
   - Ignore all builtin JS error classes in type definitions.
