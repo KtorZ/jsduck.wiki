@@ -1,3 +1,16 @@
+#### 4.5.0 - Caching improvements and style fixes. (December 6th, 2012)
+  - Avoid waiting for fonts.google.com to load before the rest of the docs app.
+  - Improve loading speed of class docs.
+  - Ignore all builtin JS error classes in type definitions.
+  - Allow use of `@class` before object literal to document all the literal members as members of the class.
+  - Much improved handling of `@override` tag.
+  - Auto-detection of event name when `this.fireEvent("foo", ...)` syntax used.
+  - Print warnings for unsupported `@tags`.
+  - `--ext-namespaces` now also effects detection of `Ext.extend`, `Ext.override` and `Ext.emptyFn`.
+  - Allow wildcard `*` in `--external` option to ignore a whole namespace.
+  - Allow negative numbers in type definitions.
+  - Fix dependency from therubyracer gem (the newest version fails to compile).
+
 #### 4.4.1 - Caching improvements and style fixes. (November 20th, 2012)
   - Improve caching of JSDuck resources.
   - Various small style fixes.
