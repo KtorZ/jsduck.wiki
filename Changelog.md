@@ -1,3 +1,7 @@
+#### 4.5.1 - Improved `@class` and `@override`. (December 7th, 2012)
+  - Render stars behind new classes in categories view.
+  - Fix documentation after `@throws` getting duplicated.
+
 #### 4.5.0 - Improved `@class` and `@override`. (December 6th, 2012)
   - Print warnings for unsupported `@tags`.
   - Allow use of `@class` before object literal to document all the literal members as members of the class.
