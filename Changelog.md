@@ -1,4 +1,4 @@
-#### 4.5.1 - Improved `@class` and `@override`. (December 7th, 2012)
+#### 4.5.1 - Highlighting of new classes in categories view. (December 7th, 2012)
   - Render stars behind new classes in categories view.
   - Fix documentation after `@throws` getting duplicated.
 
