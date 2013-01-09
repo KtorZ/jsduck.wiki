@@ -1,3 +1,15 @@
+#### 4.6.0 - Auto-closing of unclosed HTML tags. (January 9th, 2013)
+  - Automatically close unclosed HTML tags and print warnings.
+  - New option `--ignore-html=TAG` to allow custom tags to remain unclosed.
+  - Remove restriction of only WebKit browsers when using `--touch-examples-ui` option.
+  - Show title text on loading screen (instead of hard-coded "Sencha Docs").
+  - Fix `@return` info going missing when no return type specified.
+  - Fix image paths in nested guides.
+  - Escape HTML in bogus type definitions.
+  - Improve parsing of string in default values and type definitions.
+  - Improve wording of 404 page.
+  - Improve checking for circular dependencies.
+
 #### 4.5.1 - Highlighting of new classes in categories view. (December 7th, 2012)
   - Render stars behind new classes in categories view.
   - Fix documentation after `@throws` getting duplicated.
