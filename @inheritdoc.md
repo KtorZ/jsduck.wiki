@@ -39,7 +39,7 @@ Another common use of `@inheritdoc` is defining an alias for some method. For ex
 Ext.each = Ext.Array.each
 ```
 
-Or you can reference a member from the correct class:
+Or you can reference a member from the current class:
 
 ```javascript
 /**
