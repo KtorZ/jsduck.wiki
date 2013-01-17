@@ -1,3 +1,9 @@
+#### 4.6.1 - Bugfixes and ECMAScript 5 docs (January 17th, 2013)
+  - Allow Markdown files to be used with `--welcome` option.
+  - Avoid flickering of the search results dropdown when search fails.
+  - Ignore hidden members when counting of new members in classes overview page.
+  - Include ECMAScript 5 methods to the docs created with `--builtin-classes` option.
+
 #### 4.6.0 - Auto-closing of unclosed HTML tags. (January 9th, 2013)
   - Automatically close unclosed HTML tags and print warnings.
   - New option `--ignore-html=TAG` to allow custom tags to remain unclosed.
