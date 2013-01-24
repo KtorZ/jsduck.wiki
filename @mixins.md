@@ -24,7 +24,7 @@ This tag is auto-detected when class comment is right above `Ext.define` which c
  * Base class for all Ext components.
  */
 Ext.define("Ext.Component", {
-    uses: [
+    mixins: [
         "Ext.util.Observable",
         "Ext.util.Renderable"
     ]
@@ -38,7 +38,7 @@ Defining mixins with object literal is also supported (keys are ignored):
  * Base class for all Ext components.
  */
 Ext.define("Ext.Component", {
-    uses: {
+    mixins: {
         observable: "Ext.util.Observable",
         renderable: "Ext.util.Renderable"
     }
