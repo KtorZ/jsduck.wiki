@@ -2,5 +2,5 @@ The upcoming JSDuck 5.0 brings a brand new custom tags system. It's much more fl
 
 TO BE WRITTEN...
 
-[old]: hhttps://github.com/senchalabs/jsduck/wiki/Custom-Tags-(old)
+[old]: https://github.com/senchalabs/jsduck/wiki/Custom-Tags-(old)
 
