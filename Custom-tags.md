@@ -36,8 +36,11 @@ Because boolean tag is such a common pattern, there is a special [BooleanTag][] 
 
 - `@key` defines a name of a tag to detect inside doc-comments.
 - `@signature` defines the labels to display in final documentation.
+  The following screenshot should clarify the effects of this:
 
+![Screenshot of @constant tag rendering](images/constant.png)
 
+As you can see the `:long` field defines the longer label to display after member name, and `:short` is for the label in dropdown menu.
 
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-Tags-(old)
 [Tag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/tag.rb
