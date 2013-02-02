@@ -8,17 +8,37 @@ But don't be scared of Ruby. We'll start off with simple boolean tags, that even
 
 ## Boolean tags
 
+Let's define a `@constant` tag, which we could use within property documentation to label it as an unchangeable value. For example:
+
+```js
+/**
+ * Acceleration of objects in Earth's gravitational field.
+ * @constant
+ */
+var acceleration = 9.80665;
+```
+
+We call such tags *boolean tags* because they either exist inside a doc-comment or not. And here's how to implement it:
+
 ```ruby
 require "jsduck/tag/boolean_tag"
 
-class Protected < JsDuck::Tag::BooleanTag
+class Constant < JsDuck::Tag::BooleanTag
   def initialize
-    @key = :protected
-    @signature = {:long => "protected", :short => "PRO"}
+    @key = :constant
+    @signature = {:long => "constant", :short => "const"}
     super
   end
 end
 ```
 
+Because boolean tag is such a common pattern, there is a special [BooleanTag][] class that we can extend. Inside the class we define an `initialize` method (a constructor in Ruby world), define some member variables and call the superclass method to do some additional setup.
+
+- `@key` defines a name of a tag to detect inside doc-comments.
+- `@signature` defines the labels to display in final documentation.
+
+
+
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-Tags-(old)
 [Tag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/tag.rb
+[BooleanTag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/boolean_tag.rb
