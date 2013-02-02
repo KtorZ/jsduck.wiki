@@ -42,6 +42,40 @@ Because boolean tag is such a common pattern, there is a special [BooleanTag][] 
 
 As you can see the `:long` field defines the longer label to display after member name, and `:short` is for the label in dropdown menu.
 
+## Some HTML output
+
+But maybe just the label "constant" isn't quite enough. Let's add a little descriptive text to each constant property, to make things extra clear.
+
+For this we need to implement a `to_html` method on our tag class, and define an `@html_position` variable to mark the spot where we would like our HTML to be injected:
+
+```ruby
+require "jsduck/tag/boolean_tag"
+
+class Constant < JsDuck::Tag::BooleanTag
+  def initialize
+    @key = :constant
+    @signature = {:long => "constant", :short => "const"}
+    @html_position = POS_DEFAULT + 0.1
+    super
+  end
+
+  def to_html(context)
+    "<div class='signature-box'>
+      <p>This is a constant value. Don't change it!</p>
+    </div>"
+  end
+end
+```
+
+Inside the `to_html` method we just return some static HTML. The `signature-box` CSS class will create a nice rounded border around our text message.  `to_html` also takes a parameter, but we'll ignore it for now.
+
+The `@html_position` is a more interesting beast.  The [JsDuck::Tag::Tag][Tag] class defines `POS_*` constants for all the builtin tags.  When defining a custom tag, we want its HTML to be positioned relative to the builtin tags.  So we reference the `POS_DEFAULT` which defines the position of a "Defaults to:" text and add a small number to it to have our tag be positioned after it.
+
+The result will look as follows:
+
+![Screenshot of @constant tag rendering with text](images/constant-text.png)
+
+
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-Tags-(old)
 [Tag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/tag.rb
 [BooleanTag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/boolean_tag.rb
