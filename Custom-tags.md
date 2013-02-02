@@ -75,6 +75,43 @@ The result will look as follows:
 
 ![Screenshot of @constant tag rendering with text](images/constant-text.png)
 
+## Single-line tags
+
+```ruby
+require "jsduck/tag/tag"
+
+class See < JsDuck::Tag
+  def initialize
+    @key = :see
+    @pattern = "see"
+    @html_position = POS_DOC + 0.1
+  end
+
+  def parse_doc(p)
+    {
+      :tagname => :see,
+      :href => p.hw.match(/.*$/),
+    }
+  end
+
+  def process_doc(h, tags, pos)
+    h[:see] = tags.map {|t| t[:href] }
+  end
+
+  def format(h, formatter)
+    h[:see] = h[:see].map {|link| formatter.format("{@link "+link+"}") }
+  end
+
+  def to_html(h)
+    [
+      "<h2>See also:</h2>\n",
+      "<ul>",
+      h[:see].map {|link| "<li>"+link+"</li>" },
+      "</ul>"
+    ].flatten.join
+  end
+end
+```
 
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-Tags-(old)
 [Tag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/tag.rb
