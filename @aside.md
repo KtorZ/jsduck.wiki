@@ -40,7 +40,7 @@ And given that guides.json and videos.json contain the following entries:
 
 The documentation of Ext.Class will display the following blocks of additional info:
 
-![Screenshot demonstrating @aside](https://github.com/senchalabs/jsduck/raw/master/opt/aside.png)
+![Screenshot demonstrating @aside](images/aside.png)
 
 See the [Advanced Usage guide][adv] for more details on guides, videos, and examples config files.
 
