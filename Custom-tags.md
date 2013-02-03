@@ -25,7 +25,7 @@ require "jsduck/tag/boolean_tag"
 
 class Constant < JsDuck::Tag::BooleanTag
   def initialize
-    @key = :constant
+    @pattern = "constant"
     @signature = {:long => "constant", :short => "const"}
     super
   end
@@ -34,7 +34,7 @@ end
 
 Because boolean tag is such a common pattern, there is a special [BooleanTag][] class that we can extend. Inside the class we define an `initialize` method (a constructor in Ruby world), define some member variables and call the superclass method to do some additional setup.
 
-- `@key` defines a name of a tag to detect inside doc-comments.
+- `@pattern` defines a name of a tag to detect inside doc-comments.
 - `@signature` defines the labels to display in final documentation.
   The following screenshot should clarify the effects of this:
 
@@ -53,7 +53,7 @@ require "jsduck/tag/boolean_tag"
 
 class Constant < JsDuck::Tag::BooleanTag
   def initialize
-    @key = :constant
+    @pattern = "constant"
     @signature = {:long => "constant", :short => "const"}
     @html_position = POS_DEFAULT + 0.1
     super
