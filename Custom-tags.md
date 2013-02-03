@@ -77,10 +77,40 @@ The result will look as follows:
 
 ## Single-line tags
 
+Now lets implement a `@see` tag for creating a list of see-also
+links. This tag will work much like the `{@link}` tag, but does not
+require curly braces. Like this:
+
+```js
+    /**
+     * Shows the component.
+     * @see My.Class#hide
+     * @see My.Class#setVisible
+     */
+    show: function() {
+```
+
+This time we will inherit our tag class directly from
+[JsDuck::Tag::Tag][Tag]:
+
 ```ruby
 require "jsduck/tag/tag"
 
-class See < JsDuck::Tag
+class See < JsDuck::Tag::Tag
+  def initialize
+    @key = :see
+    @pattern = "see"
+    @html_position = POS_DOC + 0.1
+  end
+end
+```
+
+Final:
+
+```ruby
+require "jsduck/tag/tag"
+
+class See < JsDuck::Tag::Tag
   def initialize
     @key = :see
     @pattern = "see"
