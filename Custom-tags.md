@@ -91,19 +91,35 @@ require curly braces. Like this:
 ```
 
 This time we will inherit our tag class directly from
-[JsDuck::Tag::Tag][Tag]:
+[JsDuck::Tag::Tag][Tag], and we'll need to implement a method to parse
+the text after the `@see` tag:
 
 ```ruby
 require "jsduck/tag/tag"
 
 class See < JsDuck::Tag::Tag
   def initialize
-    @key = :see
     @pattern = "see"
     @html_position = POS_DOC + 0.1
   end
+
+  def parse_doc(parser)
+    link = parser.match(/.*$/)
+    return { :tagname => :see, :href => link }
+  end
 end
 ```
+
+The `parse_doc` method gets passed a `parser` object on which various
+methods can be invoked to do the actual parsing. It should return a
+hash with data it gathered through parsing.
+
+The `match` method tries to match the given regular expression at the
+current scan pointer position. When it succeeds, it returns the
+matching string and advances the scan pointer.
+
+For our first attempt we just match until the end of line, and save
+the result in :href field inside the hash that we return.
 
 Final:
 
