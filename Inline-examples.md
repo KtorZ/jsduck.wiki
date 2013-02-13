@@ -17,14 +17,29 @@ by adding an @example tag at the beginning of a code block (must also be indente
 These are useful for demoing visible components.  The code should be stand-alone
 and render the component into document body.
 
-To make the inline examples work, you have to create an `extjs-build/` directory
-inside the JSDuck output directory. For start, just copy over the full ExtJS SDK
-download:
+## Ext JS examples
 
+To make the inline examples of the Ext JS framework documentation work, you have
+to create an `extjs-build/` directory inside the JSDuck output directory. So after
+running JSDuck to generate the docs, just copy over the full Ext JS SDK download:
+
+    $ jsduck /myproject/src --output=jsduck-output
     $ cp -r ext-4.0.7/ jsduck-output/extjs-build
 
 With this in place, the inline examples iframe can load ext-all.js and ext-all.css
-from there. That's how the default eg-iframe.html file looks like:
+from there.
+
+## Examples for your own custom components
+
+The above setup only works for the Ext JS builtin components. To be able to run
+examples of your own components you need to also include the code for all these
+components and reference all the needed resources from an HTML that JSDuck uses
+for running the examples.
+
+Grab the [eg-iframe.html][] from JSDuck repository and add additional `<script>`
+tags to load your additional code. For example:
+
+[eg-iframe.html]: https://github.com/senchalabs/jsduck/blob/master/template/eg-iframe.html
 
 ```html
     <!DOCTYPE html>
@@ -36,6 +51,9 @@ from there. That's how the default eg-iframe.html file looks like:
         <script type="text/javascript" src="extjs-build/ext-all.js"></script>
         <link rel="stylesheet" type="text/css" href="extjs-build/resources/css/ext-all.css">
      
+        <!-- My custom components -->
+        <script type="text/javascript" src="my-app/all.js"></script>
+
         <script type="text/javascript">
             function loadInlineExample(code, options, callback) {
                 try {
@@ -54,10 +72,17 @@ from there. That's how the default eg-iframe.html file looks like:
     </html>
 ```
 
-You can create a modified version of this file and pass it to JSDuck through `--eg-iframe`
-option. The file will then be copied to the directory you specified by `--output` option.
-Instead of the default `extjs-build/` dir, you can place the source files to any other
-directory and modify the `<script>` and `<link>` tags in eg-iframe.html to point to these.
+Then pass this file to JSDuck through `--eg-iframe` option. The file will be copied to
+the directory you specified by `--output` option. In addition to the `extjs-build/` dir,
+you need to place all your additional scripts where the `eg-iframe.html` file can load them.
+
+So the whole process would go something like this:
+
+    $ jsduck /myproject/src --output=jsduck-output --eg-iframe=my-iframe.html
+    $ cp -r ext-4.1.3/ jsduck-output/extjs-build
+    $ cp -r /myproject/all.js jsduck-output/my-app
+
+## @example tag parameters
 
 When the live example is activated the `loadInlineExample` function is called with
 the source code of the example, callback function, and an options object which will
@@ -65,13 +90,14 @@ contain options written after the @example tag:
 
     @example preview small frame
 
-In the case of above example you will receive the following options object:
+In the case of above example the following options object gets passed to
+`loadInlineExample`:
 
     {preview: true, small: true, frame: true}
 
 Of these the `preview` option is special - it will start up the example in live
 preview mode (otherwise it starts in code editor mode). For any other options it's
-up to your code inside the iframe of what to do with them.
+up to your code inside the `iframe.html` to decide what to do.
 
 The callback function is to notify the Docs app whether running of example succeeded
 or failed.  This is only required when you want to run examples in batch mode
