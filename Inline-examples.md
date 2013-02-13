@@ -52,7 +52,7 @@ tags to load your additional code. For example:
         <link rel="stylesheet" type="text/css" href="extjs-build/resources/css/ext-all.css">
      
         <!-- My custom components -->
-        <script type="text/javascript" src="my-app/all.js"></script>
+        <script type="text/javascript" src="my-app-all.js"></script>
 
         <script type="text/javascript">
             function loadInlineExample(code, options, callback) {
@@ -80,7 +80,7 @@ So the whole process would go something like this:
 
     $ jsduck /myproject/src --output=jsduck-output --eg-iframe=my-iframe.html
     $ cp -r ext-4.1.3/ jsduck-output/extjs-build
-    $ cp -r /myproject/all.js jsduck-output/my-app
+    $ cp /myproject/all.js jsduck-output/my-app-all.js
 
 ## @example tag parameters
 
