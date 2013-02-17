@@ -3,7 +3,7 @@ Synopsis:
     @throws
     Some description...
 
-    @return {Type}
+    @throws {Type}
     Some description...
 
 Documents exceptions thrown by [method][@method]. Exception type defaults to `Object`. Multiple `@throws` tags can be used to document multiple possible exceptions.
