@@ -1,4 +1,4 @@
-The upcoming JSDuck 4.0 brings a brand new custom tags system. It's
+The upcoming JSDuck 5.0 brings a brand new custom tags system. It's
 much more flexible and powerful than the [old system introduced in
 JSDuck 3.0][old], but it's not backwards compatible.
 
