@@ -60,14 +60,14 @@ class Constant < JsDuck::Tag::BooleanTag
   end
 
   def to_html(context)
-    "<div class='signature-box'>
+    "<div class='rounded-box'>
       <p>This is a constant value. Don't change it!</p>
     </div>"
   end
 end
 ```
 
-Inside the `to_html` method we just return some static HTML. The `signature-box` CSS class will create a nice rounded border around our text message.  `to_html` also takes a parameter, but we'll ignore it for now.
+Inside the `to_html` method we just return some static HTML. The `rounded-box` CSS class will create a nice rounded border around our text message.  `to_html` also takes a parameter, but we'll ignore it for now.
 
 The `@html_position` is a more interesting beast.  The [JsDuck::Tag::Tag][Tag] class defines `POS_*` constants for all the builtin tags.  When defining a custom tag, we want its HTML to be positioned relative to the builtin tags.  So we reference the `POS_DEFAULT` which defines the position of a "Defaults to:" text and add a small number to it to have our tag be positioned after it.
 
@@ -128,7 +128,7 @@ require "jsduck/tag/tag"
 
 class See < JsDuck::Tag::Tag
   def initialize
-    @key = :see
+    @tagname = :see
     @pattern = "see"
     @html_position = POS_DOC + 0.1
   end
