@@ -252,7 +252,8 @@ otherwise we would get a tag that simply gets ignored.
 
 The hash must contain a `:tagname` field which must match up with the
 `@tagname` field we define in constructor.  Anything else inside this
-hash is our custom data we store there for later processing.
+hash is our custom data we store there for later processing - which in
+our case is just all the text that followed the `@license` tag.
 
 
 
