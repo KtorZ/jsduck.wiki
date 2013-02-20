@@ -154,87 +154,107 @@ The result will have a touch of orange, just as expected:
 
 ## Single-line tags
 
-Now lets implement a `@see` tag for creating a list of see-also
-links. This tag will work much like the `{@link}` tag, but does not
-require curly braces. Like this:
+Now lets implement a `@license` tag to describe how we license our
+software. It should take as a parameter the name of the license:
 
 ```js
-    /**
-     * Shows the component.
-     * @see My.Class#hide
-     * @see My.Class#setVisible
-     */
-    show: function() {
+/**
+ * @class My.Class
+ * An example class.
+ * @license GNU General Public License v3
+ * @license MIT License
+ */
 ```
 
-This time we will inherit our tag class directly from
-[JsDuck::Tag::Tag][Tag], and we'll need to implement a method to parse
-the text after the `@see` tag:
+And here's an implementation for that:
 
 ```ruby
 require "jsduck/tag/tag"
 
-class See < JsDuck::Tag::Tag
+class License < JsDuck::Tag::Tag
   def initialize
-    @pattern = "see"
+    @tagname = :license
+    @pattern = "license"
     @html_position = POS_DOC + 0.1
   end
 
-  def parse_doc(parser)
-    link = parser.match(/.*$/)
-    return { :tagname => :see, :href => link }
+  def parse_doc(scanner)
+    text = scanner.match(/.*$/)
+    return { :tagname => :license, :text => text }
+  end
+
+  def process_doc(context, license_tags, position)
+    context[:license] = license_tags.map {|tag| tag[:text] }
+  end
+
+  def to_html(context)
+    licenses = context[:license].map {|license| "<b>#{license}</b>" }.join(" and ")
+    <<-EOHTML
+      <p>This software is licensed under: #{licenses}.</p>
+    EOHTML
   end
 end
 ```
 
-The `parse_doc` method gets passed a `parser` object on which various
-methods can be invoked to do the actual parsing. It should return a
-hash with data it gathered through parsing.
+There's quite a lot of stuff in here, so lets go over it all
+step-by-step.
 
-The `match` method tries to match the given regular expression at the
-current scan pointer position. When it succeeds, it returns the
-matching string and advances the scan pointer.
+First thing to note is that this time we inherit our tag class from
+[JsDuck::Tag::Tag][Tag].  Previously we extended `BooleanTag`, which
+in turn extended the `JsDuck::Tag::Tag` and performed a simple parsing
+and processing behind the scenes.  This time around we implement our
+own `parse_doc` and `process_doc` methods.
 
-For our first attempt we just match until the end of line, and save
-the result in :href field inside the hash that we return.
+`parse_doc` gets called every time the parser encounters our
+`@license` tag inside a doc-comment.  It swallows the tag itself and
+then passes control over to `parse_doc` to parse anything after the
+tag.
 
-Final:
+`parse_doc` gets passed an instance of
+[JsDuck::Doc::Scanner][Scanner], which it must use to perform the
+parsing.  This Scanner is similar to Ruby builtin [StringScanner][],
+it remembers the position of a *scan pointer* (a position inside the
+string we're parsing).  The scanning itself is a process of advancing
+the scan pointer through the string a small step at a time.
 
-```ruby
-require "jsduck/tag/tag"
+Let's visualize how this works.  Here's the state of the Scanner at
+the time `parse_doc` gets called.
 
-class See < JsDuck::Tag::Tag
-  def initialize
-    @tagname = :see
-    @pattern = "see"
-    @html_position = POS_DOC + 0.1
-  end
+    * @license GNU General Public License v3
+               ^
 
-  def parse_doc(p)
-    {
-      :tagname => :see,
-      :href => p.hw.match(/.*$/),
-    }
-  end
+The scan pointer (denoted as `^`) has stopped at the beginning of the
+word `"GNU"`.  At that point we could look ahead to see what's coming,
+e.g. we could check if we're starting to parse a GNU license:
 
-  def process_doc(h, tags, pos)
-    h[:see] = tags.map {|t| t[:href] }
-  end
+    scanner.look(/GNU/)   # --> true
 
-  def format(h, formatter)
-    h[:see] = h[:see].map {|link| formatter.format("{@link "+link+"}") }
-  end
+The `look` method performs a simple regex match starting at the
+position of our scan pointer, returning true when the regex matches.
+But just looking doesn't advance the scan pointer, that's what the
+`match` method is for:
 
-  def to_html(h)
-    [
-      "<h2>See also:</h2>\n",
-      "<ul>",
-      h[:see].map {|link| "<li>"+link+"</li>" },
-      "</ul>"
-    ].flatten.join
-  end
-end
-```
+    scanner.match(/.*$/)  # --> "GNU General Public License v3"
+
+`match` returns the actual string matching the regex and advances scan
+pointer to the position where the match ended:
+
+    * @license GNU General Public License v3
+                                            ^
+
+The [Scanner][] class contains a bunch of other useful methods for
+parsing the docs, but `look` and `match` are really at the core of it,
+and for our `@license` tag purposes we have done enough of parsing and
+successfully extracted the name of the license.
+
+At this point we need to return a hash with our gathered data -
+otherwise we would get a tag that simply gets ignored.
+
+The hash must contain a `:tagname` field which must match up with the
+`@tagname` field we define in constructor.  Anything else inside this
+hash is our custom data we store there for later processing.
+
+
 
 ## Custom member types
 
@@ -256,3 +276,5 @@ TODO...
 [Tag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/tag.rb
 [BooleanTag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/boolean_tag.rb
 [heredoc]: http://en.wikibooks.org/wiki/Ruby_Programming/Here_documents
+[Scanner]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/doc/scanner.rb
+[StringScanner]: http://ruby-doc.org/stdlib-1.9.2/libdoc/strscan/rdoc/StringScanner.html
