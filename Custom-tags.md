@@ -215,54 +215,21 @@ own `parse_doc` and `process_doc` methods.
 ```
 
 `parse_doc` gets called every time the parser encounters our
-`@license` tag inside a doc-comment.  It swallows the tag itself and
-then passes control over to `parse_doc` to parse anything after the
-tag.
+`@license` tag inside a doc-comment.  JSDuck parses the name of the
+tag by itself and then passes control over to `parse_doc` to parse
+anything after the tag name, passing in an instance of
+[JsDuck::Doc::Scanner][Scanner] on which we call the `match` method
+with a regex to extract all the text following the tag up to the end
+of line.
 
-`parse_doc` gets passed an instance of
-[JsDuck::Doc::Scanner][Scanner], which it must use to perform the
-parsing.  This Scanner is similar to Ruby builtin [StringScanner][],
-it remembers the position of a *scan pointer* (a position inside the
-string we're parsing).  The scanning itself is a process of advancing
-the scan pointer through the string a small step at a time.
+For our purposes we have now done enough of parsing and successfully
+extracted the name of the license.
 
-Let's visualize how this works.  Here's the state of the Scanner at
-the time `parse_doc` gets called.
-
-    * @license GNU General Public License v3
-               ^
-
-The scan pointer (denoted as `^`) has stopped at the beginning of the
-word `"GNU"`.  At that point we could look ahead to see what's coming,
-e.g. we could check if we're starting to parse a GNU license:
-
-    scanner.look(/GNU/)   # --> true
-
-The `look` method performs a simple regex match starting at the
-position of our scan pointer, returning true when the regex matches.
-But just looking doesn't advance the scan pointer, that's what the
-`match` method is for:
-
-    scanner.match(/.*$/)  # --> "GNU General Public License v3"
-
-`match` returns the actual string matching the regex and advances scan
-pointer to the position where the match ended:
-
-    * @license GNU General Public License v3
-                                            ^
-
-The [Scanner][] class contains a bunch of other useful methods for
-parsing the docs, but `look` and `match` are really at the core of it,
-and for our `@license` tag purposes we have done enough of parsing and
-successfully extracted the name of the license.
-
-At this point we need to return a hash with our gathered data -
-otherwise we would get a tag that simply gets ignored.
-
-The hash must contain a `:tagname` field which must match up with the
-`@tagname` field we define in constructor.  Anything else inside this
-hash is our custom data we store there for later processing - which in
-our case is just all the text that followed the `@license` tag.
+At this point we need to return a hash with our extracted data. The
+hash must contain a `:tagname` field which must match up with the
+`@tagname` variable we defined in `initialize`.  Anything else inside
+this hash is our custom data we store there for later processing -
+which in our case is just the name of the license.
 
 ### Processing
 
@@ -309,6 +276,56 @@ HTML.
 The result of this all will look as follows:
 
 ![Screenshot of @license tag rendering](images/license-01.png)
+
+
+## More about parsing
+
+TODO...
+
+`parse_doc` gets passed an instance of
+[JsDuck::Doc::Scanner][Scanner], which it must use to perform the
+parsing.  This Scanner is similar to Ruby builtin [StringScanner][],
+it remembers the position of a *scan pointer* (a position inside the
+string we're parsing).  The scanning itself is a process of advancing
+the scan pointer through the string a small step at a time.
+
+Let's visualize how this works.  Here's the state of the Scanner at
+the time `parse_doc` gets called.
+
+    * @license GNU General Public License v3
+               ^
+
+The scan pointer (denoted as `^`) has stopped at the beginning of the
+word `"GNU"`.  At that point we could look ahead to see what's coming,
+e.g. we could check if we're starting to parse a GNU license:
+
+    scanner.look(/GNU/)   # --> true
+
+The `look` method performs a simple regex match starting at the
+position of our scan pointer, returning true when the regex matches.
+But just looking doesn't advance the scan pointer, that's what the
+`match` method is for:
+
+    scanner.match(/.*$/)  # --> "GNU General Public License v3"
+
+`match` returns the actual string matching the regex and advances scan
+pointer to the position where the match ended:
+
+    * @license GNU General Public License v3
+                                            ^
+
+The [Scanner][] class contains a bunch of other useful methods for
+parsing the docs, but `look` and `match` are really at the core of it,
+and for our `@license` tag purposes we have done enough of parsing and
+successfully extracted the name of the license.
+
+At this point we need to return a hash with our gathered data -
+otherwise we would get a tag that simply gets ignored.
+
+The hash must contain a `:tagname` field which must match up with the
+`@tagname` field we define in constructor.  Anything else inside this
+hash is our custom data we store there for later processing - which in
+our case is just all the text that followed the `@license` tag.
 
 
 ## Custom member types
