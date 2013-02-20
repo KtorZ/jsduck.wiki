@@ -17,12 +17,8 @@ Overview of a bit more ad-hoc and experimental features:
 
 Customizing JSDuck:
 
-- [[Custom tags]] - The simplest way to add new functionality is to
-  implement a custom tag. JSDuck supports loading custom tag
-  definitions on the fly, without you having to fork JSDuck.
-
-- [[Hacking]] - If you really want to get down and dirty, this is the
-  guide for you.
+- [[Custom tags]] - The simplest way to add new functionality to JSDuck.
+- [[Hacking]] - If you really want to get down and dirty.
 
 And a few more important resources:
 
