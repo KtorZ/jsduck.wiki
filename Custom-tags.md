@@ -205,7 +205,14 @@ in turn extended the `JsDuck::Tag::Tag` and performed a simple parsing
 and processing behind the scenes.  This time around we implement our
 own `parse_doc` and `process_doc` methods.
 
-### Method parse_doc
+### Parsing
+
+```ruby
+  def parse_doc(scanner)
+    text = scanner.match(/.*$/)
+    return { :tagname => :license, :text => text }
+  end
+```
 
 `parse_doc` gets called every time the parser encounters our
 `@license` tag inside a doc-comment.  It swallows the tag itself and
@@ -257,7 +264,52 @@ The hash must contain a `:tagname` field which must match up with the
 hash is our custom data we store there for later processing - which in
 our case is just all the text that followed the `@license` tag.
 
-### Method process_doc
+### Processing
+
+```ruby
+  def process_doc(context, license_tags, position)
+    context[:license] = license_tags.map {|tag| tag[:text] }
+  end
+```
+
+The hashes returned by `parse_doc` within one doc-comment get grouped
+together by the `:tagname` we specified and passed to `process_doc`.
+In our example case the value of `license_tags` parameter will be the
+following:
+
+    [
+        {:tagname => :license, :text => "GNU General Public License"},
+        {:tagname => :license, :text => "MIT License"},
+    ]
+
+The task of the `process_doc` method is to do any additional
+processing on this data and save it into the `context` hash (usually
+under the same key as our `:tagname`). In our case we just extract the
+names of our licenses.
+
+The third `position` parameter contains file name and line number,
+which can be used for error reporting.
+
+### HTML output
+
+```ruby
+  def to_html(context)
+    licenses = context[:license].map {|license| "<b>#{license}</b>" }.join(" and ")
+    <<-EOHTML
+      <p>This software is licensed under: #{licenses}.</p>
+    EOHTML
+  end
+```
+
+This time inside `to_html` we make use of the `context` parameter,
+which is the same `context` that we modified in `process_doc`.  So we
+just take the value we saved under `:license` key and turn it into
+HTML.
+
+The result of this all will look as follows:
+
+![Screenshot of @license tag rendering](images/license-01.png)
+
 
 ## Custom member types
 
