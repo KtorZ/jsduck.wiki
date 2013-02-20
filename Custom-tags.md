@@ -78,6 +78,6 @@ unchangable values. For example:
 var ACCELERATION = 9.80665;
 ```
 
-[old]: https://github.com/senchalabs/jsduck/wiki/Custom-Tags-(old)
+[old]: https://github.com/senchalabs/jsduck/wiki/Custom-tags/7f5c32e568eab9edc8e3365e935bcb836cb11f1d
 [Scanner]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/doc/scanner.rb
 [StringScanner]: http://ruby-doc.org/stdlib-1.9.2/libdoc/strscan/rdoc/StringScanner.html
