@@ -15,6 +15,15 @@ Overview of a bit more ad-hoc and experimental features:
 - [[Videos]] - Creating the videos page.
 - [[Examples]] - Creating the examples page.
 
+Customizing JSDuck:
+
+- [[Custom tags]] - The simplest way to add new functionality is to
+  implement a custom tag. JSDuck supports loading custom tag
+  definitions on the fly, without you having to fork JSDuck.
+
+- [[Hacking]] - If you really want to get down and dirty, this is the
+  guide for you.
+
 And a few more important resources:
 
 - [[FAQ]] - Read this before submitting bugs.
@@ -82,20 +91,6 @@ Also for the inline tags:
 Various tags use `{TypeDefinitions}`, the syntax for these is described here:
 
 - [[Type Definitions]]
-
-
-## Customizing JSDuck
-
-Not enough? Want to make JSDuck do more for you?
-
-- [[Custom tags]] - The simplest way to add new functionality is to
-  implement a custom tag. JSDuck supports loading custom tag
-  definitions on the fly, without you having to fork JSDuck.
-
-- [[Hacking]] - If you really want to get down and dirty, this is the
-  guide for you.
-
-
 
 
 [cross-references]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
