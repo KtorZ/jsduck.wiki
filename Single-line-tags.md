@@ -44,10 +44,11 @@ There's quite a lot of stuff in here, so lets go over it all
 step-by-step.
 
 First thing to note is that this time we inherit our tag class from
-[JsDuck::Tag::Tag][Tag].  Previously we extended `BooleanTag`, which
-in turn extended the `JsDuck::Tag::Tag` and performed a simple parsing
-and processing behind the scenes.  This time around we implement our
-own `parse_doc` and `process_doc` methods.
+[JsDuck::Tag::Tag][Tag].  In [[previous chapter|Boolean tags]] we
+extended [BooleanTag][], which in turn extended the `JsDuck::Tag::Tag`
+and performed a simple parsing and processing behind the scenes.  This
+time around we implement our own `parse_doc` and `process_doc`
+methods.
 
 ## Parsing
 
@@ -120,3 +121,7 @@ HTML.
 The result of this all will look as follows:
 
 ![Screenshot of @license tag rendering](images/license-01.png)
+
+[Tag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/tag.rb
+[BooleanTag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/boolean_tag.rb
+[Scanner]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/doc/scanner.rb
