@@ -148,7 +148,7 @@ In `to_html` we wrap our paragraph inside a div with two class names:
 - `inner-box` is a class we make up by ourselves to add some
   additional styles on top of what `rounded-box` provides.
 
-The result will orange, just as expected:
+The result will have a touch of orange, just as expected:
 
 ![Screenshot of @inner tag rendering with styles](images/inner-03.png)
 
