@@ -13,8 +13,8 @@ that even a monkey can implement.
 
 ## Boolean tags
 
-Let's define an `@inner` tag, which we could use label methods which
-can't be accessed outside of class. For example:
+Let's define an `@inner` tag, which we could use to label methods
+which can't be accessed outside of class. For example:
 
 ```js
 /**
