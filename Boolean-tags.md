@@ -1,4 +1,4 @@
-We'll start our tutorial with a boolean tag, that even a monkey can implement.
+We'll start our tutorial with the simplest of all - a boolean tag.
 
 ## Basics
 
