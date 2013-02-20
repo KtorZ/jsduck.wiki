@@ -205,6 +205,8 @@ in turn extended the `JsDuck::Tag::Tag` and performed a simple parsing
 and processing behind the scenes.  This time around we implement our
 own `parse_doc` and `process_doc` methods.
 
+### Method parse_doc
+
 `parse_doc` gets called every time the parser encounters our
 `@license` tag inside a doc-comment.  It swallows the tag itself and
 then passes control over to `parse_doc` to parse anything after the
@@ -255,7 +257,7 @@ The hash must contain a `:tagname` field which must match up with the
 hash is our custom data we store there for later processing - which in
 our case is just all the text that followed the `@license` tag.
 
-
+### Method process_doc
 
 ## Custom member types
 
