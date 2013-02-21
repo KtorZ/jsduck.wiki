@@ -26,7 +26,7 @@ extend it.  For example:
 
 An implementation for this is quite simple:
 
-```
+```ruby
 require "jsduck/tag/tag"
 
 class Hook < JsDuck::Tag::Tag
