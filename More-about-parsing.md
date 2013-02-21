@@ -16,8 +16,32 @@ there are two core methods:
 - `look(regex)` does all the same, except it doesn't advance the scan
   pointer, so it's use is to look ahead.
 
-Let's visualize how scanning works.  Here's the state of the Scanner
-at the time `parse_doc` gets called.
+Let's visualize how scanning works with an example of parsing an @author
+tag that can either take a name or e-mail address plus a name:
+
+    * @author <john@example.com> John Doe
+    * @author Code Monkey
+
+Here's a `parse_doc` method for parsing this tag:
+
+```ruby
+def parse_doc(scanner)
+  if scanner.look(/</)
+    scanner.match(/</)
+    email = scanner.match(/\w+@\w+(\.\w+)+/)
+    scanner.match(/>/)
+    scanner.hw
+  end
+  name = scanner.match(/.*$/)
+
+  return { :tagname => :author, :name => name, :email => email }
+end
+```
+
+Let's step through it while it's parsing the first line of our
+example code.
+
+Here's the state of the Scanner at the time `parse_doc` gets called.
 
 ```ruby
                                             # @author |<john@example.com> John Doe
@@ -66,29 +90,11 @@ be anything, so we just match up to the end of a line:
 name = scanner.match(/.*$/)              # @author <john@example.com> John Doe|
 ```
 
-Putting it all together we get the following `parse_doc` method:
+Finally we return all the extracted values:
 
 ```ruby
-def parse_doc(scanner)
-  if scanner.look(/</)
-    scanner.match(/</)
-    email = scanner.match(/\w+@\w+(\.\w+)+/)
-    scanner.match(/>/)
-    scanner.hw
-  end
-  name = scanner.match(/.*$/)
-
-  return { :tagname => :author, :name => name, :email => email }
-end
+  return { :tagname => :author, :name => "John Doe", :email => "john@example.com" }
 ```
-
-This will be able to parse an `@author` tag with an optional e-mail
-address:
-
-    * @author Ken Thompson
-    * @author <rms@gnu.org> Richard Stallman
-
-
 
 [Scanner]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/doc/scanner.rb
 [StringScanner]: http://ruby-doc.org/stdlib-1.9.2/libdoc/strscan/rdoc/StringScanner.html
