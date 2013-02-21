@@ -1,6 +1,6 @@
 Continuing our @inner tag implementation from [[previous chapter|Boolean tags]],
-maybe just the label "inner" isn't quite enough. Let's add a little
-descriptive text to each inner method, to make things extra clear.
+let's add a little descriptive text to each inner method, to make
+things extra clear.
 
 For this we need to implement a `to_html` method on our tag class, and
 define an `@html_position` variable to mark the spot where we would
