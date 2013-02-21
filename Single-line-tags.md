@@ -68,7 +68,8 @@ with a regex to extract all the text following the tag up to the end
 of line.
 
 For our purposes we have now done enough of parsing and successfully
-extracted the name of the license.
+extracted the name of the license. (See [[More about parsing]] for
+a deeper look at the Scanner object.)
 
 At this point we need to return a hash with our extracted data. The
 hash must contain a `:tagname` field which must match up with the
