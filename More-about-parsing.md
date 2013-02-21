@@ -19,76 +19,52 @@ there are two core methods:
 Let's visualize how scanning works.  Here's the state of the Scanner
 at the time `parse_doc` gets called.
 
-    * @author <john@example.com> John Doe
-              ^
+```ruby
+                                          # @author |<john@example.com> John Doe
+```
 
-The scan pointer (denoted as `^`) has stopped at the first
+The scan pointer (denoted as `|`) has stopped at the first
 non-whitespace character after the name of the tag.  At that point we
 could look ahead to see what's coming.  Say, we could check if we're
 at the beginning of an e-mail address block:
 
 ```ruby
-    if scanner.look(/</)
-        # parse-email
+if scanner.look(/</)                      # @author |<john@example.com> John Doe
 ```
 
 If so, we want to extract the e-mail address. But first lets match the
 `<` char which we want to exclude from our e-mail address:
 
 ```ruby
-    scanner.match(/</)
+scanner.match(/</)                        # @author <|john@example.com> John Doe
 ```
 
-The scan pointer has now moved forward a step:
-
-    * @author <john@example.com> John Doe
-               ^
-
-Now we can match the e-mail address itself and store it to a variable:
+The scan pointer has now moved forward a step, and now we can match
+the e-mail address itself and store it to a variable:
 
 ```ruby
-    email = scanner.match(/\w+@\w+(\.\w+)+/)
+email = scanner.match(/\w+@\w+(\.\w+)+/)  # @author <john@example.com|> John Doe
 ```
 
-Advancing the scan-pointer even further along:
-
-    * @author <john@example.com> John Doe
-                               ^
-
-Finally we skip the closing `>`:
+Then we skip the closing `>`:
 
 ```ruby
-    scanner.match(/>/)
+scanner.match(/>/)                        # @author <john@example.com>| John Doe
 ```
 
-Moving our scan pointer again:
-
-    * @author <john@example.com> John Doe
-                                ^
-
-And finally let's skip the whitespace after it using `hw` method of
-Scanner to skip just the horizontal whitespace:
+And let's also skip the whitespace using `hw` method of Scanner to
+skip just the horizontal whitespace:
 
 ```ruby
-    scanner.hw
+scanner.hw                                # @author <john@example.com>| John Doe
 ```
-
-Our scan pointer ending at:
-
-    * @author <john@example.com> John Doe
-                                 ^
 
 From here on we just want to match the name of the author, which could
 be anything, so we just match up to the end of a line:
 
 ```ruby
-    name = scanner.match(/.*$/)
+name = scanner.match(/.*$/)              # @author <john@example.com> John Doe|
 ```
-
-Moving our scan pointer to the finish:
-
-    * @author <john@example.com> John Doe
-                                         ^
 
 Putting it all together we get a `parse_doc` method for an `@author`
 tag which is followed by an optional e-mail address and name of the
