@@ -13,6 +13,7 @@ of tags that even a monkey can implement.
 
 * [[Boolean tags]]
 * [[Single-line tags]]
+* [[Multi-line tags]]
 
 TODO...
 
