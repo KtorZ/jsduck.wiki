@@ -1,5 +1,6 @@
-To support Markdown we can implement a `format` method in our
-License tag class (from [[previous chapter|Multi-line tags]]):
+To support Markdown in the License tag class we created in
+[[previous chapter|Multi-line tags]] we can implement a `format`
+method:
 
 ```ruby
   def format(context, formatter)
