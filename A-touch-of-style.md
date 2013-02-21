@@ -50,4 +50,8 @@ The result will have a touch of orange, just as expected:
 
 ![Screenshot of @inner tag rendering with styles](images/inner-03.png)
 
+To be frank, not the greatest artwork really. I'm sure you can do better.
+Go on, hack that CSS, make it shine. Then come back and read the next
+chapter were we go [[beyond boolean tags|Single-line tags]].
+
 [heredoc]: http://en.wikibooks.org/wiki/Ruby_Programming/Here_documents
