@@ -20,7 +20,7 @@ Let's visualize how scanning works.  Here's the state of the Scanner
 at the time `parse_doc` gets called.
 
 ```ruby
-                                          # @author |<john@example.com> John Doe
+                                            # @author |<john@example.com> John Doe
 ```
 
 The scan pointer (denoted as `|`) has stopped at the first
