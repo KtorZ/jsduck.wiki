@@ -66,9 +66,7 @@ be anything, so we just match up to the end of a line:
 name = scanner.match(/.*$/)              # @author <john@example.com> John Doe|
 ```
 
-Putting it all together we get a `parse_doc` method for an `@author`
-tag which is followed by an optional e-mail address and name of the
-author:
+Putting it all together we get the following `parse_doc` method:
 
 ```ruby
 def parse_doc(scanner)
@@ -83,6 +81,14 @@ def parse_doc(scanner)
   return { :tagname => :author, :name => name, :email => email }
 end
 ```
+
+This will be able to parse an `@author` tag with an optional e-mail
+address:
+
+    * @author Ken Thompson
+    * @author <rms@gnu.org> Richard Stallman
+
+
 
 [Scanner]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/doc/scanner.rb
 [StringScanner]: http://ruby-doc.org/stdlib-1.9.2/libdoc/strscan/rdoc/StringScanner.html
