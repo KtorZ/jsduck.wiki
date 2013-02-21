@@ -1,6 +1,6 @@
 In [[previous chapter|Single-line tags]] we only took a glance at the
-`parse_doc` method, here we take a deeper look at the [Scanner][] object,
-that gets passed to the `parse_doc` method.
+`parse_doc` method, here we take a deeper look at the [Scanner][] object
+which is passed to the `parse_doc` method.
 
 The Scanner is similar to Ruby builtin [StringScanner][],
 it remembers the position of a *scan pointer* (a position inside the
