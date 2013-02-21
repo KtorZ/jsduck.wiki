@@ -27,13 +27,17 @@ non-whitespace character after the name of the tag.  At that point we
 could look ahead to see what's coming.  Say, we could check if we're
 at the beginning of an e-mail address block:
 
+```ruby
     if scanner.look(/</)
         # parse-email
+```
 
 If so, we want to extract the e-mail address. But first lets match the
 `<` char which we want to exclude from our e-mail address:
 
+```ruby
     scanner.match(/</)
+```
 
 The scan pointer has now moved forward a step:
 
@@ -42,7 +46,9 @@ The scan pointer has now moved forward a step:
 
 Now we can match the e-mail address itself and store it to a variable:
 
+```ruby
     email = scanner.match(/\w+@\w+(\.\w+)+/)
+```
 
 Advancing the scan-pointer even further along:
 
@@ -51,7 +57,9 @@ Advancing the scan-pointer even further along:
 
 Finally we skip the closing `>`:
 
+```ruby
     scanner.match(/>/)
+```
 
 Moving our scan pointer again:
 
@@ -61,7 +69,9 @@ Moving our scan pointer again:
 And finally let's skip the whitespace after it using `hw` method of
 Scanner to skip just the horizontal whitespace:
 
+```ruby
     scanner.hw
+```
 
 Our scan pointer ending at:
 
@@ -71,7 +81,9 @@ Our scan pointer ending at:
 From here on we just want to match the name of the author, which could
 be anything, so we just match up to the end of a line:
 
+```ruby
     name = scanner.match(/.*$/)
+```
 
 Moving our scan pointer to the finish:
 
