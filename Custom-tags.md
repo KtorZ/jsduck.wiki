@@ -18,21 +18,6 @@ of tags that even a monkey can implement.
       * [[More about parsing]]
   * [[Multi-line tags]]
       * [[Markdown formatting]]
-
-TODO...
-
-## Custom member types
-
-Let's define a `@constant` tag. It should work pretty much like
-`@property`, but with the semantic difference of documenting
-unchangable values. For example:
-
-```js
-/**
- * Acceleration of objects in Earth's gravitational field.
- * @constant
- */
-var ACCELERATION = 9.80665;
-```
+  * [[Custom member types]]
 
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-tags/7f5c32e568eab9edc8e3365e935bcb836cb11f1d
