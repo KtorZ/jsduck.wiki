@@ -37,3 +37,8 @@ right after it.
 The result will look as follows:
 
 ![Screenshot of @inner tag rendering with text](images/inner-02.png)
+
+The above results looks quite lame though.  There's just this gray
+label and line of text that's indistinguishable from the rest of the
+documentation.  In [[next chapter|A touch of style]] we spice things
+up with some CSS.
