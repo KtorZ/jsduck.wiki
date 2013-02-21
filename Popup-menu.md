@@ -1,6 +1,8 @@
+Official Sencha docs have a menu for jumping between the docs of different products and versions:
+
 ![Screenshot of popup menu in ExtJS docs](images/popup-menu.png)
 
-Code:
+This is currently a hidden hackish feature of JSDuck. But as it's there, you might as well use it if you want to. To make the menu appear you need to inject a bit of JavaScript into the JSDuck output:
 
     $ jsduck --body-html="<script type='text/javascript'>
           Docs.otherProducts = [
