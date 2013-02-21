@@ -14,6 +14,7 @@ Overview of a bit more ad-hoc and experimental features:
 - [[Welcome page]] - Adding an index page for the generated docs.
 - [[Videos]] - Creating the videos page.
 - [[Examples]] - Creating the examples page.
+- [[Popup menu]] - Menu for navigating between different documentation projects.
 
 Customizing JSDuck:
 
