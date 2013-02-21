@@ -11,11 +11,12 @@ that implements the tag. Then load the class into JSDuck using the
 But don't be scared of Ruby. We'll start off with the very simplest
 of tags that even a monkey can implement.
 
-* [[Boolean tags]]
-* [[HTML output]]
-* [[A touch of style]]
-* [[Single-line tags]]
-* [[Multi-line tags]]
+  * [[Boolean tags]]
+      * [[HTML output]]
+      * [[A touch of style]]
+  * [[Single-line tags]]
+  * [[Multi-line tags]]
+      * [[Markdown formatting]]
 
 TODO...
 
