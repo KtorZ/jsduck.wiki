@@ -37,7 +37,7 @@ class Hook < JsDuck::Tag::Tag
       :name => :hook,
       :category => :method_like,
       :title => "Hooks",
-      :position => MEMBER_POS_EVENT + 0.1,
+      :position => MEMBER_POS_CFG - 0.1,
     }
   end
 
@@ -60,15 +60,19 @@ The thing that turns this tag into a new member type is the setting of
 specify our chosen `:category`, and set a few rendering options.
 
 `:position` defines the ordering of member sections in the final
-page. Here we position hooks right after events. The title is shown at
-the top of each members section and is also used as a title for
-toolbar button.
+page. Here we position hooks at the very top - before configs. The
+title is shown at the top of each members section and is also used as
+a title for toolbar button.
 
 `parse_doc` and `process_doc` are fairly trivial.  We parse the name
 of the hook using builtin `scanner.ident` method, and assign the value
 to `:name` field in `context` hash.  The `:name` field is a special
 field that every member type must have - it gets further processed
 internally for JSDuck.
+
+The result will look like this:
+
+![Screenshot of custom hook member type](images/hook-01.png)
 
 ## Property-like members
 
