@@ -76,15 +76,68 @@ The result will look like this:
 
 ## Property-like members
 
-Let's define a `@constant` tag. It should work pretty much like
-`@property`, but with the semantic difference of documenting
-unchangable values. For example:
+Now let's tackle a property-like member type. We'll define a
+`@constant` tag which indeed will work just like a `@property`, but
+with the semantic difference of documenting unchangable values. For
+example:
 
 ```js
 /**
- * @constant
+ * @constant {Number} [GRAVITY=9.80665]
  * Acceleration of objects in Earth's gravitational field.
  */
-var ACCELERATION = 9.80665;
 ```
 
+That's really exactly the same syntax that builtin `@cfg` and
+`@property` use.  Here's our implementation:
+
+```ruby
+require "jsduck/tag/tag"
+
+class Constant < JsDuck::Tag::Tag
+  def initialize
+    @tagname = :constant
+    @pattern = "constant"
+    @member_type = {
+      :name => :constant,
+      :category => :property_like,
+      :title => "Constants",
+      :position => MEMBER_POS_CFG - 0.1,
+    }
+  end
+
+  def parse_doc(scanner)
+    scanner.standard_tag({:tagname => :constant, :type => true, :name => true})
+  end
+
+  def process_doc(h, tags, pos)
+    p = tags[0]
+    h[:name] = p[:name]
+    h[:type] = p[:type]
+    h[:default] = p[:default]
+  end
+
+end
+```
+
+Now, instead of implementing all the complex parsing logic for
+extracting the type, name and value, we simply reuse the builtin
+mechanism form parsing such tags by calling the `scanner.standard_tag`
+method, which will parse the type and name parts of our tag and return
+the following hash:
+
+```ruby
+{
+  :tagname => :constant,
+  :type => "Number",
+  :name => "GRAVITY",
+  :default => "9.80665"
+}
+```
+
+In `process_doc` we assign those values separately to the `context`
+hash and JSDuck will already know how to treat them.
+
+The result looks like this:
+
+![Screenshot of custom constant member type](images/constant-01.png)
