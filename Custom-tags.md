@@ -2,6 +2,10 @@ The upcoming JSDuck 5.0 brings a brand new custom tags system. It's
 much more flexible and powerful than the [old system introduced in
 JSDuck 3.0][old], but it's not backwards compatible.
 
+To install the 5.0 beta:
+
+    $ gem install jsduck --pre
+
 To introduce a new `@tag`, you'll need to write a Ruby class
 that implements the tag. Then load the class into JSDuck using the
 `--tags` option:
