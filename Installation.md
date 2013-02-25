@@ -4,7 +4,7 @@ The standard way to install on most platforms is to just install the jsduck gem:
 
 ## Windows
 
-For **Windows** users out there, there's two main options.
+For **Windows** users out there, there are two main options.
 
 - [Download the single exe file with everything bundled together][exe] (simple).
 - Install Ruby and then the JSDuck gem (read forward).
