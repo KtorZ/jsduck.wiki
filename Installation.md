@@ -28,6 +28,11 @@ and place into the `bin` directory of your Ruby installation (other
 dirs that are on your PATH can work too, but I've found this to be the
 most sensible place to put it).
 
+Similarly the latest **rdiscount** fails to build on Windows. Install an
+older version manually:
+
+    > gem install rdiscount -v 1.6.8
+
 Finally you're ready to install JSDuck:
 
     > gem install jsduck
