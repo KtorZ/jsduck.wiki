@@ -1,4 +1,7 @@
-#### 4.6.2 - Improve `{@img}` and HTML auto-correction (Februrary 25th, 2013)
+#### 5.0.0 beta - New custom tags system (February 25th, 2013)
+  - See [[Custom tags]] guide in wiki for more.
+
+#### 4.6.2 - Improve `{@img}` and HTML auto-correction (February 25th, 2013)
   - Add width and height attributes to expanded `{@img}` tags.
   - Report bad `{@img}` links in guides.
   - Handle excessive close tags in HTML auto-correction.
