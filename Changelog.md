@@ -1,3 +1,13 @@
+#### 4.6.2 - Improve `{@img}` and HTML auto-correction (Februrary 25th, 2013)
+  - Add width and height attributes to expanded `{@img}` tags.
+  - Report bad `{@img}` links in guides.
+  - Handle excessive close tags in HTML auto-correction.
+  - Remove min-width constraints from Docs app.
+  - Improve class name auto-detection (previously only certain classnames got detected).
+  - Fix crash when auto-detecting anonymous function.
+  - Fix method docs of builtin Date class.
+  - Fix corner case when handling indented code.
+
 #### 4.6.1 - Bugfixes and ECMAScript 5 docs (January 17th, 2013)
   - Allow Markdown files to be used with `--welcome` option.
   - Avoid flickering of the search results dropdown when search fails.
