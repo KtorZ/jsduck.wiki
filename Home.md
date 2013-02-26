@@ -3,6 +3,7 @@ JavaScript frameworks.
 
 ## Guides
 
+- [[Installation]] - Help on installing JSDuck.
 - [[Introduction to JSDuck|Guide]] - Overview of the main features. Start here.
 - [[Categories]] - List your classes in a systematic manner.
 - [[Guides]] - Write guides and tutorials in addition to API documentation.
