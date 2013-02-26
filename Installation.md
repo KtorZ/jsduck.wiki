@@ -20,10 +20,10 @@ The Ruby 1.8 that comes with OS X can work fine, however some users have reporte
 
 For **Windows** users out there, there are two main options.
 
-- [Download the single exe file with everything bundled together][exe] (simple).
-- Install Ruby and then the JSDuck gem (read forward).
+- [Download the single exe file with everything bundled together][downloads] (simple).
+- Install Ruby and then the JSDuck gem (read forward, but be brave).
 
-To install JSDuck through rubygems, you first need Ruby.
+To install JSDuck through gem, you first need Ruby.
 
 Grab the latest **Ruby installer** from [rubyinstaller.org][]. Run it and make sure Ruby executable gets added to your `PATH`.
 
@@ -47,11 +47,16 @@ older version manually:
 
     > gem install rdiscount -v 1.6.8
 
-Finally you're ready to install JSDuck:
+Then go and download a special [JSDuck windows gem][downloads] and install it:
 
-    > gem install jsduck
+    > gem install jsduck-4.6.2.win.gem
 
-[exe]: https://sourceforge.net/projects/jsduck/files/
+If this all worked, then go buy yourself a beer, you really deserve it after making through all this hassle. I'd by you one by myself when I met you in person. You are my hero.
+
+But if you failed, I'm really-really sorry that the Windows installation is such a pain. Go [file a bug report][bugs] and I'll try to help you out.
+
+[downloads]: https://sourceforge.net/projects/jsduck/files/
 [rubyinstaller.org]: http://rubyinstaller.org/downloads/
 [installation instructions]: https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
 [rubyracer]: https://github.com/stereobooster/therubyracer/downloads
+[bugs]: https://github.com/senchalabs/jsduck/issues
