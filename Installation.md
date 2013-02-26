@@ -53,7 +53,9 @@ Then go and download a special [JSDuck windows gem][downloads] and install it:
 
 If this all worked, then go buy yourself a beer, you really deserve it after making through all this hassle. I'd by you one by myself when I met you in person. You are my hero.
 
-But if you failed, I'm really-really sorry that the Windows installation is such a pain. Go [file a bug report][bugs] and I'll try to help you out.
+## Problems?
+
+If you the install still didn't succeed don't blame yourself. Go [file a bug report][bugs] and I'll try to help you out.
 
 [downloads]: https://sourceforge.net/projects/jsduck/files/
 [rubyinstaller.org]: http://rubyinstaller.org/downloads/
