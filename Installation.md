@@ -55,7 +55,7 @@ If this all worked, then go buy yourself a beer, you really deserve it after mak
 
 ## Problems?
 
-If you the install still didn't succeed don't blame yourself. Go [file a bug report][bugs] and I'll try to help you out.
+If the install still didn't succeed don't blame yourself. Go [file a bug report][bugs] and I'll try to help you out.
 
 [downloads]: https://sourceforge.net/projects/jsduck/files/
 [rubyinstaller.org]: http://rubyinstaller.org/downloads/
