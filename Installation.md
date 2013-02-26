@@ -2,6 +2,20 @@ The standard way to install on most platforms is to just install the jsduck gem:
 
     $ gem install jsduck
 
+## Linux
+
+If you encounter errors during gem installation, you may need to install the header files for compiling extension modules for Ruby 1.9. For Debian systems you'll need the `ruby1.9-dev` package. For Red Hat / CentOS / Fedora use the `ruby-devel` package.
+
+## Mac OS X
+
+You need a C/C++ compiler in your system to compile some of the JSDuck dependencies. The simplest route is to install the [Xcode command line tools][xcode] from App store (you don't need the full Xcode, just command line tools will suffice). Or you could try installing [GCC][] instead.
+
+The Ruby 1.8 that comes with OS X can work fine, however some users have reported problems with it and have found a solution in upgrading to Ruby 1.9 using [RVM][].
+
+[xcode]: https://developer.apple.com/xcode/
+[GCC]: https://github.com/kennethreitz/osx-gcc-installer
+[RVM]: https://rvm.io/
+
 ## Windows
 
 For **Windows** users out there, there are two main options.
