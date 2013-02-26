@@ -89,12 +89,10 @@ Happy hacking.
 
 ## Working on Windows
 
-First get yourself some Ruby. For example visit rubyinstaller.org and grab the latest installer from the [download page][]. Run it and make sure Ruby executable gets added to your `PATH`. You also need to install the development kit to be able to build native extensions - download it from the same site, then follow the [installation instructions][] (be careful when using the self-extracting exe - if you don't give it a new directory name, it will unpack all files to the current directory, which you probably don't want).
+Follow the [[Installation]] guide to install JSDuck through rubygems - this way you get Ruby and all the JSDuck dependencies.
 
 If you don't yet have git, get [Git for Windows][wingit] first. Then continue with the main hacking guide at the top of the page.
 
-[download page]: http://rubyinstaller.org/downloads/
-[installation instructions]: https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
 [wingit]: http://msysgit.github.com/
 
 ## Building the gem file
