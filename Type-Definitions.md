@@ -9,14 +9,17 @@ This list covers what you can do with the basic syntax:
 - `{"blah"}` - a string value "blah".
 - `{42}` - a number value 42.
 - `{Ext.Element}` - a single Ext.Element.
+- `{Ext.Element/Object}` - a single Ext.Element or plain object
 - `{String[]}` - array of strings.
 - `{String[][]}` - 2D array of strings.
 - `{Boolean/"top"/"bottom"}` - either boolean, or String "top" or "bottom".
-- `{Boolean...}` - variable number of boolean arguments.
+- `{String...}` - variable number of string arguments.
 
 These of course can be combined. For example:
 
 - `{String[]/Number[]...}` - variable number of string or number arrays.
+
+Multiple types can be separated by either a slash (`/`) or a pipe (`|`). Whichever you choose, be consistent within your project.
 
 ## Google Closure Compiler Type Expressions
 
@@ -61,4 +64,4 @@ and for few DOM types:
 
 To make JSDuck ignore some other type names use `--external=Foo,Bar,...`
 
-To document a variable that can be of any type whatsoever, use the `Mixed` type. But try to keep its use to the minimum, always prefer the `{Foo/Bar/Baz}` syntax to list possible types.
+To document a variable that can be of any type whatsoever, use the `Mixed` type. But try to keep its use to the minimum, always prefer the `{Foo/Bar/Baz}` or `{Foo|Bar|Baz}` syntax to list possible types.
