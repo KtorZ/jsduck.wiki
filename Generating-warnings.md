@@ -47,7 +47,7 @@ We can print the same kind of warning inside `process_doc` in pretty much the sa
 def process_doc(context, license_tags, position)
   context[:license] = license_tags.map do |tag|
     if tag[:text].length == 0
-        JsDuck::Logger.warn(nil, "@license expects a name as argument", position)
+      JsDuck::Logger.warn(nil, "@license expects a name as argument", position)
     end
     tag[:text]
   end
@@ -60,10 +60,8 @@ In `to_html` method no `position` parameter gets passed in, but the position is 
 
 ```ruby
 def to_html(context)
-  if context[:license].any? {|license| license[:name].length == 0 }
-    position = context[:files][0]
-    JsDuck::Logger.warn(nil, "@license expects a name as argument", position)
-  end
+  position = context[:files][0]
+  JsDuck::Logger.warn(nil, "Hey, you're using a @license tag", position)
 
   licenses = context[:license].map {|license| "<b>#{license}</b>" }.join(" and ")
   <<-EOHTML
