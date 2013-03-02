@@ -72,5 +72,19 @@ end
 
 Documentation of a class can be merged together from several `/** @class */` doc-comments. That's why the `context[:files]` is an array of the positions of all those merged doc-comments. This kind of code is quite rare though, and no such merging happens for class members. So normally it's good enough to just take the first position out of this array and ignore the rest.
 
+## Warnings inside format
+
+Just like in `to_html` we take the position information from `context` parameter:
+
+```ruby
+def to_html(context, formatter)
+  position = context[:files][0]
+  JsDuck::Logger.warn(nil, "Hey, you're using a @license tag", position)
+
+  context[:license].each {|license| formatter.format(license[:text]) }
+end
+```
+
+
 [warn]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/logger.rb#L100
 
