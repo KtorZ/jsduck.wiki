@@ -12,6 +12,12 @@ You need a C/C++ compiler in your system to compile some of the JSDuck dependenc
 
 The Ruby 1.8 that comes with OS X can work fine, however some users have reported problems with it and have found a solution in upgrading to Ruby 1.9 using [RVM][].
 
+If you install Ruby 1.9, use this command:
+
+    rvm install 1.9.3 --with-gcc=gcc
+
+See [Cannot compile ruby 1.9.3](http://stackoverflow.com/questions/14592945/cannot-compile-ruby-1-9-3) for more information. 
+
 [xcode]: https://developer.apple.com/xcode/
 [GCC]: https://github.com/kennethreitz/osx-gcc-installer
 [RVM]: https://rvm.io/
