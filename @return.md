@@ -28,7 +28,7 @@ function getUser() {
 
 ## Returning this
 
-Methods always returning `this` should be with [@chainable][].
+Methods always returning `this` should be labeled with [@chainable][].
 
 [@chainable]: https://github.com/senchalabs/jsduck/wiki/@chainable
 
