@@ -1,6 +1,15 @@
 #### 5.0.0 beta - New custom tags system (February 25th, 2013)
   - See [[Custom tags]] guide in wiki for more.
 
+#### 4.7.0 - Make JSDuck runnable outside of Rubygems ecosystem (March 22nd, 2013)
+  - Remove needless `require 'rubygems'` statements from source.
+  - Use ExecJS to allow other JavaScript runtimes besides `therubyracer` (e.g. `nodejs`).
+  - Automatically read config from `jsduck.json` file, if present in current dir.
+  - Add "Open in new window" button to basic (non-touch) examples page.
+  - Add `{DATE}` and `{JSDUCK}` placeholders to `--footer`.
+  - Add `--message` option for displaying prominent warning message in docs.
+  - Add `--debug` option (equivalent of `--template=template --template-links`).
+
 #### 4.6.2 - Improve `{@img}` and HTML auto-correction (February 25th, 2013)
   - Add width and height attributes to expanded `{@img}` tags.
   - Report bad `{@img}` links in guides.
