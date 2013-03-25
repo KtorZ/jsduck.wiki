@@ -1,6 +1,9 @@
 #### 5.0.0 beta - New custom tags system (February 25th, 2013)
   - See [[Custom tags]] guide in wiki for more.
 
+#### 4.7.1 - Fix Guides/Videos/Examples pages in IE 10 (March 25th, 2013)
+  - Fix IE 10 not opening page when guide/video/example icon clicked.
+
 #### 4.7.0 - Make JSDuck runnable outside of Rubygems ecosystem (March 22nd, 2013)
   - Remove needless `require 'rubygems'` statements from source.
   - Use ExecJS to allow other JavaScript runtimes besides `therubyracer` (e.g. `nodejs`).
