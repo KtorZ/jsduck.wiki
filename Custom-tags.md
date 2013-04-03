@@ -23,8 +23,7 @@ of tags that even a monkey can implement.
   * [[Multi-line tags]]
       * [[Markdown formatting]]
   * [[Custom member types]]
-  * Not available in 5.0 beta:
-      * [[Generating warnings]]
-      * [[Overriding built-in tags]]
+  * [[Generating warnings]]
+  * [[Overriding built-in tags]]
 
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-tags/7f5c32e568eab9edc8e3365e935bcb836cb11f1d
