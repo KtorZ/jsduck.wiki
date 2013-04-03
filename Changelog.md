@@ -1,4 +1,4 @@
-## 5.0.0 beta 2 - new export format (March 3rd, 2013)
+#### 5.0.0 beta 2 - new export format (March 3rd, 2013)
   - Export class members as flat list.
   - Remove the following fields from export data: `component`, `subclasses`, `superclasses`, `mixedInto`, `parentMixins`.
   - Lots of improvements to `@inheritdoc` system.
