@@ -25,7 +25,7 @@ tag that can either take a name or e-mail address plus a name:
 Here's a `parse_doc` method for parsing this tag:
 
 ```ruby
-def parse_doc(scanner)
+def parse_doc(scanner, position)
   if scanner.look(/</)
     scanner.match(/</)
     email = scanner.match(/\w+@\w+(\.\w+)+/)
