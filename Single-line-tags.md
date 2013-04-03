@@ -22,7 +22,7 @@ class License < JsDuck::Tag::Tag
     @html_position = POS_DOC + 0.1
   end
 
-  def parse_doc(scanner)
+  def parse_doc(scanner, position)
     text = scanner.match(/.*$/)
     return { :tagname => :license, :text => text }
   end
@@ -53,7 +53,7 @@ methods.
 ## Parsing
 
 ```ruby
-  def parse_doc(scanner)
+  def parse_doc(scanner, position)
     text = scanner.match(/.*$/)
     return { :tagname => :license, :text => text }
   end
@@ -76,6 +76,9 @@ hash must contain a `:tagname` field which must match up with the
 `@tagname` variable we defined in `initialize`.  Anything else inside
 this hash is our custom data we store there for later processing -
 which in our case is just the name of the license.
+
+The second `position` parameter contains file name and line number,
+which can be used for error reporting.
 
 ## Processing
 
