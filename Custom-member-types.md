@@ -41,7 +41,7 @@ class Hook < JsDuck::Tag::Tag
     }
   end
 
-  def parse_doc(scanner)
+  def parse_doc(scanner, position)
     return {
       :tagname => :hook,
       :name => scanner.ident,
@@ -106,7 +106,7 @@ class Constant < JsDuck::Tag::Tag
     }
   end
 
-  def parse_doc(scanner)
+  def parse_doc(scanner, position)
     scanner.standard_tag({:tagname => :constant, :type => true, :name => true})
   end
 
