@@ -49,7 +49,7 @@ class License < JsDuck::Tag::Tag
     @html_position = POS_DOC + 0.1
   end
 
-  def parse_doc(scanner)
+  def parse_doc(scanner, position)
     name = scanner.match(/.*$/)
     return { :tagname => :license, :name => name, :doc => :multiline }
   end
