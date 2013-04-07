@@ -1,6 +1,8 @@
+**NB!** This guide applies to **new JSDuck 5 beta.** For the current stable release see --> **[Old custom tags system][old].**
+
 The upcoming JSDuck 5.0 brings a brand new custom tags system. It's
-much more flexible and powerful than the [old system introduced in
-JSDuck 3.0][old], but it's not backwards compatible.
+much more flexible and powerful than the old system introduced in
+JSDuck 3.0, but it's not backwards compatible.
 
 To install the 5.0 beta:
 
