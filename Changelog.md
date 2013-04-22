@@ -15,6 +15,11 @@
 #### 5.0.0 beta - New custom tags system (February 25th, 2013)
   - See [[Custom tags]] guide in wiki for more.
 
+#### 4.8.0 - New helpful options (April 22nd, 2013)
+  - Add `--color` and `--no-color` to force colorized terminal output.
+  - Add `--warnings-exit-nonzero` to exit JSDuck with non-zero code when warnings present.
+  - Switch to iframe for loading Vimeo videos (the standard code provided by Vimeo).
+
 #### 4.7.1 - Fix Guides/Videos/Examples pages in IE 10 (March 25th, 2013)
   - Fix IE 10 not opening page when guide/video/example icon clicked.
 
