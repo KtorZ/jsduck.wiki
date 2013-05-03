@@ -15,6 +15,10 @@
 #### 5.0.0 beta - New custom tags system (February 25th, 2013)
   - See [[Custom tags]] guide in wiki for more.
 
+#### 4.9.0 - Listing of new classes/members (May 3rd, 2013)
+  - See issue #363 for details of the new feature.
+  - Fix problems with URL-s containing additional parameters.
+
 #### 4.8.0 - New helpful options (April 22nd, 2013)
   - Add `--color` and `--no-color` to force colorized terminal output.
   - Add `--warnings-exit-nonzero` to exit JSDuck with non-zero code when warnings present.
