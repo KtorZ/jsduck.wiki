@@ -109,17 +109,37 @@ But `{@img}` tag should be preferred for local images as JSDuck will warn you ab
 
 ## Links
 
-To reference API classes and members use the {@link} tag as you would inside API docs:
+To reference **API classes and members** use the {@link} tag as you would inside API docs:
 
     See {@link Ext.Panel#title title} config for details.
+
+To link chapters and arbitrary anchors within a guide use simple `#hashfragment` links:
+
+    ## Getting started
+
+    Some intro text in here...
+
+    See the [next chapter](#next-steps), especially the [first step](#first).
+
+    ## Next steps
+
+    Here you go:
+
+    - <a name="first">The first step is to...</a>
+
+All chapter titles are automatically assigned ID-s calculated using the formula: `title.toLowerCase().replace(/\W+/, "-")`
 
 To link other guides, use Markdown links in the form of:
 
     Check out [Class System Guide](#!/guide/class_system) for additional reading.
 
-You can link examples and videos in a similar way.
+To link a section of a another guide include the hashfragment part separated with `-section-`:
 
-For all other links, also use the Markdown links. See the next section for linking to resources inside guide directory.
+    See the [Getting started in Class system guide](#!/guide/class_system-section-getting-started).
+
+Examples and videos can be linked in a similar fashion.
+
+For all other links, also use normal Markdown links. See the next section for linking to resources inside guide directory.
 
 ## Other resources
 
