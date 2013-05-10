@@ -15,6 +15,11 @@
 #### 5.0.0 beta - New custom tags system (February 25th, 2013)
   - See [[Custom tags]] guide in wiki for more.
 
+#### 4.10.0 - Links to named anchors within guides (May 10th, 2013)
+  - Sections in guides can be now referenced with simple `#anchor-name` links.
+  - Experimental `--search-url` and `--search-domain` options for new external guides search.
+  - Add tooltips to tabs to show full classnames.
+
 #### 4.9.0 - Listing of new classes/members (May 3rd, 2013)
   - See issue #363 for details of the new feature.
   - Fix problems with URL-s containing additional parameters.
