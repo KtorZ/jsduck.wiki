@@ -1,20 +1,3 @@
-#### 5.0.0 beta 2 - new export format (March 3rd, 2013)
-  - Export class members as flat list.
-  - Remove the following fields from export data: `component`, `subclasses`, `superclasses`, `mixedInto`, `parentMixins`.
-  - Lots of improvements to `@inheritdoc` system.
-  - Add `@localdoc` tag for non-inheritable documentation.
-  - Lots of improvements to warnings system.
-  - Enabling/disabling of warnings within a specific path.
-  - Print warnings for undocumented parameters.
-  - Add warning type for @tag syntax errors.
-  - Add warning type for repeated @tag.
-  - Add `--css` option.
-  - Allow overriding of builtin tags.
-  - Remove support for old `categories.json` file syntax.
-
-#### 5.0.0 beta - New custom tags system (February 25th, 2013)
-  - See [[Custom tags]] guide in wiki for more.
-
 #### 4.10.0 - Links to named anchors within guides (May 10th, 2013)
   - Sections in guides can be now referenced with simple `#anchor-name` links.
   - Experimental `--search-url` and `--search-domain` options for new external guides search.
@@ -40,6 +23,23 @@
   - Add `{DATE}` and `{JSDUCK}` placeholders to `--footer`.
   - Add `--message` option for displaying prominent warning message in docs.
   - Add `--debug` option (equivalent of `--template=template --template-links`).
+
+#### 5.0.0 beta 2 - new export format (March 3rd, 2013)
+  - Export class members as flat list.
+  - Remove the following fields from export data: `component`, `subclasses`, `superclasses`, `mixedInto`, `parentMixins`.
+  - Lots of improvements to `@inheritdoc` system.
+  - Add `@localdoc` tag for non-inheritable documentation.
+  - Lots of improvements to warnings system.
+  - Enabling/disabling of warnings within a specific path.
+  - Print warnings for undocumented parameters.
+  - Add warning type for @tag syntax errors.
+  - Add warning type for repeated @tag.
+  - Add `--css` option.
+  - Allow overriding of builtin tags.
+  - Remove support for old `categories.json` file syntax.
+
+#### 5.0.0 beta - New custom tags system (February 25th, 2013)
+  - See [[Custom tags]] guide in wiki for more.
 
 #### 4.6.2 - Improve `{@img}` and HTML auto-correction (February 25th, 2013)
   - Add width and height attributes to expanded `{@img}` tags.
