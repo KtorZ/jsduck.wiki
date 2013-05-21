@@ -1,6 +1,6 @@
 #### 4.10.1 - IE10 newlines fix (May 21st, 2013)
   - Upgrade `prettify` lib to fix newlines handling in IE10.
-  - Allow installing JSDuck with therubyracer 0.11.x.
+  - Allow installing JSDuck with `therubyracer` 0.11.x.
   - Print warning for invalid guide name.
 
 #### 4.10.0 - Links to named anchors within guides (May 10th, 2013)
