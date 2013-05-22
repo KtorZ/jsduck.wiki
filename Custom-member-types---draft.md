@@ -17,6 +17,7 @@ An implementation for this is quite simple:
 
 ```ruby
 require "jsduck/tag/member_tag"
+require "jsduck/render/method_signature"
 
 class Hook < JsDuck::Tag::MemberTag
   def initialize
@@ -39,6 +40,9 @@ class Hook < JsDuck::Tag::MemberTag
     context[:name] = hook_tags[0][:name]
   end
 
+  def to_html(method, cls)
+    JsDuck::Render::MethodSignature.render(method, cls)
+  end
 end
 ```
 
@@ -53,6 +57,11 @@ a title for toolbar button.
 `parse_doc` and `process_doc` are fairly trivial.  We parse the name
 of the hook using builtin `scanner.ident` method, and assign the value
 to `:name` field in `context` hash.
+
+`to_html` method is the one responsible for rendering the member signature
+line.  In out case we want to render hooks just like methods, so we
+use the builtin `JsDuck::Render::MethodSignature` class to render it
+just like a method.
 
 The result will look like this:
 
