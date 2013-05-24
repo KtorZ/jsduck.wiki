@@ -1,3 +1,6 @@
+#### 4.10.2 - Regression in guide link handling (May 24th, 2013)
+  - Fix handling of links like `#/guide/myname`.
+
 #### 4.10.1 - IE10 newlines fix (May 21st, 2013)
   - Upgrade `prettify` lib to fix newlines handling in IE10.
   - Allow installing JSDuck with `therubyracer` 0.11.x.
