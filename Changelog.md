@@ -1,3 +1,6 @@
+#### 4.10.3 - Fix XSS issue on error page (May 24th, 2013)
+  - Fix XSS issue allowing JS in URL to be executed on error page.
+
 #### 4.10.2 - Regression in guide link handling (May 24th, 2013)
   - Fix handling of links like `#/guide/myname`.
 
