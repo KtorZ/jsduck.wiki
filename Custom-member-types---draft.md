@@ -26,6 +26,7 @@ class Hook < JsDuck::Tag::MemberTag
     @member_type = {
       :title => "Hooks",
       :position => MEMBER_POS_CFG - 0.1,
+      :icon => File.dirname(__FILE__) + "/hook.png",
     }
   end
 
@@ -54,6 +55,10 @@ page. Here we position hooks at the very top - before configs. The
 title is shown at the top of each members section and is also used as
 a title for toolbar button.
 
+`:icon` defines the icon file to use. It must be a transparent PNG file,
+referenced with an absolute path - calling `File.dirname(__FILE__)`
+gives us the directory where our `Hook` class is defined in.
+
 `parse_doc` and `process_doc` are fairly trivial.  We parse the name
 of the hook using builtin `scanner.ident` method, and assign the value
 to `:name` field in `context` hash.
@@ -66,4 +71,3 @@ just like a method.
 The result will look like this:
 
 ![Screenshot of custom hook member type](images/hook-01.png)
-
