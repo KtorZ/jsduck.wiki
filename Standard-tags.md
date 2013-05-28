@@ -1,9 +1,45 @@
 Often we want to create a tag that uses syntax like this:
 
-    @mytag {Type} name=default
+    @mytag {String/Number} [varname="Hello world"]
 
-That's what we call a standard tag and there's a quick and
-handy way to parse such tags. Best explained with an example.
+We call this a **standard tag** and there's a simple builtin
+way for parsing these: the `scanner.standard_tag` method:
+
+```js
+def parse_doc(scanner, position)
+  scanner.standard_tag({
+    :tagname => :mytag,
+    :type => true,
+    :name => true,
+    :default => true,
+    :optional => true,
+  })
+end
+```
+
+The `:tagname` field is simply returned as is, the rest are
+flags specifying what to parse and return.
+
+- `:type` - parses the type definition in curly brackets.
+- `:name` - parses the member name.
+- `:default` - parses the default value after member name.
+- `:optional` - parses the square brackets around the name and default,
+  returning `true` when they're present and `false` when not.
+
+In the case of our example `scanner.standard_tag` will return
+the following hash:
+
+```ruby
+{
+  :tagname => :mytag,
+  :type => "String/Number",
+  :name => "varname",
+  :default => "Hello world",
+  :optional => true,
+}
+```
+
+## Example
 
 Let's define a `@constant` tag which will work just like a
 `@property`, but with the semantic difference of documenting
@@ -55,23 +91,12 @@ class Constant < JsDuck::Tag::Tag
 end
 ```
 
-Here, instead of implementing all the complex parsing logic for
-extracting the type, name and default value, we simply reuse the
-builtin `scanner.standard_tag` method, which will parse out the
-fields we specify in our configuration, which can contain the
-following:
+The `initialize` should be obvious.
 
-- `:tagname` - the name of the tag itself.
-- `:type` - type definition in curly brackets like `{String/Number}`.
-- `:name` - name of the member.
-- `:default` - default value after the name like `="some string"`.
-- `:optional` - allows name and default value to be wrapped in
-  square brackets like `[myvar=15]`, meaning it's optional.
-
-In the case of our `@constant` tag we specified all the options
-except optionality (constants must always have a value).  When
-parsing our code example, the `standard_tag` method will return
-the following hash:
+In `parse_doc` we leave out the `:optional` flag of
+`scanner.standard_tag` (constants must always have a value).
+So when parsing our example code, our `parse_doc` will
+return the following hash:
 
 ```ruby
 {
