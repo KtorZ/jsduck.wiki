@@ -77,7 +77,7 @@ Documentation of a class can be merged together from several `/** @class */` doc
 Just like in `to_html` we take the position information from `context` parameter:
 
 ```ruby
-def to_html(context, formatter)
+def format(context, formatter)
   position = context[:files][0]
   JsDuck::Logger.warn(nil, "Hey, you're using a @license tag", position)
 
