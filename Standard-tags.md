@@ -20,6 +20,7 @@ Here's our implementation:
 
 ```ruby
 require "jsduck/tag/tag"
+require "cgi"
 
 class Constant < JsDuck::Tag::Tag
   def initialize
@@ -49,7 +50,7 @@ class Constant < JsDuck::Tag::Tag
   end
 
   def to_html(member, cls)
-    member_link(member) + " : " + member[:default]
+    member_link(member) + " : " + CGI.escapeHTML(member[:default])
   end
 end
 ```
@@ -85,6 +86,7 @@ Later in `process_doc` we assign those values separately to the `context`
 hash and JSDuck will already know how to treat them.
 
 Finally in `to_html` we print out the name of our constant and it's
-value, so it looks like this:
+value (which we also escape with Ruby's standard HTML escaping routine),
+so the result looks like this:
 
 ![Screenshot of custom constant member type](images/constant-01.png)
