@@ -32,3 +32,7 @@ on: function() {
     this.addListener.apply(this, arguments);
 }
 ```
+
+Here's what the resulting documentation will look like:
+
+![Screenshot demonstrating @localdoc effect](images/localdoc.png)
