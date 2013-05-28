@@ -26,6 +26,8 @@ of tags that even a monkey can implement.
       * [[Markdown formatting]]
   * [[Custom member types]]
       * [[Custom member types - Draft]]
+      * [[Standard tags]]
+      * [[Auto-detection]]
   * [[Generating warnings]]
   * [[Overriding built-in tags]]
 
