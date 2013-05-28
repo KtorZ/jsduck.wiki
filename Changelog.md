@@ -1,3 +1,10 @@
+#### 5.0.0 beta 3 - New custom member types system (May 28th, 2013)
+  - Redesign of custom member types system
+    (eliminated categories, added icons, improved standard tag parsing).
+  - New `@fires` tag and extensive auto-detection of it.
+  - Refactor of auto-detection code.
+  - Plus all changes in 4.x line.
+
 #### 4.10.3 - Fix XSS issue on error page (May 24th, 2013)
   - Fix XSS issue allowing JS in URL to be executed on error page.
 
