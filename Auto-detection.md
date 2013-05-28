@@ -46,6 +46,7 @@ value:
   :chainable => false,
   :method_calls => nil,
 }
+```
 
 First we pass this data to the superclass method, allowing it detect the name
 and a few other things.  Then we augment the returned data to also include the
