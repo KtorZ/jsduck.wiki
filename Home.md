@@ -48,11 +48,13 @@ Detailed docs for using all the builtin tags:
 - [[@evented]]
 - [[@example|Inline examples]]
 - [[@extends]]
+- [[@fires]] (in 5.x beta)
 - [[@ftype]]
 - [[@hide]]
 - [[@ignore]]
 - [[@inheritable]]
 - [[@inheritdoc]]
+- [[@localdoc]] (in 5.x beta)
 - [[@markdown]]
 - [[@member]]
 - [[@method]]
