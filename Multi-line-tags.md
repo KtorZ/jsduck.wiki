@@ -47,6 +47,7 @@ class License < JsDuck::Tag::Tag
     @tagname = :license
     @pattern = "license"
     @html_position = POS_DOC + 0.1
+    @repeatable = true
   end
 
   def parse_doc(scanner, position)
