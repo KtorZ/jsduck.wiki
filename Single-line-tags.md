@@ -20,6 +20,7 @@ class License < JsDuck::Tag::Tag
     @tagname = :license
     @pattern = "license"
     @html_position = POS_DOC + 0.1
+    @repeatable = true
   end
 
   def parse_doc(scanner, position)
@@ -49,6 +50,9 @@ extended [BooleanTag][], which in turn extended the `JsDuck::Tag::Tag`
 and performed a simple parsing and processing behind the scenes.  This
 time around we implement our own `parse_doc` and `process_doc`
 methods.
+
+We also define `@repeatable = true` to allow multiple @license tags
+to be used inside a single doc-comment.
 
 ## Parsing
 
