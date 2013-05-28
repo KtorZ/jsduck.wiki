@@ -61,6 +61,8 @@ The whole syntax of the reference following the `@inheritdoc` is the same as wit
 
 [@link]: https://github.com/senchalabs/jsduck/wiki/Guide#wiki-cross-references
 
+See also [[@localdoc]] (only available in JSDuck 5.x).
+
 ## Use of @alias as @inheritdoc
 
 Old versions of JSDuck used [@alias][] in place of `@inheritdoc`. Later `@alias` was re-purposed for documenting Ext4 class name aliases. For backwards compatibility the old way is still supported when the following form is used:
