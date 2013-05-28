@@ -60,3 +60,42 @@ auto-detected parameters.
 The result now looks like expected:
 
 ![Screenshot of fully auto-detected hook](images/hook-03.png)
+
+Here's the full code for our improved @hook tag implementation:
+
+```ruby
+require "jsduck/tag/member_tag"
+
+class Hook < JsDuck::Tag::MemberTag
+  def initialize
+    @tagname = :hook
+    @pattern = "hook"
+    @member_type = {
+      :title => "Hooks",
+      :position => MEMBER_POS_CFG - 0.1,
+      :icon => File.dirname(__FILE__) + "/hook.png",
+    }
+  end
+
+  def parse_doc(scanner, position)
+    return {
+      :tagname => :hook,
+      :name => scanner.ident,
+    }
+  end
+
+  def process_doc(context, hook_tags, position)
+    context[:name] = hook_tags[0][:name]
+  end
+
+  def process_code(code)
+    h = super(code)
+    h[:params] = code[:params]
+    h
+  end
+
+  def to_html(hook, cls)
+    member_link(hook) + member_params(hook[:params])
+  end
+end
+```
