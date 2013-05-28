@@ -25,7 +25,7 @@ We get the following output:
 The name of the hook has been auto-detected from the function name.
 That's great, but the parameters are missing. 
 
-## Basic auto-detection
+## Improved auto-detection
 
 We need to enhance the built-in auto-detection to include `:params` field.
 For this we override the `process_code` method:
