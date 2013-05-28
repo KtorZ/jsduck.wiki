@@ -1,6 +1,6 @@
 To change the behavior of existing tags, we can just override their class definitions.
 
-For example we can look at the [Template][] tag class definition and override the #to_html method to put out different markup:
+For example we can look at the [Template][] tag class definition and override the `to_html` method to put out different markup:
 
 [Template]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/template.rb
 
