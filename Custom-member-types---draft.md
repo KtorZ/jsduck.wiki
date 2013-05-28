@@ -41,7 +41,7 @@ class Hook < JsDuck::Tag::MemberTag
   end
 
   def to_html(hook, cls)
-    member_link(hook) + member_params(hook)
+    member_link(hook) + member_params(hook[:params])
   end
 end
 ```
