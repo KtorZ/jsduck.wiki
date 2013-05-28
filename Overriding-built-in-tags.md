@@ -14,7 +14,7 @@ class JsDuck::Tag::Template
 end
 ```
 
-In addition to the #to_html we'd also like to change the `@css` instance variable. We could just override the `initialize` method:
+In addition to the `to_html` we'd also like to change the `@css` instance variable. We could just override the `initialize` method:
 
 ```ruby
 class JsDuck::Tag::Template
