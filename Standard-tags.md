@@ -58,7 +58,7 @@ Here's our implementation:
 require "jsduck/tag/tag"
 require "cgi"
 
-class Constant < JsDuck::Tag::Tag
+class Constant < JsDuck::Tag::MemberTag
   def initialize
     @tagname = :constant
     @pattern = "constant"
