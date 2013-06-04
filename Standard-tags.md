@@ -86,7 +86,7 @@ class Constant < JsDuck::Tag::MemberTag
   end
 
   def to_html(member, cls)
-    member_link(member) + " : " + CGI.escapeHTML(member[:default])
+    member_link(member) + " : " + CGI.escapeHTML(member[:default] || "")
   end
 end
 ```
