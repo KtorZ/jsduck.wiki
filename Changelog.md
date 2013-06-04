@@ -1,3 +1,8 @@
+#### 4.10.4 - Minor bug fixes (June 4th, 2013)
+  - Exclude hidden members and constructors from search data.
+  - Ensure all `@member` tags place a member into a class.
+  - Allow backtick-quoting of `<pre>` tags.
+
 #### 5.0.0 beta 3 - New custom member types system (May 28th, 2013)
   - Redesign of custom member types system
     (eliminated categories, added icons, improved standard tag parsing).
