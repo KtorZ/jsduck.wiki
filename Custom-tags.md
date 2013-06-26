@@ -24,7 +24,7 @@ of tags that even a monkey can implement.
       * [[More about parsing]]
   * [[Multi-line tags]]
       * [[Markdown formatting]]
-  * [[Custom member types]] (in upcoming beta3)
+  * [[Custom member types]]
       * [[Standard tags]]
       * [[Auto-detection]]
   * [[Generating warnings]]
