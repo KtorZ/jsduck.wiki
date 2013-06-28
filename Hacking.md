@@ -6,7 +6,7 @@ create your own fork in github and clone from that):
     $ git clone git://github.com/senchalabs/jsduck.git
 
 The `master` branch is for JSDuck 4.x development. 3.x development is no
-more actively happening.
+longer actively happening.
 
 ## Dependencies
 
