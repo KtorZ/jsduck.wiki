@@ -131,9 +131,9 @@ Please follow the coding style already established in existing Ruby, JavaScript 
 
 Set your editor to trim trailing spaces or do it manually.
 
-In JavaScript use `Ext.Array.forEach` instead of a `for` loop, unless you can demonstrate considerable performance benefit of the latter in particular case. Multiple `var` statements should be preferred to one long `var` at the beginning of a function. And use some linting tool to unsure you have no trailing commas or missing semicolons.
+In JavaScript use `Ext.Array.forEach` instead of a `for` loop, unless you can demonstrate considerable performance benefit of the latter in particular case. Multiple `var` statements should be preferred to one long `var` at the beginning of a function. And use some linting tool to ensure you have no trailing commas or missing semicolons.
 
-Each class and every public method in it must have a doc-comment `/** */`. A public method is any method that is called or meant to be called from outside the class itself. Other methods may be also commented, but if you comment them with doc-comment, include `@private` tag. Also, try to comment your CSS. In Ruby just make sure you document the public methods, use the `private` keyword to distinguish others.
+Each class and every public method in it must have a doc-comment `/** */`. A public method is any method that is called or meant to be called from outside the class itself. Other methods may also be commented, but if you comment them with doc-comment, include `@private` tag. Also, try to comment your CSS. In Ruby just make sure you document the public methods, use the `private` keyword to distinguish others.
 
 Format your commit messages with a well established convention of short summary line + longer description. For example, follow this guide: [A Note About Git Commit Messages][commits]. If you change multiple things, do multiple commits. In general more granular commits are preferred, but if it's just one large change, it's fine having it as one large commit.
 
