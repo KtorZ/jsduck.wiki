@@ -23,6 +23,11 @@ You pass this file to JSDuck using the `--config` option:
 
     $ jsduck --config=myconfig.json
 
+Or you could save it as `jsduck.json` and you'll be able to run
+JSDuck without any options at all when this file is in the current dir:
+
+    $ jsduck
+
 The result is as if you had called JSDuck with the following options:
 
     $ jsduck --title="My personal docs" \
