@@ -14,11 +14,11 @@ JsDuck depends on [json][], [RDiscount][], [parallel][] and [therubyracer][].
 Those you should already have if you have jsduck installed.
 
 In development [Rake][] is used for building, [RSpec][] for tests, [compass][]
-for compiling the stylesheets, and [Sencha SDK tools][sdk-tools] for combining
-JavaScript files. The last one you need to download separately, the first three
-are just a gem-install away:
+for compiling the stylesheets, execjs, rdiscount (requires rdoc 4.0.1), parallel, 
+dimensions and [Sencha SDK tools][sdk-tools] for combining JavaScript files. The last 
+one you need to download separately, the first seven are just a gem-install away:
 
-    $ gem install rake rspec compass
+    $ gem install rake rspec compass execjs rdiscount parallel dimensions
 
 Additionally JSDuck needs the build of Ext JS to be available in `jsduck/template/extjs/`.
 The simplest way to set it up is to run the configure script:
@@ -97,11 +97,13 @@ If you don't yet have git, get [Git for Windows][wingit] first. Then continue wi
 
 ## Building the gem file
 
-Update JSDuck version number and release date in `jsduck.gemspec` and version number in `jsduck/lib/options.rb`. Then simply run the gem task:
+Update JSDuck version number and release date in `jsduck.gemspec` and version number in `jsduck/lib/options.rb`. The gem task also requires the YUI Compressor jar file to be located in the /bin directory (/bin/yuicompressor.jar), then simply run the gem task:
 
     $ rake gem
 
-You can't push new versions of JSDuck into rubygems.org by yourself. See the "Contributing your changes" section below.
+You can't push new versions of JSDuck into rubygems.org by yourself. See the "Contributing your changes" section below. You can however install the gem locally like so:
+
+    $ gem install jsduck-X.XX.X.gem
 
 **NB!** The `gem` task is currently somewhat broken. To run it you need to have a JSDuck-built documentation app available at `http://localhost/docs/` (you can go and change this hardcoded URL in `Rakefile` to point at your own preferred location).
 
