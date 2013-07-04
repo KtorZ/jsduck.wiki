@@ -1,3 +1,10 @@
+#### 5.0.0 beta 4 - New JS parser engine (July 4th, 2013)
+  - Replace Esprima.js with pure-ruby JS parser RKelly
+    (for now we're using our own fork of RKelly).
+  - Fix crash when optional nameless parameter encountered.
+  - Don't auto-load `jsduck.json` when explicit `--config` option used.
+  - Small style fixes for tables and print.
+
 #### 4.10.4 - Minor bug fixes (June 4th, 2013)
   - Exclude hidden members and constructors from search data.
   - Ensure all `@member` tags place a member into a class.
