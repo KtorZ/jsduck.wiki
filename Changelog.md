@@ -1,3 +1,7 @@
+#### 5.0.0 beta 5 - Patches for the previous release (July 4th, 2013)
+  - Fix Unicode handling problems in RKelly.
+  - Various fixes for RKellyAdapter and make the testsuite fully runnable.
+
 #### 5.0.0 beta 4 - New JS parser engine (July 4th, 2013)
   - Replace Esprima.js with pure-ruby JS parser RKelly
     (for now we're using our own fork of RKelly).
