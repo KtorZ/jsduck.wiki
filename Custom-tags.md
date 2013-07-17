@@ -24,7 +24,7 @@ of tags that even a monkey can implement.
   * [[Generating warnings]]
   * [[Overriding built-in tags]]
 
-Note: This guide applies to new JSDuck 5. For the older releases see --> [Old custom tags system][old].
+Note: For the old pre-JSDuck 5.0 custom tags system see --> [Old custom tags system][old].
 
 
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-tags/7f5c32e568eab9edc8e3365e935bcb836cb11f1d
