@@ -1,5 +1,5 @@
 JSDuck 5.0 brings a brand new custom tags system. It's
-much more flexible and powerful than the old system introduced in
+much more flexible and powerful than the [old system][old] introduced in
 JSDuck 3.0, but it's not backwards compatible.
 
 To introduce a new `@tag`, you'll need to write a Ruby class
@@ -23,8 +23,6 @@ of tags that even a monkey can implement.
       * [[Auto-detection]]
   * [[Generating warnings]]
   * [[Overriding built-in tags]]
-
-Note: For the old pre-JSDuck 5.0 custom tags system see --> [Old custom tags system][old].
 
 
 [old]: https://github.com/senchalabs/jsduck/wiki/Custom-tags/7f5c32e568eab9edc8e3365e935bcb836cb11f1d
