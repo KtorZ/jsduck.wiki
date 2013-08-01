@@ -14,7 +14,7 @@ If this didn't work out, or you think it would be a generally useful feature, po
 
 ## Q: JSDuck doesn't support `<my-favorite-language>`.
 
-A: JSDuck is focused on documenting JavaScript source code (with some rudimentary support for documentation in CSS and SCSS files), if you're trying to run JSDuck over the source code of any other language, you're just asking for trouble. Even if it works, that's just pure luck, and it's probably not going to work in the next major JSDuck release that's going to have a much stricter JavaScript parser.
+A: JSDuck is focused on documenting JavaScript source code (with some rudimentary support for documentation in CSS and SCSS files), if you're trying to run JSDuck over the source code of any other language, you're just asking for trouble. JSDuck uses a full-blown JavaScript parser to understand the source code, so if you feed it something that's not valid JavaScript, it will just stop with an error.
 
 ## Q: JSDuck doesn't support `<my-favorite-character>` in class/member name.
 
