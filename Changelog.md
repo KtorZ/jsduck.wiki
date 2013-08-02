@@ -1,3 +1,13 @@
+#### 5.0.1 - Bugfixes (August 1st, 2013)
+  - Much better error reporting for JS syntax errors.
+  - Support for Object.defineProperty().
+  - Fix crash with JS sparse arrays.
+  - Ignore (required) after @cfg subproperties.
+  - Handle JS strings without Ruby's eval(), avoiding crash in certain scenarios.
+  - Handle Unicode in anchor links.
+  - Fix random inconsistences caused by @inheritdoc processing.
+  - Use minimum version numbers when linking gem dependencies.
+
 #### 5.0.0 - New custom tags system (July 17th, 2013)
   - New custom tags system
   - New flat export format
