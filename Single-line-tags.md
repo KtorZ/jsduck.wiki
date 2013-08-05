@@ -130,6 +130,6 @@ The result of this all will look as follows:
 
 ![Screenshot of @license tag rendering](images/license-01.png)
 
-[Tag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/tag.rb
-[BooleanTag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/boolean_tag.rb
-[Scanner]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/doc/scanner.rb
+[Tag]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/tag/tag.rb
+[BooleanTag]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/tag/boolean_tag.rb
+[Scanner]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/doc/scanner.rb
