@@ -86,5 +86,5 @@ end
 ```
 
 
-[warn]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/logger.rb#L100
+[warn]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/logger.rb#L100
 
