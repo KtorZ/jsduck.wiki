@@ -96,5 +96,5 @@ Finally we return all the extracted values:
   return { :tagname => :author, :name => "John Doe", :email => "john@example.com" }
 ```
 
-[Scanner]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/doc/scanner.rb
+[Scanner]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/doc/scanner.rb
 [StringScanner]: http://ruby-doc.org/stdlib-1.9.2/libdoc/strscan/rdoc/StringScanner.html
