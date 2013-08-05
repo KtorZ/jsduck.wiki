@@ -47,4 +47,4 @@ after member name, and `:short` is for the label in dropdown menu.
 Just this small label "inner" might not be enough - so continue
 with the [[next chapter|Html output]] to add some additional HTML output.
 
-[BooleanTag]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/tag/boolean_tag.rb
+[BooleanTag]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/tag/boolean_tag.rb
