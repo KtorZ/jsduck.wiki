@@ -10,15 +10,15 @@ longer actively happening.
 
 ## Dependencies
 
-JsDuck depends on [json][], [RDiscount][], [parallel][] and [therubyracer][].
+JsDuck depends on [json][], [RDiscount][], [parallel][], [dimensions][] and [rkelly-remix][].
 Those you should already have if you have jsduck installed.
 
 In development [Rake][] is used for building, [RSpec][] for tests, [compass][]
-for compiling the stylesheets, execjs, rdiscount (requires rdoc 4.0.1), parallel, 
-dimensions and [Sencha SDK tools][sdk-tools] for combining JavaScript files. The last 
-one you need to download separately, the first seven are just a gem-install away:
+for compiling the stylesheets
+and [Sencha SDK tools][sdk-tools] for combining JavaScript files. The last 
+one you need to download separately, the first three are just a gem-install away:
 
-    $ gem install rake rspec compass execjs rdiscount parallel dimensions
+    $ gem install rake rspec compass
 
 Additionally JSDuck needs the build of Ext JS to be available in `jsduck/template/extjs/`.
 The simplest way to set it up is to run the configure script:
@@ -81,7 +81,7 @@ Happy hacking.
 [json]: http://flori.github.com/json/
 [RDiscount]: https://github.com/rtomayko/rdiscount
 [parallel]: https://github.com/grosser/parallel
-[therubyracer]: https://github.com/cowboyd/therubyracer
+[dimensions]: https://github.com/sstephenson/dimensions
 [RSpec]: http://rspec.info/
 [Rake]: http://rake.rubyforge.org/
 [compass]: http://compass-style.org/
