@@ -23,4 +23,4 @@ convert them to markdown, giving us the following final output:
 
 ![Screenshot of Markdown-parsed @license tag rendering](images/license-multi-02.png)
 
-[formatter]: https://github.com/senchalabs/jsduck/blob/doc-tags/lib/jsduck/format/doc.rb
+[formatter]: https://github.com/senchalabs/jsduck/blob/master/lib/jsduck/format/doc.rb
