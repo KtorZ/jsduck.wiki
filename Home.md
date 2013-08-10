@@ -5,6 +5,7 @@ JavaScript frameworks.
 
 - [[New in JSDuck 5]]
 - [[Installation]] - Help on installing JSDuck.
+- [[Usage]] - Running the JSDuck program.
 - [[Introduction to JSDuck|Guide]] - Overview of the main features. Start here.
 - [[Categories]] - List your classes in a systematic manner.
 - [[Guides]] - Write guides and tutorials in addition to API documentation.
