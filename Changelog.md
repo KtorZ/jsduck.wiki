@@ -1,3 +1,8 @@
+#### 5.1.0 - A long-requested --exclude option (August 11th, 2013)
+  - Add `--exclude` option for excluding a set of input files.
+  - Fix handling of anchor links in guides print version.
+  - Add `Window` and `XMLHttpRequest` to external classes list.
+
 #### 5.0.1 - Bugfixes (August 1st, 2013)
   - Much better error reporting for JS syntax errors.
   - Support for Object.defineProperty().
