@@ -1,4 +1,6 @@
-Generating the basic documentation for [Ext JS 4][] is quite simple:
+## Generating Ext JS 4 docs
+
+Generating the basic docs for [Ext JS 4][] is quite simple:
 
     $ jsduck extjs/src --output docs
 
