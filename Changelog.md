@@ -1,3 +1,8 @@
+#### 5.2.0 - Improved warnings system (September 6th, 2013)
+  - New `nodoc` warning type with parameters to replace `no_doc`, `no_doc_member`, `no_doc_prop`.
+  - Ignore UTF-8 BOM when in Ruby 1.8.
+  - Hide "Fires" section when no events fired.
+
 #### 5.1.0 - A long-requested --exclude option (August 11th, 2013)
   - Add `--exclude` option for excluding a set of input files.
   - Fix handling of anchor links in guides print version.
