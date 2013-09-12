@@ -82,6 +82,7 @@ Happy hacking.
 [RDiscount]: https://github.com/rtomayko/rdiscount
 [parallel]: https://github.com/grosser/parallel
 [dimensions]: https://github.com/sstephenson/dimensions
+[rkelly-remix]: https://github.com/nene/rkelly-remix
 [RSpec]: http://rspec.info/
 [Rake]: http://rake.rubyforge.org/
 [compass]: http://compass-style.org/
