@@ -42,7 +42,7 @@ As one might guess we assign a string of CSS to the `@css` field
 In `to_html` we wrap our paragraph inside a div with two class names:
 
 - `rounded-box` is a builtin helper class that turns the div into nice
-  box woth rounded corners.
+  box with rounded corners.
 - `inner-box` is a class we make up by ourselves to add some
   additional styles on top of what `rounded-box` provides.
 
