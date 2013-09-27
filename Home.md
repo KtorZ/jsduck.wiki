@@ -49,6 +49,7 @@ Detailed docs for using all the builtin tags:
 - [[@event]]
 - [[@evented]]
 - [[@example|Inline examples]]
+- [[@experimental]]
 - [[@extends]]
 - [[@fires]] (in 5.x beta)
 - [[@ftype]]
