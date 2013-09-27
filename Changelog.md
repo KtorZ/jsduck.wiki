@@ -1,3 +1,8 @@
+#### 5.3.0 - Parser cache (September 27th, 2013)
+  - New `--cache` and `--cache-dir` options to control caching.
+  - New `@experimental` tag.
+  - Fix crash when JS getter/setter syntax used.
+
 #### 5.2.0 - Improved warnings system (September 6th, 2013)
   - New `nodoc` warning type with parameters to replace `no_doc`, `no_doc_member`, `no_doc_prop`.
   - Ignore UTF-8 BOM when in Ruby 1.8.
