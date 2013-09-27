@@ -20,4 +20,5 @@ Example:
  */
 ```
 
-For still functioning classes/members see: [@deprecated](https://github.com/senchalabs/jsduck/wiki/@deprecated)
+- For still functioning classes/members see: [[@deprecated]]
+- For experimental new features see: [[@experimental]]
