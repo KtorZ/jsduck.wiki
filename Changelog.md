@@ -1,3 +1,6 @@
+#### 5.3.1 - Fix crash in Ruby 1.8 (October 2nd, 2013)
+  - Fix crash when running in Ruby 1.8, caused by trailing comma.
+
 #### 5.3.0 - Parser cache (September 27th, 2013)
   - New `--cache` and `--cache-dir` options to control caching.
   - New `@experimental` tag.
