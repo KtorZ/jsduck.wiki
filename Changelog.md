@@ -1,3 +1,8 @@
+#### 5.3.2 - Patch XSS vulnerability (October 4th, 2013)
+  - Fix XSS vulnerability on print pages.
+  - Fix `--warnings=all:PATH` not effecting the `nodoc` warning.
+  - Allow mixing of enabled/disabled paths in warning rules.
+
 #### 5.3.1 - Fix crash in Ruby 1.8 (October 2nd, 2013)
   - Fix crash when running in Ruby 1.8, caused by trailing comma.
 
