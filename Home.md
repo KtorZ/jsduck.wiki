@@ -27,7 +27,7 @@ Customizing JSDuck:
 And a few more important resources:
 
 - [[FAQ]] - Read this before submitting bugs.
-- [[Changelog]] - Overview of all the released versions.
+- [Changelog](https://github.com/senchalabs/jsduck/releases) - Overview of all the released versions.
 
 ## Syntax
 
