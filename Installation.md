@@ -45,7 +45,7 @@ If this all worked, then go buy yourself a beer, you really deserve it after mak
 
 If the install still didn't succeed don't blame yourself. Go [file a bug report][bugs] and I'll try to help you out.
 
-[downloads]: https://sourceforge.net/projects/jsduck/files/
+[downloads]: https://github.com/senchalabs/jsduck/releases
 [rubyinstaller.org]: http://rubyinstaller.org/downloads/
 [installation instructions]: https://github.com/oneclick/rubyinstaller/wiki/Development-Kit
 [bugs]: https://github.com/senchalabs/jsduck/issues
