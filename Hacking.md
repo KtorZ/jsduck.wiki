@@ -98,15 +98,27 @@ If you don't yet have git, get [Git for Windows][wingit] first. Then continue wi
 
 ## Building the gem file
 
-Update JSDuck version number and release date in `jsduck.gemspec` and version number in `jsduck/lib/options.rb`. The gem task also requires the YUI Compressor jar file to be located in the /bin directory (/bin/yuicompressor.jar), then simply run the gem task:
+**Update JSDuck version** number by running:
+
+    $ rake bump
+
+or
+
+    $ rake bump["3.2.1"]
+
+The first one will automatically increment the minor version number, the second one will let you set any version number you want. This will also commit the change and tag it with the same version number. Version numbers should follow to the [Semantic Versioning guidelines].
+
+**Generate the gem** by running:
 
     $ rake gem
+
+**NB!** The `gem` task is currently somewhat broken. To run it you need to have a JSDuck-built documentation app available at `http://localhost/docs/` (you can go and change this hardcoded URL in `Rakefile` to point at your own preferred location).
 
 You can't push new versions of JSDuck into rubygems.org by yourself. See the "Contributing your changes" section below. You can however install the gem locally like so:
 
     $ gem install jsduck-X.XX.X.gem
 
-**NB!** The `gem` task is currently somewhat broken. To run it you need to have a JSDuck-built documentation app available at `http://localhost/docs/` (you can go and change this hardcoded URL in `Rakefile` to point at your own preferred location).
+[sem]: http://semver.org/
 
 ## Building Windows executable
 
