@@ -20,7 +20,7 @@ Synopsis:
     @cfg {Type} name.subproperty
     Documentation for the config option subproperty.
 
-Documents the config option: its name, type and default value.
+Documents class configuration option: its name, type and default value. Configs are properties of a configuration object passed to the class constructor (they are common in Ext JS, but might come up in other frameworks too).
 
 Example:
 
