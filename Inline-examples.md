@@ -102,3 +102,7 @@ up to your code inside the `iframe.html` to decide what to do.
 The callback function is to notify the Docs app whether running of example succeeded
 or failed.  This is only required when you want to run examples in batch mode
 (enabled with `--tests` option), but for completeness it's better to include it always.
+
+## using external example files
+
+see aswell [using external example files](https://github.com/senchalabs/jsduck/wiki/Examples)
