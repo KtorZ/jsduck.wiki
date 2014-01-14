@@ -1,5 +1,5 @@
 Documentation for JSDuck - API documentation generator for Sencha
-JavaScript frameworks.
+(JavaScript frameworks.)
 
 ## Guides
 
