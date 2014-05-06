@@ -40,3 +40,26 @@ Ext.define("Ext.Panel", {
 ```
 
 This is the recommended way of documenting the constructor.
+
+If you are using standard constructor functions, rather than `Ext.define`, you can do this with `@method constructor`.  For example:
+
+```javascript
+/**
+ * @class myNamespace.Person
+ *
+ * @private
+ *
+ * A person
+ */
+
+/**
+ * @method constructor
+ *
+ * @private
+ *
+ * This uses `foo` to construct a Person.
+ */
+function Person ( foo ) {
+  // Constructor code
+}
+```
