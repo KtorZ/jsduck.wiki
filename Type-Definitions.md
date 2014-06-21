@@ -51,6 +51,7 @@ for built-in JavaScript types:
 - `Arguments`
 - `Date`
 - `Error`
+- `null`
 
 and for few DOM types:
 
