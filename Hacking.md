@@ -21,7 +21,7 @@ one you need to download separately, the first three are just a gem-install away
     $ gem install rake rspec compass
 
 Additionally JSDuck needs the build of Ext JS to be available in `jsduck/template/extjs/`.
-The simplest way to set it up is to run the configure script:
+The simplest way to set it up is to run the configure script (*Note configure does not work on Windows - examine configure task in rakefile to ensure you have the correct version of ExtJs):
 
     $ cd jsduck
     $ rake configure
