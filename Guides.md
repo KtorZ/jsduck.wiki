@@ -18,6 +18,12 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
                     "description": "Creating classes with the new class system in Ext JS 4.x."
                 },
                 {
+                    "name": "custom_url",
+                    "url": "guides/custom_file.md",
+                    "title": "The Class System",
+                    "description": "Creating classes with the new class system in Ext JS 4.x."
+                },
+                {
                     "title": "Subgroup of guides",
                     "items": [
                         ...
@@ -30,7 +36,7 @@ To include guides use the `--guides` option to specify a path to a JSON file wit
     ]
 ```
 
-Each guide directory must contain a `README.md` file that contains the guide in Markdown format. For icon and other images, read further below.
+Each guide directory might contain a `README.md` file that contains the guide in Markdown format. For icon and other images, read further below. If you define the guide file path in the url then you can have a custom name for the guide file.
 
 Here's an example directory structure for the above guides.json:
 
@@ -45,6 +51,7 @@ Here's an example directory structure for the above guides.json:
                 README.md
                 icon.png
                 example.zip
+            custom_file.md
 
 Each guide must have a unique `name`. But the `url` field is not required - when it's not specified it will default to `guides/<name>`, e.g. in the case of the above example the `url` could be safely left out.
 
