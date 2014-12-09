@@ -29,3 +29,8 @@ A: The comments server is available as a separate project. See https://github.co
 Yes, you can, and some people already do. JSDuck will happily parse any valid JavaScript, but as its auto-detection capabilities are tuned for ExtJS, you'll probably need to document more things explicitly with `@tags` rather than relying on the auto-detection.
 
 You should also consider whether JSDuck is a good fit for the kind of JavaScript you write. If you're structuring your code in OOP-manner (like Ext JS is structured) JSDuck is probably a good fit. But when you're structuring your code in functional style (like jQuery), you might be better off with a different tool.
+
+
+## Q: I'm using Ext JS 5 and I get a lot of `class not found` warnings for Ext classes.
+
+A: Ext JS 5 divides it's classes between two directories, you need to include both: `ext/src` and `ext/packages/sencha-core`.
