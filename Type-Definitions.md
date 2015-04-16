@@ -29,6 +29,45 @@ For more expressive power [Google Closure Compiler Type Expressions][gcc] allow 
 
 [gcc]: https://developers.google.com/closure/compiler/docs/js-for-compiler#types
 
+## Foreign types
+It could be useful to reference types that are not part of your app but that would rather be defined
+in another API (Such as Backbone.js or Appcelerator). Then, it is possible to refer to a type under
+a defined namespace in the following way :
+
+- `{<namespace>: <URL-extension> [<displayed-text>]}`
+
+Namespaces have to defined via the `--foreign-types` option; More than one namespace might be
+supplied and all will act as aliases for APIs base URL. The syntax for declaring a new namespace is
+the following :
+
+- `<namespace>  ~>  <base-URL>`
+
+which as to be supplied as an argument of the `--foreign-types` option. 
+
+The **<URL-extension>** represents the prefix that has to be appended to the **<base-URL>** to form 
+a valid link. Also, if the API url system does'nt match types names, you could supplied a text 
+that should be displayed (in fact, the type's name that would appear in the doc) using the 
+**<displayed-text>** parameter. If not supplied, the **<URL-extension>** will be used as text. 
+
+For instance, if you want to refer to *Appcelerator* specific types, you can call `jsduck` with the
+option :
+
+- `--foreign-types = "appcelerator  ~>  http://docs.appcelerator.com/titanium/3.0/#!/api/"`
+
+And then, in your doc blocks comments : 
+
+```JavaScript
+/**
+* Tell something about a controller, probably a valuable piece of information. 
+*
+* @param {appcelerator: Alloy.Controller} myController My awesome controller
+* @return {boolean}
+*/
+```
+
+NB: This syntax will not lead to a warning of you are referencing an unexisting type in the
+targetted API, or, if your urls are invalid; It is your responsability to ensure the consistency.
+
 ## Type names
 
 JSDuck will also check that you don't reference any unknown types.  For example if you specify `{Foo}` and you don't have class Foo included to you documentation, JSDuck will produce a warning. Warnings aren't thrown for JavaScript primitive types:
